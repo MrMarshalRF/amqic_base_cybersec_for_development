@@ -151,3 +151,7 @@ actual boundary to be evaluated.
 ## Independent resilience acceptance
 
 Use [LLM resilience](LLM-JAILBREAK-RESILIENCE.md) to review identity, delegated scope, exact dispatch and output boundaries with ordinary, disallowed and unknown offline cases. Prompt delimiters, a persona claim or a tool result do not supply approval; standing low-risk authority and high-impact step-up retain their independently verified scopes. Shared state across replicas, OS isolation and actual network/credential enforcement remain deployment responsibilities. The [external reconnaissance guide](EXTERNAL-RECON-DEGRADATION.md) covers custody of inventory and captured service data supplied to a model.
+
+## Scoped memory and action-chain reference adoption
+
+Use [AI memory and private caching](../enterprise/ai-memory/README.md) for bounded local examples of retrieval scope, provenance admission, expiry/quarantine and authorization-context separation. Use [AI action boundaries](../enterprise/ai-boundaries/README.md) for changed MCP consent, cumulative action scope and audit lifecycle. Keep callbacks and mutable control objects inaccessible to untrusted workers. These references do not replace OS/network isolation, actual OAuth/MCP transport or shared durable replay state. Apply the [version-pinned AISVS mapping](AISVS-MAPPING.md) only to evidenced requirement scope.

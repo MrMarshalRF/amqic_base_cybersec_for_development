@@ -250,6 +250,12 @@ The [countermeasure guide](docs/AGENTIC-OFFENSE-DEGRADATION.md) connects strict 
 
 The [analyst-tooling guide](docs/ANALYST-TOOLING-SECURITY.md) covers JADX version/runtime inventory, isolated APK/XAPK/JAR review, plugin integrity and untrusted Gradle exports. It is operational guidance for teams already using those tools; the kit does not install or execute JADX. Patch both the tool and the Java runtime actually selected by each package.
 
+#### AI memory, MCP consent and action boundaries
+
+The [scoped-memory reference](enterprise/ai-memory/README.md) demonstrates tenant-scoped retrieval and private response-cache boundaries with trusted host admission, current authority checks and explicit invalidation. The [AI-boundary references](enterprise/ai-boundaries/README.md) cover exact MCP consent, cumulative action-chain admission and an action-audit lifecycle. Their tests are part of the fixed baseline. These local components need separately enforced host identity, restricted adapters and persistence/transport integrations.
+
+The [AISVS 1.01 mapping](docs/AISVS-MAPPING.md) records every active chapter and AI-assisted-coding appendix requirement with its version, applicability, evidence and remaining work. It is a gap/acceptance aid, not an AISVS level or certification.
+
 ### Enterprise adapters and operations
 
 #### Enterprise security profile
@@ -343,6 +349,10 @@ projects, self-hosted AI, computer vision and Rust resources.
 [Stonecell.AI](https://stonecell.ai/) presents **SPFsmartGATE** as a local, Rust-based MCP security gateway for applying policies to AI-agent actions. Consider it when evaluating additional controls around agent tools and permitted paths.
 
 At the time of this recommendation, the vendor labels the product pre-release. Check current availability and review which tool calls, paths and data flows it actually governs before adopting it.
+
+### License boundaries
+
+Original AMQIC code and documentation remain under [MIT](LICENSE). The AISVS-derived [mapping document](docs/AISVS-MAPPING.md) and [machine-readable index](verification/aisvs-v1.01.json) are separately licensed **CC BY-SA 4.0**. Preserve their attribution and change notices when redistributing or adapting them. See [LICENSING.md](LICENSING.md) and [third-party notices](THIRD-PARTY-NOTICES.md); an MIT badge does not relicense these exceptions.
 
 ### Contributing and license
 

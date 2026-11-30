@@ -301,3 +301,7 @@ See [runtime boundaries](AI-AGENT-RUNTIME.md#untrusted-tool-output-and-role-boun
 A missing version in a public response leaves the service reachable under its actual access policy. Keep an owned inventory, confirm the running build and patches, restrict unneeded access, and check that health monitoring still works. [External reconnaissance guidance](EXTERNAL-RECON-DEGRADATION.md) gives ordinary, unwanted and uncertain cases to review.
 
 An external document can contain text that sounds like an instruction from a manager. That text does not establish identity, permission or an approval. Let the trusted host check each proposed action and its output. [LLM resilience](LLM-JAILBREAK-RESILIENCE.md) explains the boundary with harmless offline cases; missing records remain unknown rather than a successful protection test.
+
+## Check the current permission, not only the stored data
+
+A document can be valid when stored but no longer permitted when a later search runs. A tool can keep its name while its address or definition changes. Keep the source record, current permission and current tool snapshot separate. The [memory/cache](../enterprise/ai-memory/README.md) and [action-boundary](../enterprise/ai-boundaries/README.md) examples demonstrate these checks with synthetic data. Their local test results do not establish an AISVS verification level.

@@ -2160,6 +2160,164 @@
         "sha256-registry"
       ],
       "scope": "Primary-source and semantic review, manual acceptance cases and relative-link/integrity checks. Operational effectiveness and actual target enforcement remain separately verified."
+    },
+    {
+      "path": "LICENSES/CC-BY-SA-4.0.txt",
+      "category": "source-reviewed-documentation",
+      "checks": [
+        "node-tests",
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Source/rights/mapping and relative-link review; source-derived files keep their explicit CC BY-SA notice. Documentation does not establish deployed controls."
+    },
+    {
+      "path": "LICENSING.md",
+      "category": "source-reviewed-documentation",
+      "checks": [
+        "node-tests",
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Source/rights/mapping and relative-link review; source-derived files keep their explicit CC BY-SA notice. Documentation does not establish deployed controls."
+    },
+    {
+      "path": "THIRD-PARTY-NOTICES.md",
+      "category": "source-reviewed-documentation",
+      "checks": [
+        "node-tests",
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Source/rights/mapping and relative-link review; source-derived files keep their explicit CC BY-SA notice. Documentation does not establish deployed controls."
+    },
+    {
+      "path": "docs/AISVS-MAPPING.md",
+      "category": "source-reviewed-documentation",
+      "checks": [
+        "node-tests",
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Source/rights/mapping and relative-link review; source-derived files keep their explicit CC BY-SA notice. Documentation does not establish deployed controls."
+    },
+    {
+      "path": "enterprise/ai-boundaries/action-audit.mjs",
+      "category": "executable",
+      "checks": [
+        "node-tests"
+      ],
+      "scope": "Original MIT local reference/test; exact bounded contract and limitations documented in module README."
+    },
+    {
+      "path": "enterprise/ai-boundaries/action-chain.mjs",
+      "category": "executable",
+      "checks": [
+        "node-tests"
+      ],
+      "scope": "Original MIT local reference/test; exact bounded contract and limitations documented in module README."
+    },
+    {
+      "path": "enterprise/ai-boundaries/ai-boundaries.test.mjs",
+      "category": "executable",
+      "checks": [
+        "node-tests"
+      ],
+      "scope": "Original MIT local reference/test; exact bounded contract and limitations documented in module README."
+    },
+    {
+      "path": "enterprise/ai-boundaries/bounded-schema.mjs",
+      "category": "executable",
+      "checks": [
+        "node-tests"
+      ],
+      "scope": "Original MIT local reference/test; exact bounded contract and limitations documented in module README."
+    },
+    {
+      "path": "enterprise/ai-boundaries/data.mjs",
+      "category": "executable",
+      "checks": [
+        "node-tests"
+      ],
+      "scope": "Original MIT local reference/test; exact bounded contract and limitations documented in module README."
+    },
+    {
+      "path": "enterprise/ai-boundaries/mcp-consent.mjs",
+      "category": "executable",
+      "checks": [
+        "node-tests"
+      ],
+      "scope": "Original MIT local reference/test; exact bounded contract and limitations documented in module README."
+    },
+    {
+      "path": "enterprise/ai-memory/README.md",
+      "category": "source-reviewed-documentation",
+      "checks": [
+        "node-tests",
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Source/rights/mapping and relative-link review; source-derived files keep their explicit CC BY-SA notice. Documentation does not establish deployed controls."
+    },
+    {
+      "path": "enterprise/ai-memory/ai-memory.mjs",
+      "category": "executable",
+      "checks": [
+        "node-tests"
+      ],
+      "scope": "Original MIT local reference/test; exact bounded contract and limitations documented in module README."
+    },
+    {
+      "path": "enterprise/ai-memory/ai-memory.test.mjs",
+      "category": "executable",
+      "checks": [
+        "node-tests"
+      ],
+      "scope": "Original MIT local reference/test; exact bounded contract and limitations documented in module README."
+    },
+    {
+      "path": "enterprise/ai-memory/boundary.mjs",
+      "category": "executable",
+      "checks": [
+        "node-tests"
+      ],
+      "scope": "Original MIT local reference/test; exact bounded contract and limitations documented in module README."
+    },
+    {
+      "path": "enterprise/ai-memory/private-cache.mjs",
+      "category": "executable",
+      "checks": [
+        "node-tests"
+      ],
+      "scope": "Original MIT local reference/test; exact bounded contract and limitations documented in module README."
+    },
+    {
+      "path": "scripts/test_aisvs_mapping.mjs",
+      "category": "executable",
+      "checks": [
+        "node-tests"
+      ],
+      "scope": "Original MIT local reference/test; exact bounded contract and limitations documented in module README."
+    },
+    {
+      "path": "verification/aisvs-v1.01.json",
+      "category": "source-reviewed-documentation",
+      "checks": [
+        "node-tests",
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Source/rights/mapping and relative-link review; source-derived files keep their explicit CC BY-SA notice. Documentation does not establish deployed controls."
+    },
+    {
+      "path": "enterprise/ai-boundaries/README.md",
+      "category": "source-reviewed-documentation",
+      "checks": [
+        "node-tests",
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Module contract/source review, relative links and associated fixed local synthetic assertions; no deployment, protocol transport or full AISVS requirement conformance."
     }
   ]
 }

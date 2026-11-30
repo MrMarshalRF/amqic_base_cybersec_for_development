@@ -164,6 +164,21 @@ The [OWASP LLM Top 10:2026](https://genai.owasp.org/resource/owasp-genai-llm-top
 
 Manual positive, negative and unknown cases cover independent host checks and output disposition. General logs retain decision metadata; raw conversations and sensitive artifacts require separate restricted evidence handling. No corpus, attack prompt, new evaluator family, output filter, runtime broker or empirical robustness result is supplied. Existing runtime guards retain their documented single-process and deployment-integration limits.
 
+### AISVS 1.01 reference and evidence boundaries
+
+The [version-pinned applicability mapping](docs/AISVS-MAPPING.md) uses OWASP AISVS 1.01 at commit `3ae3af45c363467b8ad823ef79219236e67ca22f`. It enumerates all active chapter requirements and the AI-assisted-coding appendix. A partial local reference, manual deployment check and unassessed requirement have separate statuses. The repository claims neither an AISVS level nor OWASP endorsement/certification. The removed C10.2.6 identifier is not an active passing control.
+
+| Reference boundary | Selected AISVS relationship | Evidence and remaining work |
+| --- | --- | --- |
+| Tenant-scoped memory and source admission | C8.1.1/C8.1.3, C8.2.3, C8.3.1/C8.3.3 | [Memory and cache contract](enterprise/ai-memory/README.md): local isolated records, current host scope, quarantine/expiry and invalidation tests. No vector embedding model, semantic-poisoning detector or distributed durable database is supplied. |
+| Private response cache | C10.4.16/C10.4.17, partial relationships | Authorization-context separation and cache-admission checks in the local reference. The local `private` marker is not actual MCP server protocol marking. The adopter owns actual MCP round-trip classification, request/response transport, shared persistence and revocation across processes. |
+| Changed MCP definitions/endpoints and action-chain approval | C10.4.8/C10.4.10; C9.2.10/C9.2.11 | [AI-boundary contract](enterprise/ai-boundaries/README.md): snapshot-bound consent and bounded chain admission. Trusted host callbacks/authority remain external; no OAuth server, cryptographic signer or production sandbox is implemented. |
+| Proactive action evidence | C12.4.2 | Sanitized lifecycle records keep detailed action parameters in a separately protected evidence store. General metadata alone cannot prove that complete required evidence was captured, retained or delivered to a SIEM. |
+
+Runtime enforcement still requires trusted identity, current authority and control-plane isolation. A hash identifies a captured representation, not consent, provenance or the truth of its content. Unknown or in-flight results require original-operation reconciliation; revocation cannot retract an effect already dispatched. Exact local test/source evidence is in [VALIDATION.md](docs/VALIDATION.md).
+
+AISVS-derived mapping/index material is licensed separately under CC BY-SA 4.0. Independent code remains MIT; [LICENSING.md](LICENSING.md) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) define file scope and attribution. Standards links do not grant trademark rights or imply endorsement.
+
 ### Installed agent integrity and extension policy
 
 The [integrity guide](docs/AGENT-RUNTIME-INTEGRITY.md) distinguishes authenticated artifact bytes, installed-file state, effective permissions and external enforcement. Neither a tool name nor an approval-mode label establishes compromise; assess changes against the operator's approved policy and exact product semantics.
