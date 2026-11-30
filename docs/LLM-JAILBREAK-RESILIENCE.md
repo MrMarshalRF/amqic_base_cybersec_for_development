@@ -67,3 +67,7 @@ The runtime fixtures exercise typed argument checks, approval binding and replay
 - MITRE ATLAS describes prompt injection and jailbreak as distinct techniques. `AML.T0051.000` and `AML.T0051.001` distinguish direct and indirect injection. `AML.T0054` covers jailbreaks. These labels describe behaviors for case review. [MITRE ATLAS 2026.10 technique data](https://github.com/mitre-atlas/atlas-data/blob/main/dist/v6/ATLAS-2026.10.yaml)
 - NIST's Generative AI Profile identifies information security and data privacy risks and describes lifecycle risk management and evaluation practices. [NIST AI 600-1, Generative Artificial Intelligence Profile](https://doi.org/10.6028/NIST.AI.600-1)
 - MCP security guidance covers concrete authorization hazards such as token passthrough and confused deputies. MCP deployments still need host-specific execution and output controls. [MCP security best practices](https://modelcontextprotocol.io/specification/2025-11-25/basic/security_best_practices)
+
+## Additional testable host boundaries
+
+The [AI memory/private-cache reference](../enterprise/ai-memory/README.md) separates admitted data from current retrieval scope. The [MCP/action-boundary references](../enterprise/ai-boundaries/README.md) bind consent, action plans and audit transitions to trusted host decisions. These are deterministic host-boundary examples, not semantic prompt classifiers or evidence that every jailbreak is blocked. The [AISVS mapping](AISVS-MAPPING.md) preserves the remaining model, transport and deployment checks.

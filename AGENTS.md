@@ -120,3 +120,7 @@ Read [behavior detection](docs/AGENTIC-ATTACK-DETECTION.md), [agent configuratio
 ## External exposure and LLM resilience changes
 
 Read [external reconnaissance guidance](docs/EXTERNAL-RECON-DEGRADATION.md) and [LLM resilience](docs/LLM-JAILBREAK-RESILIENCE.md) before adapting discovery, public fingerprint, scanner/controller custody, model-input/output or approval boundaries. Keep protocol and license obligations, actual patch evidence, legitimate callers and unknown states explicit. These documents supply manual procedures and isolated acceptance expectations; they install no scanner, corpus, semantic detector or host policy. Raw prompts and sensitive artifacts stay outside general logs and public fixtures.
+
+## AISVS, memory and action-boundary changes
+
+Read [AISVS mapping](docs/AISVS-MAPPING.md), [AI memory/cache contracts](enterprise/ai-memory/README.md) and [AI action-boundary contracts](enterprise/ai-boundaries/README.md) before editing those components. Keep authoritative identity, consent and policy outside untrusted model data. Recheck authorization after asynchronous boundaries and before dispatch or returned retrieval/cache data. Preserve unknown outcomes and explicit process-local/persistence limits. The two source-derived AISVS mapping files use CC BY-SA 4.0; independent code stays MIT. Preserve notices in [LICENSING.md](LICENSING.md). Do not convert partial local tests into full requirement compliance.

@@ -2,6 +2,14 @@
 
 This file records user-visible additions, changes and validation notes by version. See [GitHub Releases](https://github.com/MrMarshalRF/amqic_base_cybersec_for_development/releases) for release assets and [VALIDATION.md](docs/VALIDATION.md) for the tested scope.
 
+## v1.9.5
+
+- Add independently implemented local references for scoped AI memory, private response caching, changed MCP consent, cumulative action-chain admission and sanitized action-audit lifecycle.
+- Add positive, negative, expiry, revision, mutation and concurrent-state tests to the fixed laboratory baseline. Local references retain their explicit host, persistence, transport and deployment boundaries.
+- Add an immutable-version AISVS 1.01 applicability/evidence index covering all active chapter requirements and the AI-assisted-coding appendix, with partial references and unassessed integration work distinguished from compliance.
+- Keep original software under MIT and separately mark the two AISVS-derived mapping files as CC BY-SA 4.0, preserving source attribution, modification notices and license text.
+- Update README, SECURITY, capability/source catalogs, agent guidance and file-level validation for the new reference contracts.
+
 ## v1.9.4
 
 - Add external-reconnaissance guidance for public inventory, certificate/DNS lifecycle, origin access, deployed patch evidence, distributed observations and controlled first-party inventory tooling.
