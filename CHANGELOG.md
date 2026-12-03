@@ -2,6 +2,10 @@
 
 This file records user-visible additions, changes and validation notes by version. See [GitHub Releases](https://github.com/MrMarshalRF/amqic_base_cybersec_for_development/releases) for release assets and [VALIDATION.md](docs/VALIDATION.md) for the tested scope.
 
+## Unreleased
+
+- Improve README evidence navigation and published-CI references; move optional support details into a separate document.
+
 ## v1.9.5
 
 - Add independently implemented local references for scoped AI memory, private response caching, changed MCP consent, cumulative action-chain admission and sanitized action-audit lifecycle.

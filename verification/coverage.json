@@ -2318,6 +2318,15 @@
         "sha256-registry"
       ],
       "scope": "Module contract/source review, relative links and associated fixed local synthetic assertions; no deployment, protocol transport or full AISVS requirement conformance."
+    },
+    {
+      "path": "SUPPORT.md",
+      "category": "source-reviewed-documentation",
+      "checks": [
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Editorial and link review; wallet/network strings preserved from README and compared with wallets.txt. Registry authentication remains separate; no payment or wallet operation."
     }
   ]
 }

@@ -14,6 +14,10 @@
 
 ## TL;DR
 
+**Operational data from AMQIC's public site:** [21,296 Block decisions and 617 observed probe paths/aliases](THREAT-DATA.md). The report separates 8,106 maintenance-rule denials from 13,190 other Blocks and documents the observation period, origin sample and collection limits.
+
+**Published verification:** [v1.9.5 CI — all five jobs passed](https://github.com/MrMarshalRF/amqic_base_cybersec_for_development/actions/runs/46389352083), completed before [release publication](https://github.com/MrMarshalRF/amqic_base_cybersec_for_development/releases/tag/v1.9.5).
+
 > **You can verify every release file.** First authenticate the signed [SHA256SUMS](SHA256SUMS) registry through [AMQIC verification](https://amqic.ai/pages/request-verification). Then compare the SHA-256 of each release file with its registry entry.
 >
 > The [VirusTotal scan register](VIRUSTOTAL.md) lists current repository files, exact file hashes and matching scan observations. The [JSON report](VIRUSTOTAL.json) includes individual engine results. Pending scans and generated metadata are identified separately; compare the exact hash before relying on a result.
@@ -293,7 +297,7 @@ node --experimental-sqlite lab/run-lab.mjs --verify --output /absolute/external/
 node scripts/verify.mjs --full --output /absolute/external/whole-kit-result.json
 ```
 
-Every payload file is classified in [coverage.json](verification/coverage.json). [Claims and limitations](verification/claims.json) connect mechanisms to named checks and standards. The [completion protocol](verification/v1.2.0-report.json) records final observed results. Executable references, configuration templates and source-reviewed guides are distinct; a guide is not counted as a deployed control. Hosted CI is configured, not claimed to have run before publication.
+Every payload file is classified in [coverage.json](verification/coverage.json). [Claims and limitations](verification/claims.json) connect mechanisms to named checks and standards. The [historical v1.2.0 completion protocol](verification/v1.2.0-report.json) records final observed results. Executable references, configuration templates and source-reviewed guides are distinct; a guide is not counted as a deployed control. For published **v1.9.5**, [the exact tag CI run](https://github.com/MrMarshalRF/amqic_base_cybersec_for_development/actions/runs/46389352083) passed before [the release was published](https://github.com/MrMarshalRF/amqic_base_cybersec_for_development/releases/tag/v1.9.5): Node.js 22/24 on Linux and Windows, plus the isolated all-local laboratory job. The release includes a [CI evidence archive](https://github.com/MrMarshalRF/amqic_base_cybersec_for_development/releases/download/v1.9.5/control-evidence-v1.9.5.zip) bound to that commit and registry. These links identify the tested release rather than claiming that later edits were part of its run.
 
 ### Signed release verification
 
@@ -380,12 +384,4 @@ The badges above display public GitHub repository data.
 
 ### Optional support
 
-The address list is also available as [wallets.txt](wallets.txt). First verify the maintainer's signature on [SHA256SUMS](SHA256SUMS) through [AMQIC verification](https://amqic.ai/pages/request-verification), then check that the hash of wallets.txt matches its registry entry before relying on the addresses.
-
-I do not ask for money or sell anything from my own public products. This is part of my code of ethics. However, if anyone would like to support the development of cybersecurity, science, and volunteer work, I am providing cryptocurrency wallet addresses for contributions. Any help, in any amount, would be the best way to thank me for my efforts.
-
-| Asset | Network | Wallet address |
-| --- | --- | --- |
-| USDT | TRC20 | `TTu2KEobZW3hv8RaX2VaWz4Fkj8hQ1Wjqx` |
-| BTC | Bitcoin | `19BvhiToixuGvVsVw1fZTiDdAPnXhHJzG3` |
-| ETH | Ethereum | `0xf26b834094b9509d5ec3131759ecb64fb45f7405` |
+See [SUPPORT.md](SUPPORT.md) for optional support and address-verification instructions.
