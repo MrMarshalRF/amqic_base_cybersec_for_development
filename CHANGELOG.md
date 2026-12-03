@@ -4,7 +4,7 @@ This file records user-visible additions, changes and validation notes by versio
 
 ## Unreleased
 
-- Improve README evidence navigation and published-CI references; move optional support details into a separate document.
+- Improve README evidence navigation, badges and published-CI references; consolidate optional support details in SUPPORT.md.
 
 ## v1.9.5
 

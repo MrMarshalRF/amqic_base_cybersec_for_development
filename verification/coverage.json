@@ -2135,15 +2135,6 @@
       "scope": "Final evidence projection, covered by payload SHA256SUMS. Excluded from executable source identity to avoid self-reference; this file is not an executed test."
     },
     {
-      "path": "wallets.txt",
-      "category": "source-reviewed-documentation",
-      "checks": [
-        "coverage-membership",
-        "sha256-registry"
-      ],
-      "scope": "Source-reviewed guidance or contributor metadata; integrity and membership only, no runtime feature claim."
-    },
-    {
       "path": "docs/EXTERNAL-RECON-DEGRADATION.md",
       "category": "source-reviewed-documentation",
       "checks": [
@@ -2326,7 +2317,7 @@
         "coverage-membership",
         "sha256-registry"
       ],
-      "scope": "Editorial and link review; wallet/network strings preserved from README and compared with wallets.txt. Registry authentication remains separate; no payment or wallet operation."
+      "scope": "Editorial and link review; asset/network/address strings preserved from the previously verified support snapshot. Authenticate the registry, then compare the SUPPORT.md hash. No payment or wallet operation."
     }
   ]
 }

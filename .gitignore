@@ -196,7 +196,7 @@ infra/nginx/nginx.conf
 infra/container/app
 
 # Intentional public release files stay versioned: LICENSE, AGENTS.md, tests,
-# wallets.txt, SHA256SUMS, detached .sig files and reviewed public trust keys.
+# SUPPORT.md, SHA256SUMS, detached .sig files and reviewed public trust keys.
 # Git metadata is handled by Git itself; this file does not configure HTTP access.
 
 # Exact filenames reserved for reviewed public release-verification keys.
