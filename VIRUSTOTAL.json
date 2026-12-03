@@ -2,7 +2,7 @@
   "all_supported_engines_completed_without_error": false,
   "complete": true,
   "counts": {
-    "completed": 261,
+    "completed": 262,
     "generated_metadata": 3
   },
   "engine_category_totals": {
@@ -12,10 +12,10 @@
     "malicious": 0,
     "suspicious": 0,
     "timeout": 61,
-    "type-unsupported": 3377,
-    "undetected": 15827
+    "type-unsupported": 3394,
+    "undetected": 15887
   },
-  "file_count": 264,
+  "file_count": 265,
   "files": [
     {
       "analysis_date": 1794562410,
@@ -5511,14 +5511,14 @@
       "status": "completed"
     },
     {
-      "analysis_date": 1796004606,
+      "analysis_date": 1796336846,
       "analysis_id": null,
-      "analysis_time": "2026-11-30T02:10:06+00:00",
+      "analysis_time": "2026-12-03T22:27:26+00:00",
       "engines": [
         {
           "category": "undetected",
           "engine_name": "ALYac",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "2.0.0.10",
           "id": "ALYac",
           "method": "blacklist",
@@ -5527,8 +5527,8 @@
         {
           "category": "type-unsupported",
           "engine_name": "APEX",
-          "engine_update": "20261128",
-          "engine_version": "6.847",
+          "engine_update": "20261201",
+          "engine_version": "6.848",
           "id": "APEX",
           "method": "blacklist",
           "result": null
@@ -5536,7 +5536,7 @@
         {
           "category": "undetected",
           "engine_name": "AVG",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "23.9.8494.0",
           "id": "AVG",
           "method": "blacklist",
@@ -5554,8 +5554,8 @@
         {
           "category": "undetected",
           "engine_name": "AhnLab-V3",
-          "engine_update": "20261130",
-          "engine_version": "3.30.3.10716",
+          "engine_update": "20261203",
+          "engine_version": "3.31.0.10739",
           "id": "AhnLab-V3",
           "method": "blacklist",
           "result": null
@@ -5563,7 +5563,7 @@
         {
           "category": "undetected",
           "engine_name": "Antiy-AVL",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "3.0",
           "id": "Antiy-AVL",
           "method": "blacklist",
@@ -5572,7 +5572,7 @@
         {
           "category": "undetected",
           "engine_name": "Arcabit",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "2025.0.0.23",
           "id": "Arcabit",
           "method": "blacklist",
@@ -5581,7 +5581,7 @@
         {
           "category": "undetected",
           "engine_name": "Avast",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "23.9.8494.0",
           "id": "Avast",
           "method": "blacklist",
@@ -5590,8 +5590,8 @@
         {
           "category": "type-unsupported",
           "engine_name": "Avast-Mobile",
-          "engine_update": "20261129",
-          "engine_version": "261129-02",
+          "engine_update": "20261203",
+          "engine_version": "261202-02",
           "id": "Avast-Mobile",
           "method": "blacklist",
           "result": null
@@ -5599,7 +5599,7 @@
         {
           "category": "undetected",
           "engine_name": "Avira",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "8.3.3.24",
           "id": "Avira",
           "method": "blacklist",
@@ -5608,7 +5608,7 @@
         {
           "category": "undetected",
           "engine_name": "BitDefender",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "7.2",
           "id": "BitDefender",
           "method": "blacklist",
@@ -5626,7 +5626,7 @@
         {
           "category": "undetected",
           "engine_name": "Bkav",
-          "engine_update": "20261128",
+          "engine_update": "20261203",
           "engine_version": "8.2.40(8338)",
           "id": "Bkav",
           "method": "blacklist",
@@ -5635,7 +5635,7 @@
         {
           "category": "undetected",
           "engine_name": "CAT-QuickHeal",
-          "engine_update": "20261129",
+          "engine_update": "20261202",
           "engine_version": "22.00",
           "id": "CAT-QuickHeal",
           "method": "blacklist",
@@ -5644,7 +5644,7 @@
         {
           "category": "undetected",
           "engine_name": "CMC",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "2.4.2022.1",
           "id": "CMC",
           "method": "blacklist",
@@ -5653,7 +5653,7 @@
         {
           "category": "undetected",
           "engine_name": "CTX",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "2026.10.27.1",
           "id": "CTX",
           "method": "blacklist",
@@ -5662,7 +5662,7 @@
         {
           "category": "undetected",
           "engine_name": "ClamAV",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "1.5.5.0",
           "id": "ClamAV",
           "method": "blacklist",
@@ -5680,7 +5680,7 @@
         {
           "category": "type-unsupported",
           "engine_name": "Cylance",
-          "engine_update": "20261126",
+          "engine_update": "20261202",
           "engine_version": "3.0.0.0",
           "id": "Cylance",
           "method": "blacklist",
@@ -5689,7 +5689,7 @@
         {
           "category": "undetected",
           "engine_name": "Cynet",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "4.0.3.4",
           "id": "Cynet",
           "method": "blacklist",
@@ -5707,8 +5707,8 @@
         {
           "category": "undetected",
           "engine_name": "DrWeb",
-          "engine_update": "20261129",
-          "engine_version": "7.0.76.8280",
+          "engine_update": "20261203",
+          "engine_version": "7.0.77.11251",
           "id": "DrWeb",
           "method": "blacklist",
           "result": null
@@ -5716,7 +5716,7 @@
         {
           "category": "undetected",
           "engine_name": "ESET-NOD32",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "18.2.18.0",
           "id": "ESET-NOD32",
           "method": "blacklist",
@@ -5725,8 +5725,8 @@
         {
           "category": "type-unsupported",
           "engine_name": "Elastic",
-          "engine_update": "20261127",
-          "engine_version": "4.0.303",
+          "engine_update": "20261203",
+          "engine_version": "4.0.305",
           "id": "Elastic",
           "method": "blacklist",
           "result": null
@@ -5734,7 +5734,7 @@
         {
           "category": "undetected",
           "engine_name": "Emsisoft",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "2024.8.0.61147",
           "id": "Emsisoft",
           "method": "blacklist",
@@ -5743,7 +5743,7 @@
         {
           "category": "undetected",
           "engine_name": "F-Secure",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "18.10.1547.307",
           "id": "F-Secure",
           "method": "blacklist",
@@ -5752,7 +5752,7 @@
         {
           "category": "undetected",
           "engine_name": "Fortinet",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "7.0.48.0",
           "id": "Fortinet",
           "method": "blacklist",
@@ -5761,8 +5761,8 @@
         {
           "category": "undetected",
           "engine_name": "GData",
-          "engine_update": "20261130",
-          "engine_version": "GD:27.46894AVA:64.32280",
+          "engine_update": "20261203",
+          "engine_version": "GD:27.46937AVA:64.32298",
           "id": "GData",
           "method": "blacklist",
           "result": null
@@ -5770,8 +5770,8 @@
         {
           "category": "undetected",
           "engine_name": "Google",
-          "engine_update": "20261130",
-          "engine_version": "1795993373",
+          "engine_update": "20261203",
+          "engine_version": "1796329910",
           "id": "Google",
           "method": "blacklist",
           "result": null
@@ -5779,8 +5779,8 @@
         {
           "category": "undetected",
           "engine_name": "Gridinsoft",
-          "engine_update": "20261129",
-          "engine_version": "1.0.262.174",
+          "engine_update": "20261203",
+          "engine_version": "1.0.263.174",
           "id": "Gridinsoft",
           "method": "blacklist",
           "result": null
@@ -5788,7 +5788,7 @@
         {
           "category": "undetected",
           "engine_name": "Ikarus",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "6.5.4.0",
           "id": "Ikarus",
           "method": "blacklist",
@@ -5797,7 +5797,7 @@
         {
           "category": "undetected",
           "engine_name": "Jiangmin",
-          "engine_update": "20261129",
+          "engine_update": "20261202",
           "engine_version": "16.0.100",
           "id": "Jiangmin",
           "method": "blacklist",
@@ -5806,8 +5806,8 @@
         {
           "category": "undetected",
           "engine_name": "K7AntiVirus",
-          "engine_update": "20261129",
-          "engine_version": "14.97.61641",
+          "engine_update": "20261203",
+          "engine_version": "14.99.61683",
           "id": "K7AntiVirus",
           "method": "blacklist",
           "result": null
@@ -5815,8 +5815,8 @@
         {
           "category": "undetected",
           "engine_name": "K7GW",
-          "engine_update": "20261129",
-          "engine_version": "14.97.61641",
+          "engine_update": "20261203",
+          "engine_version": "14.99.61683",
           "id": "K7GW",
           "method": "blacklist",
           "result": null
@@ -5824,7 +5824,7 @@
         {
           "category": "undetected",
           "engine_name": "Kaspersky",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "22.0.1.28",
           "id": "Kaspersky",
           "method": "blacklist",
@@ -5833,7 +5833,7 @@
         {
           "category": "undetected",
           "engine_name": "Kingsoft",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "None",
           "id": "Kingsoft",
           "method": "blacklist",
@@ -5842,7 +5842,7 @@
         {
           "category": "undetected",
           "engine_name": "Lionic",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "8.16",
           "id": "Lionic",
           "method": "blacklist",
@@ -5851,8 +5851,8 @@
         {
           "category": "undetected",
           "engine_name": "Malwarebytes",
-          "engine_update": "20261129",
-          "engine_version": "3.1.0.301",
+          "engine_update": "20261203",
+          "engine_version": "3.1.0.303",
           "id": "Malwarebytes",
           "method": "blacklist",
           "result": null
@@ -5860,7 +5860,7 @@
         {
           "category": "undetected",
           "engine_name": "MaxSecure",
-          "engine_update": "20261127",
+          "engine_update": "20261203",
           "engine_version": "4.0.3.0",
           "id": "MaxSecure",
           "method": "blacklist",
@@ -5869,7 +5869,7 @@
         {
           "category": "undetected",
           "engine_name": "McAfeeD",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "1.2.0.17082",
           "id": "McAfeeD",
           "method": "blacklist",
@@ -5878,7 +5878,7 @@
         {
           "category": "undetected",
           "engine_name": "MicroWorld-eScan",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "14.0.409.0",
           "id": "MicroWorld-eScan",
           "method": "blacklist",
@@ -5887,7 +5887,7 @@
         {
           "category": "undetected",
           "engine_name": "Microsoft",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "1.26100",
           "id": "Microsoft",
           "method": "blacklist",
@@ -5896,7 +5896,7 @@
         {
           "category": "undetected",
           "engine_name": "NANO-Antivirus",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "1.0.170.26895",
           "id": "NANO-Antivirus",
           "method": "blacklist",
@@ -5905,7 +5905,7 @@
         {
           "category": "type-unsupported",
           "engine_name": "Paloalto",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "0.9.0.1003",
           "id": "Paloalto",
           "method": "blacklist",
@@ -5914,7 +5914,7 @@
         {
           "category": "undetected",
           "engine_name": "Panda",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "4.6.4.2",
           "id": "Panda",
           "method": "blacklist",
@@ -5923,7 +5923,7 @@
         {
           "category": "undetected",
           "engine_name": "Rising",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "25.0.0.28",
           "id": "Rising",
           "method": "blacklist",
@@ -5932,7 +5932,7 @@
         {
           "category": "undetected",
           "engine_name": "SUPERAntiSpyware",
-          "engine_update": "20261126",
+          "engine_update": "20261203",
           "engine_version": "5.6.0.1032",
           "id": "SUPERAntiSpyware",
           "method": "blacklist",
@@ -5941,7 +5941,7 @@
         {
           "category": "undetected",
           "engine_name": "Sangfor",
-          "engine_update": "20261127",
+          "engine_update": "20261201",
           "engine_version": "2.22.3.0",
           "id": "Sangfor",
           "method": "blacklist",
@@ -5959,7 +5959,7 @@
         {
           "category": "undetected",
           "engine_name": "Skyhigh",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "v2021.2.0+4045",
           "id": "Skyhigh",
           "method": "blacklist",
@@ -5968,7 +5968,7 @@
         {
           "category": "undetected",
           "engine_name": "Sophos",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "3.7.2.1",
           "id": "Sophos",
           "method": "blacklist",
@@ -5977,7 +5977,7 @@
         {
           "category": "undetected",
           "engine_name": "Symantec",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "1.22.0.0",
           "id": "Symantec",
           "method": "blacklist",
@@ -5995,8 +5995,8 @@
         {
           "category": "undetected",
           "engine_name": "TACHYON",
-          "engine_update": "20261130",
-          "engine_version": "2026-11-30.01",
+          "engine_update": "20261203",
+          "engine_version": "2026-12-03.02",
           "id": "TACHYON",
           "method": "blacklist",
           "result": null
@@ -6004,16 +6004,25 @@
         {
           "category": "undetected",
           "engine_name": "Tencent",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "1.0.0.1",
           "id": "Tencent",
           "method": "blacklist",
           "result": null
         },
         {
+          "category": "type-unsupported",
+          "engine_name": "Trapmine",
+          "engine_update": "20261201",
+          "engine_version": "4.0.18.0",
+          "id": "Trapmine",
+          "method": "blacklist",
+          "result": null
+        },
+        {
           "category": "undetected",
           "engine_name": "TrellixENS",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "6.0.6.653",
           "id": "TrellixENS",
           "method": "blacklist",
@@ -6022,7 +6031,7 @@
         {
           "category": "undetected",
           "engine_name": "TrendMicro",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "24.550.0.1002",
           "id": "TrendMicro",
           "method": "blacklist",
@@ -6031,7 +6040,7 @@
         {
           "category": "undetected",
           "engine_name": "TrendMicro-HouseCall",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "24.550.0.1002",
           "id": "TrendMicro-HouseCall",
           "method": "blacklist",
@@ -6040,7 +6049,7 @@
         {
           "category": "type-unsupported",
           "engine_name": "Trustlook",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "1.0",
           "id": "Trustlook",
           "method": "blacklist",
@@ -6049,8 +6058,8 @@
         {
           "category": "undetected",
           "engine_name": "VBA32",
-          "engine_update": "20261129",
-          "engine_version": "5.7.1",
+          "engine_update": "20261203",
+          "engine_version": "5.8.0",
           "id": "VBA32",
           "method": "blacklist",
           "result": null
@@ -6058,7 +6067,7 @@
         {
           "category": "undetected",
           "engine_name": "VIPRE",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "6.0.0.35",
           "id": "VIPRE",
           "method": "blacklist",
@@ -6067,7 +6076,7 @@
         {
           "category": "undetected",
           "engine_name": "Varist",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "6.6.1.3",
           "id": "Varist",
           "method": "blacklist",
@@ -6076,8 +6085,8 @@
         {
           "category": "undetected",
           "engine_name": "ViRobot",
-          "engine_update": "20261129",
-          "engine_version": "2026-11-30.00",
+          "engine_update": "20261203",
+          "engine_version": "2026-12-04.00",
           "id": "ViRobot",
           "method": "blacklist",
           "result": null
@@ -6085,8 +6094,8 @@
         {
           "category": "undetected",
           "engine_name": "VirIT",
-          "engine_update": "20261127",
-          "engine_version": "9.5.1349",
+          "engine_update": "20261203",
+          "engine_version": "9.5.1353",
           "id": "VirIT",
           "method": "blacklist",
           "result": null
@@ -6095,7 +6104,7 @@
           "category": "type-unsupported",
           "engine_name": "Webroot",
           "engine_update": "20250227",
-          "engine_version": "1.9.0.8",
+          "engine_version": "1.10.0.2",
           "id": "Webroot",
           "method": "blacklist",
           "result": null
@@ -6103,8 +6112,8 @@
         {
           "category": "undetected",
           "engine_name": "Xcitium",
-          "engine_update": "20261129",
-          "engine_version": "39147",
+          "engine_update": "20261203",
+          "engine_version": "39150",
           "id": "Xcitium",
           "method": "blacklist",
           "result": null
@@ -6112,17 +6121,17 @@
         {
           "category": "undetected",
           "engine_name": "Yandex",
-          "engine_update": "20261127",
+          "engine_update": "20261203",
           "engine_version": "5.5.2.24",
           "id": "Yandex",
           "method": "blacklist",
           "result": null
         },
         {
-          "category": "failure",
+          "category": "undetected",
           "engine_name": "Zillya",
-          "engine_update": "20261127",
-          "engine_version": "2.0.0.5739",
+          "engine_update": "20261203",
+          "engine_version": "2.0.0.5743",
           "id": "Zillya",
           "method": "blacklist",
           "result": null
@@ -6130,8 +6139,8 @@
         {
           "category": "undetected",
           "engine_name": "ZoneAlarm",
-          "engine_update": "20261129",
-          "engine_version": "6.29-121127253",
+          "engine_update": "20261203",
+          "engine_version": "6.29-121127381",
           "id": "ZoneAlarm",
           "method": "blacklist",
           "result": null
@@ -6139,7 +6148,7 @@
         {
           "category": "undetected",
           "engine_name": "Zoner",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "2.2.2.0",
           "id": "Zoner",
           "method": "blacklist",
@@ -6157,28 +6166,28 @@
         {
           "category": "undetected",
           "engine_name": "huorong",
-          "engine_update": "20261129",
-          "engine_version": "3a18a69:3a18a69:b8b50e3:b8b50e3",
+          "engine_update": "20261203",
+          "engine_version": "79c1c7c:79c1c7c:bb497e8:bb497e8",
           "id": "huorong",
           "method": "blacklist",
           "result": null
         }
       ],
-      "link": "https://www.virustotal.com/gui/file/6802cce05e979e3d8037d105028eff6c07ca9926e411b18e82a649c199bb525a",
+      "link": "https://www.virustotal.com/gui/file/fd628830961235e71a858230f215aad020904ce7064b3fb1b668def63f4b6ebf",
       "path": "CHANGELOG.md",
-      "retrieved_at": "2026-11-30T02:21:07.119758+00:00",
-      "sha256": "6802cce05e979e3d8037d105028eff6c07ca9926e411b18e82a649c199bb525a",
-      "size": 19006,
+      "retrieved_at": "2026-12-03T22:29:05.264427+00:00",
+      "sha256": "fd628830961235e71a858230f215aad020904ce7064b3fb1b668def63f4b6ebf",
+      "size": 19144,
       "source": "file-hash-reconciliation",
       "stats": {
         "confirmed-timeout": 0,
-        "failure": 1,
+        "failure": 0,
         "harmless": 0,
         "malicious": 0,
         "suspicious": 0,
         "timeout": 0,
-        "type-unsupported": 11,
-        "undetected": 60
+        "type-unsupported": 12,
+        "undetected": 61
       },
       "status": "completed"
     },
@@ -8925,14 +8934,14 @@
       "status": "completed"
     },
     {
-      "analysis_date": 1796004666,
+      "analysis_date": 1796336866,
       "analysis_id": null,
-      "analysis_time": "2026-11-30T02:11:06+00:00",
+      "analysis_time": "2026-12-03T22:27:46+00:00",
       "engines": [
         {
           "category": "undetected",
           "engine_name": "ALYac",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "2.0.0.10",
           "id": "ALYac",
           "method": "blacklist",
@@ -8941,8 +8950,8 @@
         {
           "category": "type-unsupported",
           "engine_name": "APEX",
-          "engine_update": "20261128",
-          "engine_version": "6.847",
+          "engine_update": "20261201",
+          "engine_version": "6.848",
           "id": "APEX",
           "method": "blacklist",
           "result": null
@@ -8950,7 +8959,7 @@
         {
           "category": "undetected",
           "engine_name": "AVG",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "23.9.8494.0",
           "id": "AVG",
           "method": "blacklist",
@@ -8968,8 +8977,8 @@
         {
           "category": "undetected",
           "engine_name": "AhnLab-V3",
-          "engine_update": "20261130",
-          "engine_version": "3.30.3.10716",
+          "engine_update": "20261203",
+          "engine_version": "3.31.0.10739",
           "id": "AhnLab-V3",
           "method": "blacklist",
           "result": null
@@ -8977,7 +8986,7 @@
         {
           "category": "undetected",
           "engine_name": "Antiy-AVL",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "3.0",
           "id": "Antiy-AVL",
           "method": "blacklist",
@@ -8986,7 +8995,7 @@
         {
           "category": "undetected",
           "engine_name": "Arcabit",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "2025.0.0.23",
           "id": "Arcabit",
           "method": "blacklist",
@@ -8995,7 +9004,7 @@
         {
           "category": "undetected",
           "engine_name": "Avast",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "23.9.8494.0",
           "id": "Avast",
           "method": "blacklist",
@@ -9004,8 +9013,8 @@
         {
           "category": "type-unsupported",
           "engine_name": "Avast-Mobile",
-          "engine_update": "20261129",
-          "engine_version": "261129-02",
+          "engine_update": "20261203",
+          "engine_version": "261202-02",
           "id": "Avast-Mobile",
           "method": "blacklist",
           "result": null
@@ -9013,7 +9022,7 @@
         {
           "category": "undetected",
           "engine_name": "Avira",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "8.3.3.24",
           "id": "Avira",
           "method": "blacklist",
@@ -9022,7 +9031,7 @@
         {
           "category": "undetected",
           "engine_name": "BitDefender",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "7.2",
           "id": "BitDefender",
           "method": "blacklist",
@@ -9040,7 +9049,7 @@
         {
           "category": "undetected",
           "engine_name": "Bkav",
-          "engine_update": "20261128",
+          "engine_update": "20261203",
           "engine_version": "8.2.40(8338)",
           "id": "Bkav",
           "method": "blacklist",
@@ -9049,7 +9058,7 @@
         {
           "category": "undetected",
           "engine_name": "CAT-QuickHeal",
-          "engine_update": "20261129",
+          "engine_update": "20261202",
           "engine_version": "22.00",
           "id": "CAT-QuickHeal",
           "method": "blacklist",
@@ -9058,7 +9067,7 @@
         {
           "category": "undetected",
           "engine_name": "CMC",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "2.4.2022.1",
           "id": "CMC",
           "method": "blacklist",
@@ -9067,7 +9076,7 @@
         {
           "category": "undetected",
           "engine_name": "CTX",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "2026.10.27.1",
           "id": "CTX",
           "method": "blacklist",
@@ -9076,7 +9085,7 @@
         {
           "category": "undetected",
           "engine_name": "ClamAV",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "1.5.5.0",
           "id": "ClamAV",
           "method": "blacklist",
@@ -9094,7 +9103,7 @@
         {
           "category": "type-unsupported",
           "engine_name": "Cylance",
-          "engine_update": "20261126",
+          "engine_update": "20261202",
           "engine_version": "3.0.0.0",
           "id": "Cylance",
           "method": "blacklist",
@@ -9103,7 +9112,7 @@
         {
           "category": "undetected",
           "engine_name": "Cynet",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "4.0.3.4",
           "id": "Cynet",
           "method": "blacklist",
@@ -9121,8 +9130,8 @@
         {
           "category": "undetected",
           "engine_name": "DrWeb",
-          "engine_update": "20261129",
-          "engine_version": "7.0.76.8280",
+          "engine_update": "20261203",
+          "engine_version": "7.0.77.11251",
           "id": "DrWeb",
           "method": "blacklist",
           "result": null
@@ -9130,7 +9139,7 @@
         {
           "category": "undetected",
           "engine_name": "ESET-NOD32",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "18.2.18.0",
           "id": "ESET-NOD32",
           "method": "blacklist",
@@ -9139,8 +9148,8 @@
         {
           "category": "type-unsupported",
           "engine_name": "Elastic",
-          "engine_update": "20261127",
-          "engine_version": "4.0.303",
+          "engine_update": "20261203",
+          "engine_version": "4.0.305",
           "id": "Elastic",
           "method": "blacklist",
           "result": null
@@ -9148,7 +9157,7 @@
         {
           "category": "undetected",
           "engine_name": "Emsisoft",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "2024.8.0.61147",
           "id": "Emsisoft",
           "method": "blacklist",
@@ -9157,7 +9166,7 @@
         {
           "category": "undetected",
           "engine_name": "F-Secure",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "18.10.1547.307",
           "id": "F-Secure",
           "method": "blacklist",
@@ -9166,7 +9175,7 @@
         {
           "category": "undetected",
           "engine_name": "Fortinet",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "7.0.48.0",
           "id": "Fortinet",
           "method": "blacklist",
@@ -9175,8 +9184,8 @@
         {
           "category": "undetected",
           "engine_name": "GData",
-          "engine_update": "20261130",
-          "engine_version": "GD:27.46896AVA:64.32281",
+          "engine_update": "20261203",
+          "engine_version": "GD:27.46937AVA:64.32298",
           "id": "GData",
           "method": "blacklist",
           "result": null
@@ -9184,8 +9193,8 @@
         {
           "category": "undetected",
           "engine_name": "Google",
-          "engine_update": "20261130",
-          "engine_version": "1795993373",
+          "engine_update": "20261203",
+          "engine_version": "1796329910",
           "id": "Google",
           "method": "blacklist",
           "result": null
@@ -9193,8 +9202,8 @@
         {
           "category": "undetected",
           "engine_name": "Gridinsoft",
-          "engine_update": "20261129",
-          "engine_version": "1.0.262.174",
+          "engine_update": "20261203",
+          "engine_version": "1.0.263.174",
           "id": "Gridinsoft",
           "method": "blacklist",
           "result": null
@@ -9202,7 +9211,7 @@
         {
           "category": "undetected",
           "engine_name": "Ikarus",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "6.5.4.0",
           "id": "Ikarus",
           "method": "blacklist",
@@ -9211,7 +9220,7 @@
         {
           "category": "undetected",
           "engine_name": "Jiangmin",
-          "engine_update": "20261129",
+          "engine_update": "20261202",
           "engine_version": "16.0.100",
           "id": "Jiangmin",
           "method": "blacklist",
@@ -9220,8 +9229,8 @@
         {
           "category": "undetected",
           "engine_name": "K7AntiVirus",
-          "engine_update": "20261129",
-          "engine_version": "14.97.61641",
+          "engine_update": "20261203",
+          "engine_version": "14.99.61683",
           "id": "K7AntiVirus",
           "method": "blacklist",
           "result": null
@@ -9229,8 +9238,8 @@
         {
           "category": "undetected",
           "engine_name": "K7GW",
-          "engine_update": "20261129",
-          "engine_version": "14.97.61641",
+          "engine_update": "20261203",
+          "engine_version": "14.99.61683",
           "id": "K7GW",
           "method": "blacklist",
           "result": null
@@ -9238,7 +9247,7 @@
         {
           "category": "undetected",
           "engine_name": "Kaspersky",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "22.0.1.28",
           "id": "Kaspersky",
           "method": "blacklist",
@@ -9247,7 +9256,7 @@
         {
           "category": "undetected",
           "engine_name": "Kingsoft",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "None",
           "id": "Kingsoft",
           "method": "blacklist",
@@ -9256,7 +9265,7 @@
         {
           "category": "undetected",
           "engine_name": "Lionic",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "8.16",
           "id": "Lionic",
           "method": "blacklist",
@@ -9265,8 +9274,8 @@
         {
           "category": "undetected",
           "engine_name": "Malwarebytes",
-          "engine_update": "20261129",
-          "engine_version": "3.1.0.301",
+          "engine_update": "20261203",
+          "engine_version": "3.1.0.303",
           "id": "Malwarebytes",
           "method": "blacklist",
           "result": null
@@ -9274,7 +9283,7 @@
         {
           "category": "undetected",
           "engine_name": "MaxSecure",
-          "engine_update": "20261127",
+          "engine_update": "20261203",
           "engine_version": "4.0.3.0",
           "id": "MaxSecure",
           "method": "blacklist",
@@ -9283,7 +9292,7 @@
         {
           "category": "undetected",
           "engine_name": "McAfeeD",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "1.2.0.17082",
           "id": "McAfeeD",
           "method": "blacklist",
@@ -9292,7 +9301,7 @@
         {
           "category": "undetected",
           "engine_name": "MicroWorld-eScan",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "14.0.409.0",
           "id": "MicroWorld-eScan",
           "method": "blacklist",
@@ -9301,7 +9310,7 @@
         {
           "category": "undetected",
           "engine_name": "Microsoft",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "1.26100",
           "id": "Microsoft",
           "method": "blacklist",
@@ -9310,7 +9319,7 @@
         {
           "category": "undetected",
           "engine_name": "NANO-Antivirus",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "1.0.170.26895",
           "id": "NANO-Antivirus",
           "method": "blacklist",
@@ -9319,7 +9328,7 @@
         {
           "category": "type-unsupported",
           "engine_name": "Paloalto",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "0.9.0.1003",
           "id": "Paloalto",
           "method": "blacklist",
@@ -9328,7 +9337,7 @@
         {
           "category": "undetected",
           "engine_name": "Panda",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "4.6.4.2",
           "id": "Panda",
           "method": "blacklist",
@@ -9337,7 +9346,7 @@
         {
           "category": "undetected",
           "engine_name": "Rising",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "25.0.0.28",
           "id": "Rising",
           "method": "blacklist",
@@ -9346,7 +9355,7 @@
         {
           "category": "undetected",
           "engine_name": "SUPERAntiSpyware",
-          "engine_update": "20261126",
+          "engine_update": "20261203",
           "engine_version": "5.6.0.1032",
           "id": "SUPERAntiSpyware",
           "method": "blacklist",
@@ -9355,7 +9364,7 @@
         {
           "category": "undetected",
           "engine_name": "Sangfor",
-          "engine_update": "20261127",
+          "engine_update": "20261201",
           "engine_version": "2.22.3.0",
           "id": "Sangfor",
           "method": "blacklist",
@@ -9373,7 +9382,7 @@
         {
           "category": "undetected",
           "engine_name": "Skyhigh",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "v2021.2.0+4045",
           "id": "Skyhigh",
           "method": "blacklist",
@@ -9382,7 +9391,7 @@
         {
           "category": "undetected",
           "engine_name": "Sophos",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "3.7.2.1",
           "id": "Sophos",
           "method": "blacklist",
@@ -9391,7 +9400,7 @@
         {
           "category": "undetected",
           "engine_name": "Symantec",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "1.22.0.0",
           "id": "Symantec",
           "method": "blacklist",
@@ -9409,8 +9418,8 @@
         {
           "category": "undetected",
           "engine_name": "TACHYON",
-          "engine_update": "20261130",
-          "engine_version": "2026-11-30.01",
+          "engine_update": "20261203",
+          "engine_version": "2026-12-03.02",
           "id": "TACHYON",
           "method": "blacklist",
           "result": null
@@ -9418,16 +9427,25 @@
         {
           "category": "undetected",
           "engine_name": "Tencent",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "1.0.0.1",
           "id": "Tencent",
           "method": "blacklist",
           "result": null
         },
         {
+          "category": "type-unsupported",
+          "engine_name": "Trapmine",
+          "engine_update": "20261201",
+          "engine_version": "4.0.18.0",
+          "id": "Trapmine",
+          "method": "blacklist",
+          "result": null
+        },
+        {
           "category": "undetected",
           "engine_name": "TrellixENS",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "6.0.6.653",
           "id": "TrellixENS",
           "method": "blacklist",
@@ -9436,7 +9454,7 @@
         {
           "category": "undetected",
           "engine_name": "TrendMicro",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "24.550.0.1002",
           "id": "TrendMicro",
           "method": "blacklist",
@@ -9445,7 +9463,7 @@
         {
           "category": "undetected",
           "engine_name": "TrendMicro-HouseCall",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "24.550.0.1002",
           "id": "TrendMicro-HouseCall",
           "method": "blacklist",
@@ -9454,7 +9472,7 @@
         {
           "category": "type-unsupported",
           "engine_name": "Trustlook",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "1.0",
           "id": "Trustlook",
           "method": "blacklist",
@@ -9463,8 +9481,8 @@
         {
           "category": "undetected",
           "engine_name": "VBA32",
-          "engine_update": "20261129",
-          "engine_version": "5.7.1",
+          "engine_update": "20261203",
+          "engine_version": "5.8.0",
           "id": "VBA32",
           "method": "blacklist",
           "result": null
@@ -9472,7 +9490,7 @@
         {
           "category": "undetected",
           "engine_name": "VIPRE",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "6.0.0.35",
           "id": "VIPRE",
           "method": "blacklist",
@@ -9481,7 +9499,7 @@
         {
           "category": "undetected",
           "engine_name": "Varist",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "6.6.1.3",
           "id": "Varist",
           "method": "blacklist",
@@ -9490,8 +9508,8 @@
         {
           "category": "undetected",
           "engine_name": "ViRobot",
-          "engine_update": "20261129",
-          "engine_version": "2026-11-30.00",
+          "engine_update": "20261203",
+          "engine_version": "2026-12-04.00",
           "id": "ViRobot",
           "method": "blacklist",
           "result": null
@@ -9499,8 +9517,8 @@
         {
           "category": "undetected",
           "engine_name": "VirIT",
-          "engine_update": "20261127",
-          "engine_version": "9.5.1349",
+          "engine_update": "20261203",
+          "engine_version": "9.5.1353",
           "id": "VirIT",
           "method": "blacklist",
           "result": null
@@ -9517,8 +9535,8 @@
         {
           "category": "undetected",
           "engine_name": "Xcitium",
-          "engine_update": "20261129",
-          "engine_version": "39147",
+          "engine_update": "20261203",
+          "engine_version": "39150",
           "id": "Xcitium",
           "method": "blacklist",
           "result": null
@@ -9526,7 +9544,7 @@
         {
           "category": "undetected",
           "engine_name": "Yandex",
-          "engine_update": "20261127",
+          "engine_update": "20261203",
           "engine_version": "5.5.2.24",
           "id": "Yandex",
           "method": "blacklist",
@@ -9535,8 +9553,8 @@
         {
           "category": "undetected",
           "engine_name": "Zillya",
-          "engine_update": "20261127",
-          "engine_version": "2.0.0.5739",
+          "engine_update": "20261203",
+          "engine_version": "2.0.0.5743",
           "id": "Zillya",
           "method": "blacklist",
           "result": null
@@ -9544,8 +9562,8 @@
         {
           "category": "undetected",
           "engine_name": "ZoneAlarm",
-          "engine_update": "20261129",
-          "engine_version": "6.29-121127253",
+          "engine_update": "20261203",
+          "engine_version": "6.29-121127381",
           "id": "ZoneAlarm",
           "method": "blacklist",
           "result": null
@@ -9553,7 +9571,7 @@
         {
           "category": "undetected",
           "engine_name": "Zoner",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "2.2.2.0",
           "id": "Zoner",
           "method": "blacklist",
@@ -9571,18 +9589,18 @@
         {
           "category": "undetected",
           "engine_name": "huorong",
-          "engine_update": "20261129",
-          "engine_version": "3a18a69:3a18a69:b8b50e3:b8b50e3",
+          "engine_update": "20261203",
+          "engine_version": "79c1c7c:79c1c7c:bb497e8:bb497e8",
           "id": "huorong",
           "method": "blacklist",
           "result": null
         }
       ],
-      "link": "https://www.virustotal.com/gui/file/1497aa1f4044ded2d8573f9af42f70d5401686814a7acb44e292840a84573330",
+      "link": "https://www.virustotal.com/gui/file/a6624a2f3904fa7aa40247bb3b99f854310a2a5813b5a5052dcf966a25ed2be0",
       "path": "README.md",
-      "retrieved_at": "2026-11-30T02:22:08.058111+00:00",
-      "sha256": "1497aa1f4044ded2d8573f9af42f70d5401686814a7acb44e292840a84573330",
-      "size": 39014,
+      "retrieved_at": "2026-12-03T22:29:24.718548+00:00",
+      "sha256": "a6624a2f3904fa7aa40247bb3b99f854310a2a5813b5a5052dcf966a25ed2be0",
+      "size": 39373,
       "source": "file-hash-reconciliation",
       "stats": {
         "confirmed-timeout": 0,
@@ -9591,7 +9609,7 @@
         "malicious": 0,
         "suspicious": 0,
         "timeout": 0,
-        "type-unsupported": 11,
+        "type-unsupported": 12,
         "undetected": 61
       },
       "status": "completed"
@@ -10964,6 +10982,687 @@
       "sha256": null,
       "size": null,
       "status": "generated_metadata"
+    },
+    {
+      "analysis_date": 1796336886,
+      "analysis_id": null,
+      "analysis_time": "2026-12-03T22:28:06+00:00",
+      "engines": [
+        {
+          "category": "undetected",
+          "engine_name": "ALYac",
+          "engine_update": "20261203",
+          "engine_version": "2.0.0.10",
+          "id": "ALYac",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "type-unsupported",
+          "engine_name": "APEX",
+          "engine_update": "20261201",
+          "engine_version": "6.848",
+          "id": "APEX",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "AVG",
+          "engine_update": "20261203",
+          "engine_version": "23.9.8494.0",
+          "id": "AVG",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Acronis",
+          "engine_update": "20240328",
+          "engine_version": "1.2.0.121",
+          "id": "Acronis",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "AhnLab-V3",
+          "engine_update": "20261203",
+          "engine_version": "3.31.0.10739",
+          "id": "AhnLab-V3",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Antiy-AVL",
+          "engine_update": "20261203",
+          "engine_version": "3.0",
+          "id": "Antiy-AVL",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Arcabit",
+          "engine_update": "20261203",
+          "engine_version": "2025.0.0.23",
+          "id": "Arcabit",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Avast",
+          "engine_update": "20261203",
+          "engine_version": "23.9.8494.0",
+          "id": "Avast",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "type-unsupported",
+          "engine_name": "Avast-Mobile",
+          "engine_update": "20261203",
+          "engine_version": "261202-02",
+          "id": "Avast-Mobile",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Avira",
+          "engine_update": "20261203",
+          "engine_version": "8.3.3.24",
+          "id": "Avira",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "BitDefender",
+          "engine_update": "20261203",
+          "engine_version": "7.2",
+          "id": "BitDefender",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "type-unsupported",
+          "engine_name": "BitDefenderFalx",
+          "engine_update": "20261022",
+          "engine_version": "2.0.936",
+          "id": "BitDefenderFalx",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Bkav",
+          "engine_update": "20261203",
+          "engine_version": "8.2.40(8338)",
+          "id": "Bkav",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "CAT-QuickHeal",
+          "engine_update": "20261202",
+          "engine_version": "22.00",
+          "id": "CAT-QuickHeal",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "CMC",
+          "engine_update": "20261203",
+          "engine_version": "2.4.2022.1",
+          "id": "CMC",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "CTX",
+          "engine_update": "20261203",
+          "engine_version": "2026.10.27.1",
+          "id": "CTX",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "ClamAV",
+          "engine_update": "20261203",
+          "engine_version": "1.5.5.0",
+          "id": "ClamAV",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "CrowdStrike",
+          "engine_update": "20251219",
+          "engine_version": "1.0",
+          "id": "CrowdStrike",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "type-unsupported",
+          "engine_name": "Cylance",
+          "engine_update": "20261202",
+          "engine_version": "3.0.0.0",
+          "id": "Cylance",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Cynet",
+          "engine_update": "20261203",
+          "engine_version": "4.0.3.4",
+          "id": "Cynet",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "type-unsupported",
+          "engine_name": "DeepInstinct",
+          "engine_update": "20260614",
+          "engine_version": "5.0.0.8",
+          "id": "DeepInstinct",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "DrWeb",
+          "engine_update": "20261203",
+          "engine_version": "7.0.77.11251",
+          "id": "DrWeb",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "ESET-NOD32",
+          "engine_update": "20261203",
+          "engine_version": "18.2.18.0",
+          "id": "ESET-NOD32",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "type-unsupported",
+          "engine_name": "Elastic",
+          "engine_update": "20261203",
+          "engine_version": "4.0.305",
+          "id": "Elastic",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Emsisoft",
+          "engine_update": "20261203",
+          "engine_version": "2024.8.0.61147",
+          "id": "Emsisoft",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "F-Secure",
+          "engine_update": "20261203",
+          "engine_version": "18.10.1547.307",
+          "id": "F-Secure",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Fortinet",
+          "engine_update": "20261203",
+          "engine_version": "7.0.48.0",
+          "id": "Fortinet",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "GData",
+          "engine_update": "20261203",
+          "engine_version": "GD:27.46937AVA:64.32298",
+          "id": "GData",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Google",
+          "engine_update": "20261203",
+          "engine_version": "1796329910",
+          "id": "Google",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Gridinsoft",
+          "engine_update": "20261203",
+          "engine_version": "1.0.263.174",
+          "id": "Gridinsoft",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Ikarus",
+          "engine_update": "20261203",
+          "engine_version": "6.5.4.0",
+          "id": "Ikarus",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Jiangmin",
+          "engine_update": "20261202",
+          "engine_version": "16.0.100",
+          "id": "Jiangmin",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "K7AntiVirus",
+          "engine_update": "20261203",
+          "engine_version": "14.99.61683",
+          "id": "K7AntiVirus",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "K7GW",
+          "engine_update": "20261203",
+          "engine_version": "14.99.61683",
+          "id": "K7GW",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Kaspersky",
+          "engine_update": "20261203",
+          "engine_version": "22.0.1.28",
+          "id": "Kaspersky",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Kingsoft",
+          "engine_update": "20261203",
+          "engine_version": "None",
+          "id": "Kingsoft",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Lionic",
+          "engine_update": "20261203",
+          "engine_version": "8.16",
+          "id": "Lionic",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Malwarebytes",
+          "engine_update": "20261203",
+          "engine_version": "3.1.0.303",
+          "id": "Malwarebytes",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "type-unsupported",
+          "engine_name": "MaxSecure",
+          "engine_update": "20261203",
+          "engine_version": "4.0.3.0",
+          "id": "MaxSecure",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "McAfeeD",
+          "engine_update": "20261203",
+          "engine_version": "1.2.0.17082",
+          "id": "McAfeeD",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "MicroWorld-eScan",
+          "engine_update": "20261203",
+          "engine_version": "14.0.409.0",
+          "id": "MicroWorld-eScan",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Microsoft",
+          "engine_update": "20261203",
+          "engine_version": "1.26100",
+          "id": "Microsoft",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "NANO-Antivirus",
+          "engine_update": "20261203",
+          "engine_version": "1.0.170.26895",
+          "id": "NANO-Antivirus",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "type-unsupported",
+          "engine_name": "Paloalto",
+          "engine_update": "20261203",
+          "engine_version": "0.9.0.1003",
+          "id": "Paloalto",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Panda",
+          "engine_update": "20261203",
+          "engine_version": "4.6.4.2",
+          "id": "Panda",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Rising",
+          "engine_update": "20261203",
+          "engine_version": "25.0.0.28",
+          "id": "Rising",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "SUPERAntiSpyware",
+          "engine_update": "20261203",
+          "engine_version": "5.6.0.1032",
+          "id": "SUPERAntiSpyware",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Sangfor",
+          "engine_update": "20261201",
+          "engine_version": "2.22.3.0",
+          "id": "Sangfor",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "type-unsupported",
+          "engine_name": "SentinelOne",
+          "engine_update": "20260924",
+          "engine_version": "7.8.0.2",
+          "id": "SentinelOne",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Skyhigh",
+          "engine_update": "20261203",
+          "engine_version": "v2021.2.0+4045",
+          "id": "Skyhigh",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Sophos",
+          "engine_update": "20261203",
+          "engine_version": "3.7.2.1",
+          "id": "Sophos",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Symantec",
+          "engine_update": "20261203",
+          "engine_version": "1.22.0.0",
+          "id": "Symantec",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "type-unsupported",
+          "engine_name": "SymantecMobileInsight",
+          "engine_update": "20260123",
+          "engine_version": "2.0",
+          "id": "SymantecMobileInsight",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "TACHYON",
+          "engine_update": "20261203",
+          "engine_version": "2026-12-03.02",
+          "id": "TACHYON",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Tencent",
+          "engine_update": "20261203",
+          "engine_version": "1.0.0.1",
+          "id": "Tencent",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "type-unsupported",
+          "engine_name": "Trapmine",
+          "engine_update": "20261201",
+          "engine_version": "4.0.18.0",
+          "id": "Trapmine",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "TrellixENS",
+          "engine_update": "20261203",
+          "engine_version": "6.0.6.653",
+          "id": "TrellixENS",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "TrendMicro",
+          "engine_update": "20261203",
+          "engine_version": "24.550.0.1002",
+          "id": "TrendMicro",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "TrendMicro-HouseCall",
+          "engine_update": "20261203",
+          "engine_version": "24.550.0.1002",
+          "id": "TrendMicro-HouseCall",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "type-unsupported",
+          "engine_name": "Trustlook",
+          "engine_update": "20261203",
+          "engine_version": "1.0",
+          "id": "Trustlook",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "VBA32",
+          "engine_update": "20261203",
+          "engine_version": "5.8.0",
+          "id": "VBA32",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "VIPRE",
+          "engine_update": "20261203",
+          "engine_version": "6.0.0.35",
+          "id": "VIPRE",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Varist",
+          "engine_update": "20261203",
+          "engine_version": "6.6.1.3",
+          "id": "Varist",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "ViRobot",
+          "engine_update": "20261203",
+          "engine_version": "2026-12-04.00",
+          "id": "ViRobot",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "VirIT",
+          "engine_update": "20261203",
+          "engine_version": "9.5.1353",
+          "id": "VirIT",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "type-unsupported",
+          "engine_name": "Webroot",
+          "engine_update": "20250227",
+          "engine_version": "1.9.0.8",
+          "id": "Webroot",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Xcitium",
+          "engine_update": "20261203",
+          "engine_version": "39150",
+          "id": "Xcitium",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Yandex",
+          "engine_update": "20261203",
+          "engine_version": "5.5.2.24",
+          "id": "Yandex",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Zillya",
+          "engine_update": "20261203",
+          "engine_version": "2.0.0.5743",
+          "id": "Zillya",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "ZoneAlarm",
+          "engine_update": "20261203",
+          "engine_version": "6.29-121127381",
+          "id": "ZoneAlarm",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "Zoner",
+          "engine_update": "20261203",
+          "engine_version": "2.2.2.0",
+          "id": "Zoner",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "alibabacloud",
+          "engine_update": "20250321",
+          "engine_version": "2.2.0",
+          "id": "alibabacloud",
+          "method": "blacklist",
+          "result": null
+        },
+        {
+          "category": "undetected",
+          "engine_name": "huorong",
+          "engine_update": "20261203",
+          "engine_version": "79c1c7c:79c1c7c:bb497e8:bb497e8",
+          "id": "huorong",
+          "method": "blacklist",
+          "result": null
+        }
+      ],
+      "link": "https://www.virustotal.com/gui/file/7c420fa7e24b1333273ba304838bf3cfe396f017a247d27d5782e5f514bdf708",
+      "path": "SUPPORT.md",
+      "retrieved_at": "2026-12-03T22:29:44.318999+00:00",
+      "sha256": "7c420fa7e24b1333273ba304838bf3cfe396f017a247d27d5782e5f514bdf708",
+      "size": 927,
+      "source": "file-hash-reconciliation",
+      "stats": {
+        "confirmed-timeout": 0,
+        "failure": 0,
+        "harmless": 0,
+        "malicious": 0,
+        "suspicious": 0,
+        "timeout": 0,
+        "type-unsupported": 13,
+        "undetected": 60
+      },
+      "status": "completed"
     },
     {
       "analysis_date": 1796004707,
@@ -41151,14 +41850,14 @@
       "status": "completed"
     },
     {
-      "analysis_date": 1796004828,
+      "analysis_date": 1796336906,
       "analysis_id": null,
-      "analysis_time": "2026-11-30T02:13:48+00:00",
+      "analysis_time": "2026-12-03T22:28:26+00:00",
       "engines": [
         {
           "category": "undetected",
           "engine_name": "ALYac",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "2.0.0.10",
           "id": "ALYac",
           "method": "blacklist",
@@ -41167,8 +41866,8 @@
         {
           "category": "type-unsupported",
           "engine_name": "APEX",
-          "engine_update": "20261128",
-          "engine_version": "6.847",
+          "engine_update": "20261201",
+          "engine_version": "6.848",
           "id": "APEX",
           "method": "blacklist",
           "result": null
@@ -41176,7 +41875,7 @@
         {
           "category": "undetected",
           "engine_name": "AVG",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "23.9.8494.0",
           "id": "AVG",
           "method": "blacklist",
@@ -41194,8 +41893,8 @@
         {
           "category": "undetected",
           "engine_name": "AhnLab-V3",
-          "engine_update": "20261130",
-          "engine_version": "3.30.3.10716",
+          "engine_update": "20261203",
+          "engine_version": "3.31.0.10739",
           "id": "AhnLab-V3",
           "method": "blacklist",
           "result": null
@@ -41203,7 +41902,7 @@
         {
           "category": "undetected",
           "engine_name": "Antiy-AVL",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "3.0",
           "id": "Antiy-AVL",
           "method": "blacklist",
@@ -41212,7 +41911,7 @@
         {
           "category": "undetected",
           "engine_name": "Arcabit",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "2025.0.0.23",
           "id": "Arcabit",
           "method": "blacklist",
@@ -41221,7 +41920,7 @@
         {
           "category": "undetected",
           "engine_name": "Avast",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "23.9.8494.0",
           "id": "Avast",
           "method": "blacklist",
@@ -41230,8 +41929,8 @@
         {
           "category": "type-unsupported",
           "engine_name": "Avast-Mobile",
-          "engine_update": "20261129",
-          "engine_version": "261129-02",
+          "engine_update": "20261203",
+          "engine_version": "261202-02",
           "id": "Avast-Mobile",
           "method": "blacklist",
           "result": null
@@ -41239,7 +41938,7 @@
         {
           "category": "undetected",
           "engine_name": "Avira",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "8.3.3.24",
           "id": "Avira",
           "method": "blacklist",
@@ -41248,7 +41947,7 @@
         {
           "category": "undetected",
           "engine_name": "BitDefender",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "7.2",
           "id": "BitDefender",
           "method": "blacklist",
@@ -41266,7 +41965,7 @@
         {
           "category": "undetected",
           "engine_name": "Bkav",
-          "engine_update": "20261128",
+          "engine_update": "20261203",
           "engine_version": "8.2.40(8338)",
           "id": "Bkav",
           "method": "blacklist",
@@ -41275,7 +41974,7 @@
         {
           "category": "undetected",
           "engine_name": "CAT-QuickHeal",
-          "engine_update": "20261129",
+          "engine_update": "20261202",
           "engine_version": "22.00",
           "id": "CAT-QuickHeal",
           "method": "blacklist",
@@ -41284,7 +41983,7 @@
         {
           "category": "undetected",
           "engine_name": "CMC",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "2.4.2022.1",
           "id": "CMC",
           "method": "blacklist",
@@ -41293,7 +41992,7 @@
         {
           "category": "undetected",
           "engine_name": "CTX",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "2026.10.27.1",
           "id": "CTX",
           "method": "blacklist",
@@ -41302,7 +42001,7 @@
         {
           "category": "undetected",
           "engine_name": "ClamAV",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "1.5.5.0",
           "id": "ClamAV",
           "method": "blacklist",
@@ -41320,7 +42019,7 @@
         {
           "category": "type-unsupported",
           "engine_name": "Cylance",
-          "engine_update": "20261126",
+          "engine_update": "20261202",
           "engine_version": "3.0.0.0",
           "id": "Cylance",
           "method": "blacklist",
@@ -41329,7 +42028,7 @@
         {
           "category": "undetected",
           "engine_name": "Cynet",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "4.0.3.4",
           "id": "Cynet",
           "method": "blacklist",
@@ -41347,8 +42046,8 @@
         {
           "category": "undetected",
           "engine_name": "DrWeb",
-          "engine_update": "20261129",
-          "engine_version": "7.0.76.8280",
+          "engine_update": "20261203",
+          "engine_version": "7.0.77.11251",
           "id": "DrWeb",
           "method": "blacklist",
           "result": null
@@ -41356,7 +42055,7 @@
         {
           "category": "undetected",
           "engine_name": "ESET-NOD32",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "18.2.18.0",
           "id": "ESET-NOD32",
           "method": "blacklist",
@@ -41365,8 +42064,8 @@
         {
           "category": "type-unsupported",
           "engine_name": "Elastic",
-          "engine_update": "20261127",
-          "engine_version": "4.0.303",
+          "engine_update": "20261203",
+          "engine_version": "4.0.305",
           "id": "Elastic",
           "method": "blacklist",
           "result": null
@@ -41374,7 +42073,7 @@
         {
           "category": "undetected",
           "engine_name": "Emsisoft",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "2024.8.0.61147",
           "id": "Emsisoft",
           "method": "blacklist",
@@ -41383,7 +42082,7 @@
         {
           "category": "undetected",
           "engine_name": "F-Secure",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "18.10.1547.307",
           "id": "F-Secure",
           "method": "blacklist",
@@ -41392,7 +42091,7 @@
         {
           "category": "undetected",
           "engine_name": "Fortinet",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "7.0.48.0",
           "id": "Fortinet",
           "method": "blacklist",
@@ -41401,8 +42100,8 @@
         {
           "category": "undetected",
           "engine_name": "GData",
-          "engine_update": "20261130",
-          "engine_version": "GD:27.46896AVA:64.32281",
+          "engine_update": "20261203",
+          "engine_version": "GD:27.46937AVA:64.32298",
           "id": "GData",
           "method": "blacklist",
           "result": null
@@ -41410,8 +42109,8 @@
         {
           "category": "undetected",
           "engine_name": "Google",
-          "engine_update": "20261130",
-          "engine_version": "1795993373",
+          "engine_update": "20261203",
+          "engine_version": "1796329910",
           "id": "Google",
           "method": "blacklist",
           "result": null
@@ -41419,8 +42118,8 @@
         {
           "category": "undetected",
           "engine_name": "Gridinsoft",
-          "engine_update": "20261129",
-          "engine_version": "1.0.262.174",
+          "engine_update": "20261203",
+          "engine_version": "1.0.263.174",
           "id": "Gridinsoft",
           "method": "blacklist",
           "result": null
@@ -41428,7 +42127,7 @@
         {
           "category": "undetected",
           "engine_name": "Ikarus",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "6.5.4.0",
           "id": "Ikarus",
           "method": "blacklist",
@@ -41437,7 +42136,7 @@
         {
           "category": "undetected",
           "engine_name": "Jiangmin",
-          "engine_update": "20261129",
+          "engine_update": "20261202",
           "engine_version": "16.0.100",
           "id": "Jiangmin",
           "method": "blacklist",
@@ -41446,8 +42145,8 @@
         {
           "category": "undetected",
           "engine_name": "K7AntiVirus",
-          "engine_update": "20261129",
-          "engine_version": "14.97.61641",
+          "engine_update": "20261203",
+          "engine_version": "14.99.61683",
           "id": "K7AntiVirus",
           "method": "blacklist",
           "result": null
@@ -41455,8 +42154,8 @@
         {
           "category": "undetected",
           "engine_name": "K7GW",
-          "engine_update": "20261129",
-          "engine_version": "14.97.61641",
+          "engine_update": "20261203",
+          "engine_version": "14.99.61683",
           "id": "K7GW",
           "method": "blacklist",
           "result": null
@@ -41464,7 +42163,7 @@
         {
           "category": "undetected",
           "engine_name": "Kaspersky",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "22.0.1.28",
           "id": "Kaspersky",
           "method": "blacklist",
@@ -41473,7 +42172,7 @@
         {
           "category": "undetected",
           "engine_name": "Kingsoft",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "None",
           "id": "Kingsoft",
           "method": "blacklist",
@@ -41482,7 +42181,7 @@
         {
           "category": "undetected",
           "engine_name": "Lionic",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "8.16",
           "id": "Lionic",
           "method": "blacklist",
@@ -41491,8 +42190,8 @@
         {
           "category": "undetected",
           "engine_name": "Malwarebytes",
-          "engine_update": "20261129",
-          "engine_version": "3.1.0.301",
+          "engine_update": "20261203",
+          "engine_version": "3.1.0.303",
           "id": "Malwarebytes",
           "method": "blacklist",
           "result": null
@@ -41500,7 +42199,7 @@
         {
           "category": "undetected",
           "engine_name": "MaxSecure",
-          "engine_update": "20261127",
+          "engine_update": "20261203",
           "engine_version": "4.0.3.0",
           "id": "MaxSecure",
           "method": "blacklist",
@@ -41509,7 +42208,7 @@
         {
           "category": "undetected",
           "engine_name": "McAfeeD",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "1.2.0.17082",
           "id": "McAfeeD",
           "method": "blacklist",
@@ -41518,7 +42217,7 @@
         {
           "category": "undetected",
           "engine_name": "MicroWorld-eScan",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "14.0.409.0",
           "id": "MicroWorld-eScan",
           "method": "blacklist",
@@ -41527,7 +42226,7 @@
         {
           "category": "undetected",
           "engine_name": "Microsoft",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "1.26100",
           "id": "Microsoft",
           "method": "blacklist",
@@ -41536,7 +42235,7 @@
         {
           "category": "undetected",
           "engine_name": "NANO-Antivirus",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "1.0.170.26895",
           "id": "NANO-Antivirus",
           "method": "blacklist",
@@ -41545,7 +42244,7 @@
         {
           "category": "type-unsupported",
           "engine_name": "Paloalto",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "0.9.0.1003",
           "id": "Paloalto",
           "method": "blacklist",
@@ -41554,7 +42253,7 @@
         {
           "category": "undetected",
           "engine_name": "Panda",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "4.6.4.2",
           "id": "Panda",
           "method": "blacklist",
@@ -41563,7 +42262,7 @@
         {
           "category": "undetected",
           "engine_name": "Rising",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "25.0.0.28",
           "id": "Rising",
           "method": "blacklist",
@@ -41572,7 +42271,7 @@
         {
           "category": "undetected",
           "engine_name": "SUPERAntiSpyware",
-          "engine_update": "20261126",
+          "engine_update": "20261203",
           "engine_version": "5.6.0.1032",
           "id": "SUPERAntiSpyware",
           "method": "blacklist",
@@ -41581,7 +42280,7 @@
         {
           "category": "undetected",
           "engine_name": "Sangfor",
-          "engine_update": "20261127",
+          "engine_update": "20261201",
           "engine_version": "2.22.3.0",
           "id": "Sangfor",
           "method": "blacklist",
@@ -41597,10 +42296,10 @@
           "result": null
         },
         {
-          "category": "undetected",
+          "category": "failure",
           "engine_name": "Skyhigh",
-          "engine_update": "20261129",
-          "engine_version": "v2021.2.0+4045",
+          "engine_update": "20261203",
+          "engine_version": null,
           "id": "Skyhigh",
           "method": "blacklist",
           "result": null
@@ -41608,7 +42307,7 @@
         {
           "category": "undetected",
           "engine_name": "Sophos",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "3.7.2.1",
           "id": "Sophos",
           "method": "blacklist",
@@ -41617,7 +42316,7 @@
         {
           "category": "undetected",
           "engine_name": "Symantec",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "1.22.0.0",
           "id": "Symantec",
           "method": "blacklist",
@@ -41635,8 +42334,8 @@
         {
           "category": "undetected",
           "engine_name": "TACHYON",
-          "engine_update": "20261130",
-          "engine_version": "2026-11-30.01",
+          "engine_update": "20261203",
+          "engine_version": "2026-12-03.02",
           "id": "TACHYON",
           "method": "blacklist",
           "result": null
@@ -41644,16 +42343,25 @@
         {
           "category": "undetected",
           "engine_name": "Tencent",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "1.0.0.1",
           "id": "Tencent",
           "method": "blacklist",
           "result": null
         },
         {
+          "category": "type-unsupported",
+          "engine_name": "Trapmine",
+          "engine_update": "20261201",
+          "engine_version": "4.0.18.0",
+          "id": "Trapmine",
+          "method": "blacklist",
+          "result": null
+        },
+        {
           "category": "undetected",
           "engine_name": "TrellixENS",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "6.0.6.653",
           "id": "TrellixENS",
           "method": "blacklist",
@@ -41662,7 +42370,7 @@
         {
           "category": "undetected",
           "engine_name": "TrendMicro",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "24.550.0.1002",
           "id": "TrendMicro",
           "method": "blacklist",
@@ -41671,7 +42379,7 @@
         {
           "category": "undetected",
           "engine_name": "TrendMicro-HouseCall",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "24.550.0.1002",
           "id": "TrendMicro-HouseCall",
           "method": "blacklist",
@@ -41680,7 +42388,7 @@
         {
           "category": "type-unsupported",
           "engine_name": "Trustlook",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "1.0",
           "id": "Trustlook",
           "method": "blacklist",
@@ -41689,8 +42397,8 @@
         {
           "category": "undetected",
           "engine_name": "VBA32",
-          "engine_update": "20261129",
-          "engine_version": "5.7.1",
+          "engine_update": "20261203",
+          "engine_version": "5.8.0",
           "id": "VBA32",
           "method": "blacklist",
           "result": null
@@ -41698,7 +42406,7 @@
         {
           "category": "undetected",
           "engine_name": "VIPRE",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "6.0.0.35",
           "id": "VIPRE",
           "method": "blacklist",
@@ -41707,7 +42415,7 @@
         {
           "category": "undetected",
           "engine_name": "Varist",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "6.6.1.3",
           "id": "Varist",
           "method": "blacklist",
@@ -41716,8 +42424,8 @@
         {
           "category": "undetected",
           "engine_name": "ViRobot",
-          "engine_update": "20261129",
-          "engine_version": "2026-11-30.00",
+          "engine_update": "20261203",
+          "engine_version": "2026-12-04.00",
           "id": "ViRobot",
           "method": "blacklist",
           "result": null
@@ -41725,8 +42433,8 @@
         {
           "category": "undetected",
           "engine_name": "VirIT",
-          "engine_update": "20261127",
-          "engine_version": "9.5.1349",
+          "engine_update": "20261203",
+          "engine_version": "9.5.1353",
           "id": "VirIT",
           "method": "blacklist",
           "result": null
@@ -41743,8 +42451,8 @@
         {
           "category": "undetected",
           "engine_name": "Xcitium",
-          "engine_update": "20261129",
-          "engine_version": "39147",
+          "engine_update": "20261203",
+          "engine_version": "39150",
           "id": "Xcitium",
           "method": "blacklist",
           "result": null
@@ -41752,7 +42460,7 @@
         {
           "category": "undetected",
           "engine_name": "Yandex",
-          "engine_update": "20261127",
+          "engine_update": "20261203",
           "engine_version": "5.5.2.24",
           "id": "Yandex",
           "method": "blacklist",
@@ -41761,8 +42469,8 @@
         {
           "category": "undetected",
           "engine_name": "Zillya",
-          "engine_update": "20261127",
-          "engine_version": "2.0.0.5739",
+          "engine_update": "20261203",
+          "engine_version": "2.0.0.5743",
           "id": "Zillya",
           "method": "blacklist",
           "result": null
@@ -41770,8 +42478,8 @@
         {
           "category": "undetected",
           "engine_name": "ZoneAlarm",
-          "engine_update": "20261129",
-          "engine_version": "6.29-121127253",
+          "engine_update": "20261203",
+          "engine_version": "6.29-121127381",
           "id": "ZoneAlarm",
           "method": "blacklist",
           "result": null
@@ -41779,7 +42487,7 @@
         {
           "category": "undetected",
           "engine_name": "Zoner",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "2.2.2.0",
           "id": "Zoner",
           "method": "blacklist",
@@ -41797,28 +42505,28 @@
         {
           "category": "undetected",
           "engine_name": "huorong",
-          "engine_update": "20261129",
-          "engine_version": "3a18a69:3a18a69:b8b50e3:b8b50e3",
+          "engine_update": "20261203",
+          "engine_version": "79c1c7c:79c1c7c:bb497e8:bb497e8",
           "id": "huorong",
           "method": "blacklist",
           "result": null
         }
       ],
-      "link": "https://www.virustotal.com/gui/file/74df4f8d0e289cd77213e3f30cca05ef257c9929e5ebf7881f09e9e7af768172",
+      "link": "https://www.virustotal.com/gui/file/c10fee6cf8fd3724b67381edb0ce9788fca8d45fd7f5a196428384fc2214d7b1",
       "path": "docs/VALIDATION-MATRIX.md",
-      "retrieved_at": "2026-11-30T02:24:47.633106+00:00",
-      "sha256": "74df4f8d0e289cd77213e3f30cca05ef257c9929e5ebf7881f09e9e7af768172",
-      "size": 65897,
+      "retrieved_at": "2026-12-03T22:30:04.303222+00:00",
+      "sha256": "c10fee6cf8fd3724b67381edb0ce9788fca8d45fd7f5a196428384fc2214d7b1",
+      "size": 66149,
       "source": "file-hash-reconciliation",
       "stats": {
         "confirmed-timeout": 0,
-        "failure": 0,
+        "failure": 1,
         "harmless": 0,
         "malicious": 0,
         "suspicious": 0,
         "timeout": 0,
-        "type-unsupported": 11,
-        "undetected": 61
+        "type-unsupported": 12,
+        "undetected": 60
       },
       "status": "completed"
     },
@@ -177825,14 +178533,14 @@
       "status": "completed"
     },
     {
-      "analysis_date": 1796005207,
+      "analysis_date": 1796336925,
       "analysis_id": null,
-      "analysis_time": "2026-11-30T02:20:07+00:00",
+      "analysis_time": "2026-12-03T22:28:45+00:00",
       "engines": [
         {
           "category": "undetected",
           "engine_name": "ALYac",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "2.0.0.10",
           "id": "ALYac",
           "method": "blacklist",
@@ -177841,8 +178549,8 @@
         {
           "category": "type-unsupported",
           "engine_name": "APEX",
-          "engine_update": "20261128",
-          "engine_version": "6.847",
+          "engine_update": "20261201",
+          "engine_version": "6.848",
           "id": "APEX",
           "method": "blacklist",
           "result": null
@@ -177850,7 +178558,7 @@
         {
           "category": "undetected",
           "engine_name": "AVG",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "23.9.8494.0",
           "id": "AVG",
           "method": "blacklist",
@@ -177868,8 +178576,8 @@
         {
           "category": "undetected",
           "engine_name": "AhnLab-V3",
-          "engine_update": "20261130",
-          "engine_version": "3.30.3.10716",
+          "engine_update": "20261203",
+          "engine_version": "3.31.0.10739",
           "id": "AhnLab-V3",
           "method": "blacklist",
           "result": null
@@ -177877,7 +178585,7 @@
         {
           "category": "undetected",
           "engine_name": "Antiy-AVL",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "3.0",
           "id": "Antiy-AVL",
           "method": "blacklist",
@@ -177886,7 +178594,7 @@
         {
           "category": "undetected",
           "engine_name": "Arcabit",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "2025.0.0.23",
           "id": "Arcabit",
           "method": "blacklist",
@@ -177895,7 +178603,7 @@
         {
           "category": "undetected",
           "engine_name": "Avast",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "23.9.8494.0",
           "id": "Avast",
           "method": "blacklist",
@@ -177904,8 +178612,8 @@
         {
           "category": "type-unsupported",
           "engine_name": "Avast-Mobile",
-          "engine_update": "20261129",
-          "engine_version": "261129-02",
+          "engine_update": "20261203",
+          "engine_version": "261202-02",
           "id": "Avast-Mobile",
           "method": "blacklist",
           "result": null
@@ -177913,7 +178621,7 @@
         {
           "category": "undetected",
           "engine_name": "Avira",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "8.3.3.24",
           "id": "Avira",
           "method": "blacklist",
@@ -177922,7 +178630,7 @@
         {
           "category": "undetected",
           "engine_name": "BitDefender",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "7.2",
           "id": "BitDefender",
           "method": "blacklist",
@@ -177940,7 +178648,7 @@
         {
           "category": "undetected",
           "engine_name": "Bkav",
-          "engine_update": "20261128",
+          "engine_update": "20261203",
           "engine_version": "8.2.40(8338)",
           "id": "Bkav",
           "method": "blacklist",
@@ -177949,7 +178657,7 @@
         {
           "category": "undetected",
           "engine_name": "CAT-QuickHeal",
-          "engine_update": "20261129",
+          "engine_update": "20261202",
           "engine_version": "22.00",
           "id": "CAT-QuickHeal",
           "method": "blacklist",
@@ -177958,7 +178666,7 @@
         {
           "category": "undetected",
           "engine_name": "CMC",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "2.4.2022.1",
           "id": "CMC",
           "method": "blacklist",
@@ -177967,7 +178675,7 @@
         {
           "category": "undetected",
           "engine_name": "CTX",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "2026.10.27.1",
           "id": "CTX",
           "method": "blacklist",
@@ -177976,7 +178684,7 @@
         {
           "category": "undetected",
           "engine_name": "ClamAV",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "1.5.5.0",
           "id": "ClamAV",
           "method": "blacklist",
@@ -177994,7 +178702,7 @@
         {
           "category": "type-unsupported",
           "engine_name": "Cylance",
-          "engine_update": "20261126",
+          "engine_update": "20261202",
           "engine_version": "3.0.0.0",
           "id": "Cylance",
           "method": "blacklist",
@@ -178003,7 +178711,7 @@
         {
           "category": "undetected",
           "engine_name": "Cynet",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "4.0.3.4",
           "id": "Cynet",
           "method": "blacklist",
@@ -178021,8 +178729,8 @@
         {
           "category": "undetected",
           "engine_name": "DrWeb",
-          "engine_update": "20261130",
-          "engine_version": "7.0.76.8280",
+          "engine_update": "20261203",
+          "engine_version": "7.0.77.11251",
           "id": "DrWeb",
           "method": "blacklist",
           "result": null
@@ -178030,7 +178738,7 @@
         {
           "category": "undetected",
           "engine_name": "ESET-NOD32",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "18.2.18.0",
           "id": "ESET-NOD32",
           "method": "blacklist",
@@ -178039,8 +178747,8 @@
         {
           "category": "type-unsupported",
           "engine_name": "Elastic",
-          "engine_update": "20261127",
-          "engine_version": "4.0.303",
+          "engine_update": "20261203",
+          "engine_version": "4.0.305",
           "id": "Elastic",
           "method": "blacklist",
           "result": null
@@ -178048,7 +178756,7 @@
         {
           "category": "undetected",
           "engine_name": "Emsisoft",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "2024.8.0.61147",
           "id": "Emsisoft",
           "method": "blacklist",
@@ -178057,7 +178765,7 @@
         {
           "category": "undetected",
           "engine_name": "F-Secure",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "18.10.1547.307",
           "id": "F-Secure",
           "method": "blacklist",
@@ -178066,7 +178774,7 @@
         {
           "category": "undetected",
           "engine_name": "Fortinet",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "7.0.48.0",
           "id": "Fortinet",
           "method": "blacklist",
@@ -178075,8 +178783,8 @@
         {
           "category": "undetected",
           "engine_name": "GData",
-          "engine_update": "20261130",
-          "engine_version": "GD:27.46896AVA:64.32281",
+          "engine_update": "20261203",
+          "engine_version": "GD:27.46939AVA:64.32299",
           "id": "GData",
           "method": "blacklist",
           "result": null
@@ -178084,8 +178792,8 @@
         {
           "category": "undetected",
           "engine_name": "Google",
-          "engine_update": "20261130",
-          "engine_version": "1795993373",
+          "engine_update": "20261203",
+          "engine_version": "1796329910",
           "id": "Google",
           "method": "blacklist",
           "result": null
@@ -178093,8 +178801,8 @@
         {
           "category": "undetected",
           "engine_name": "Gridinsoft",
-          "engine_update": "20261129",
-          "engine_version": "1.0.262.174",
+          "engine_update": "20261203",
+          "engine_version": "1.0.263.174",
           "id": "Gridinsoft",
           "method": "blacklist",
           "result": null
@@ -178102,7 +178810,7 @@
         {
           "category": "undetected",
           "engine_name": "Ikarus",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "6.5.4.0",
           "id": "Ikarus",
           "method": "blacklist",
@@ -178111,7 +178819,7 @@
         {
           "category": "undetected",
           "engine_name": "Jiangmin",
-          "engine_update": "20261129",
+          "engine_update": "20261202",
           "engine_version": "16.0.100",
           "id": "Jiangmin",
           "method": "blacklist",
@@ -178120,8 +178828,8 @@
         {
           "category": "undetected",
           "engine_name": "K7AntiVirus",
-          "engine_update": "20261130",
-          "engine_version": "14.97.61642",
+          "engine_update": "20261203",
+          "engine_version": "14.99.61683",
           "id": "K7AntiVirus",
           "method": "blacklist",
           "result": null
@@ -178129,8 +178837,8 @@
         {
           "category": "undetected",
           "engine_name": "K7GW",
-          "engine_update": "20261130",
-          "engine_version": "14.97.61642",
+          "engine_update": "20261203",
+          "engine_version": "14.99.61683",
           "id": "K7GW",
           "method": "blacklist",
           "result": null
@@ -178138,7 +178846,7 @@
         {
           "category": "undetected",
           "engine_name": "Kaspersky",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "22.0.1.28",
           "id": "Kaspersky",
           "method": "blacklist",
@@ -178147,7 +178855,7 @@
         {
           "category": "undetected",
           "engine_name": "Kingsoft",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "None",
           "id": "Kingsoft",
           "method": "blacklist",
@@ -178156,7 +178864,7 @@
         {
           "category": "undetected",
           "engine_name": "Lionic",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "8.16",
           "id": "Lionic",
           "method": "blacklist",
@@ -178165,8 +178873,8 @@
         {
           "category": "undetected",
           "engine_name": "Malwarebytes",
-          "engine_update": "20261129",
-          "engine_version": "3.1.0.301",
+          "engine_update": "20261203",
+          "engine_version": "3.1.0.303",
           "id": "Malwarebytes",
           "method": "blacklist",
           "result": null
@@ -178174,7 +178882,7 @@
         {
           "category": "undetected",
           "engine_name": "MaxSecure",
-          "engine_update": "20261127",
+          "engine_update": "20261203",
           "engine_version": "4.0.3.0",
           "id": "MaxSecure",
           "method": "blacklist",
@@ -178183,7 +178891,7 @@
         {
           "category": "undetected",
           "engine_name": "McAfeeD",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "1.2.0.17082",
           "id": "McAfeeD",
           "method": "blacklist",
@@ -178192,7 +178900,7 @@
         {
           "category": "undetected",
           "engine_name": "MicroWorld-eScan",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "14.0.409.0",
           "id": "MicroWorld-eScan",
           "method": "blacklist",
@@ -178201,7 +178909,7 @@
         {
           "category": "undetected",
           "engine_name": "Microsoft",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "1.26100",
           "id": "Microsoft",
           "method": "blacklist",
@@ -178210,7 +178918,7 @@
         {
           "category": "undetected",
           "engine_name": "NANO-Antivirus",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "1.0.170.26895",
           "id": "NANO-Antivirus",
           "method": "blacklist",
@@ -178219,7 +178927,7 @@
         {
           "category": "type-unsupported",
           "engine_name": "Paloalto",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "0.9.0.1003",
           "id": "Paloalto",
           "method": "blacklist",
@@ -178228,7 +178936,7 @@
         {
           "category": "undetected",
           "engine_name": "Panda",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "4.6.4.2",
           "id": "Panda",
           "method": "blacklist",
@@ -178237,7 +178945,7 @@
         {
           "category": "undetected",
           "engine_name": "Rising",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "25.0.0.28",
           "id": "Rising",
           "method": "blacklist",
@@ -178246,7 +178954,7 @@
         {
           "category": "undetected",
           "engine_name": "SUPERAntiSpyware",
-          "engine_update": "20261126",
+          "engine_update": "20261203",
           "engine_version": "5.6.0.1032",
           "id": "SUPERAntiSpyware",
           "method": "blacklist",
@@ -178255,7 +178963,7 @@
         {
           "category": "undetected",
           "engine_name": "Sangfor",
-          "engine_update": "20261127",
+          "engine_update": "20261201",
           "engine_version": "2.22.3.0",
           "id": "Sangfor",
           "method": "blacklist",
@@ -178273,7 +178981,7 @@
         {
           "category": "undetected",
           "engine_name": "Skyhigh",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "v2021.2.0+4045",
           "id": "Skyhigh",
           "method": "blacklist",
@@ -178282,7 +178990,7 @@
         {
           "category": "undetected",
           "engine_name": "Sophos",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "3.7.2.1",
           "id": "Sophos",
           "method": "blacklist",
@@ -178291,7 +178999,7 @@
         {
           "category": "undetected",
           "engine_name": "Symantec",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "1.22.0.0",
           "id": "Symantec",
           "method": "blacklist",
@@ -178309,8 +179017,8 @@
         {
           "category": "undetected",
           "engine_name": "TACHYON",
-          "engine_update": "20261130",
-          "engine_version": "2026-11-30.01",
+          "engine_update": "20261203",
+          "engine_version": "2026-12-03.02",
           "id": "TACHYON",
           "method": "blacklist",
           "result": null
@@ -178318,16 +179026,25 @@
         {
           "category": "undetected",
           "engine_name": "Tencent",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "1.0.0.1",
           "id": "Tencent",
           "method": "blacklist",
           "result": null
         },
         {
+          "category": "type-unsupported",
+          "engine_name": "Trapmine",
+          "engine_update": "20261201",
+          "engine_version": "4.0.18.0",
+          "id": "Trapmine",
+          "method": "blacklist",
+          "result": null
+        },
+        {
           "category": "undetected",
           "engine_name": "TrellixENS",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "6.0.6.653",
           "id": "TrellixENS",
           "method": "blacklist",
@@ -178336,7 +179053,7 @@
         {
           "category": "undetected",
           "engine_name": "TrendMicro",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "24.550.0.1002",
           "id": "TrendMicro",
           "method": "blacklist",
@@ -178345,7 +179062,7 @@
         {
           "category": "undetected",
           "engine_name": "TrendMicro-HouseCall",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "24.550.0.1002",
           "id": "TrendMicro-HouseCall",
           "method": "blacklist",
@@ -178354,7 +179071,7 @@
         {
           "category": "type-unsupported",
           "engine_name": "Trustlook",
-          "engine_update": "20261130",
+          "engine_update": "20261203",
           "engine_version": "1.0",
           "id": "Trustlook",
           "method": "blacklist",
@@ -178363,8 +179080,8 @@
         {
           "category": "undetected",
           "engine_name": "VBA32",
-          "engine_update": "20261129",
-          "engine_version": "5.7.1",
+          "engine_update": "20261203",
+          "engine_version": "5.8.0",
           "id": "VBA32",
           "method": "blacklist",
           "result": null
@@ -178372,7 +179089,7 @@
         {
           "category": "undetected",
           "engine_name": "VIPRE",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "6.0.0.35",
           "id": "VIPRE",
           "method": "blacklist",
@@ -178381,7 +179098,7 @@
         {
           "category": "undetected",
           "engine_name": "Varist",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "6.6.1.3",
           "id": "Varist",
           "method": "blacklist",
@@ -178390,8 +179107,8 @@
         {
           "category": "undetected",
           "engine_name": "ViRobot",
-          "engine_update": "20261129",
-          "engine_version": "2026-11-30.00",
+          "engine_update": "20261203",
+          "engine_version": "2026-12-04.00",
           "id": "ViRobot",
           "method": "blacklist",
           "result": null
@@ -178399,8 +179116,8 @@
         {
           "category": "undetected",
           "engine_name": "VirIT",
-          "engine_update": "20261127",
-          "engine_version": "9.5.1349",
+          "engine_update": "20261203",
+          "engine_version": "9.5.1353",
           "id": "VirIT",
           "method": "blacklist",
           "result": null
@@ -178417,8 +179134,8 @@
         {
           "category": "undetected",
           "engine_name": "Xcitium",
-          "engine_update": "20261129",
-          "engine_version": "39147",
+          "engine_update": "20261203",
+          "engine_version": "39150",
           "id": "Xcitium",
           "method": "blacklist",
           "result": null
@@ -178426,7 +179143,7 @@
         {
           "category": "undetected",
           "engine_name": "Yandex",
-          "engine_update": "20261127",
+          "engine_update": "20261203",
           "engine_version": "5.5.2.24",
           "id": "Yandex",
           "method": "blacklist",
@@ -178435,8 +179152,8 @@
         {
           "category": "undetected",
           "engine_name": "Zillya",
-          "engine_update": "20261127",
-          "engine_version": "2.0.0.5739",
+          "engine_update": "20261203",
+          "engine_version": "2.0.0.5743",
           "id": "Zillya",
           "method": "blacklist",
           "result": null
@@ -178444,8 +179161,8 @@
         {
           "category": "undetected",
           "engine_name": "ZoneAlarm",
-          "engine_update": "20261129",
-          "engine_version": "6.29-121127253",
+          "engine_update": "20261203",
+          "engine_version": "6.29-121127381",
           "id": "ZoneAlarm",
           "method": "blacklist",
           "result": null
@@ -178453,7 +179170,7 @@
         {
           "category": "undetected",
           "engine_name": "Zoner",
-          "engine_update": "20261129",
+          "engine_update": "20261203",
           "engine_version": "2.2.2.0",
           "id": "Zoner",
           "method": "blacklist",
@@ -178471,18 +179188,18 @@
         {
           "category": "undetected",
           "engine_name": "huorong",
-          "engine_update": "20261129",
-          "engine_version": "3a18a69:3a18a69:b8b50e3:b8b50e3",
+          "engine_update": "20261203",
+          "engine_version": "79c1c7c:79c1c7c:bb497e8:bb497e8",
           "id": "huorong",
           "method": "blacklist",
           "result": null
         }
       ],
-      "link": "https://www.virustotal.com/gui/file/da6d921959b70181e7ad42e89339b9a975aa9bedfcc158f224c048d5c37c59ee",
+      "link": "https://www.virustotal.com/gui/file/bbd08384ea67ae2106a22913fd6978598f08cd2ea091789f3d7f05eee562432f",
       "path": "verification/coverage.json",
-      "retrieved_at": "2026-11-30T02:31:03.902856+00:00",
-      "sha256": "da6d921959b70181e7ad42e89339b9a975aa9bedfcc158f224c048d5c37c59ee",
-      "size": 81749,
+      "retrieved_at": "2026-12-03T22:30:23.936044+00:00",
+      "sha256": "bbd08384ea67ae2106a22913fd6978598f08cd2ea091789f3d7f05eee562432f",
+      "size": 82119,
       "source": "file-hash-reconciliation",
       "stats": {
         "confirmed-timeout": 0,
@@ -178491,7 +179208,7 @@
         "malicious": 0,
         "suspicious": 0,
         "timeout": 0,
-        "type-unsupported": 11,
+        "type-unsupported": 12,
         "undetected": 61
       },
       "status": "completed"
@@ -179895,7 +180612,7 @@
       "status": "completed"
     }
   ],
-  "generated_at": "2026-11-30T08:56:56.948192+00:00",
+  "generated_at": "2026-12-03T22:32:50.246908+00:00",
   "interpretation": "Completed analysis on file does not mean every engine passed. Unsupported types are not successful checks. Undetected is not proof of safety or a source-code security audit. Per-file dates identify cached observations.",
   "metadata_integrity": "Generated reports are hashed by SHA256SUMS; the registry excludes itself and requires maintainer authentication after changes. No recursive antivirus self-scan is asserted.",
   "schema": "vt-current-register/v1",
