@@ -8,7 +8,6 @@
 [![AMQIC Website](https://img.shields.io/badge/AMQIC-Website-2155a3)](https://amqic.ai)
 [![AMQIC X](https://img.shields.io/badge/AMQIC-X-000000?logo=x&logoColor=white)](https://x.com/alexmus_amqic)
 [![AMQIC Telegram](https://img.shields.io/badge/AMQIC-Telegram-229ED9?logo=telegram&logoColor=white)](https://t.me/amqic)
-[![AMQIC VK](https://img.shields.io/badge/AMQIC-VK-0077FF?logo=vk&logoColor=white)](https://vk.ru/amqic)
 [![AMQIC YouTube](https://img.shields.io/badge/AMQIC-YouTube-CC0000?logo=youtube&logoColor=white)](https://www.youtube.com/@amqic)
 [![AMQIC Instagram](https://img.shields.io/badge/AMQIC-Instagram-C13584?logo=instagram&logoColor=white)](https://www.instagram.com/alex_mus96/)
 

@@ -1,6 +1,10 @@
 # Optional support
 
-The address list is also available as [wallets.txt](wallets.txt). First verify the maintainer's signature on [SHA256SUMS](SHA256SUMS) through [AMQIC verification](https://amqic.ai/pages/request-verification), then check that the hash of wallets.txt matches its registry entry before relying on the addresses.
+First verify the maintainer's post-quantum signature on [SHA256SUMS](SHA256SUMS) through [AMQIC verification](https://amqic.ai/pages/request-verification). Then compare the SHA-256 of this exact SUPPORT.md file with its registry entry before relying on the addresses.
+
+Use the exact asset and network listed below. Changes require a new registry and signature.
+
+Maintainer: Aleksei Musienko. Copyright (c) 2026 amqic.ai.
 
 I do not ask for money or sell anything from my own public products. This is part of my code of ethics. However, if anyone would like to support the development of cybersecurity, science, and volunteer work, I am providing cryptocurrency wallet addresses for contributions. Any help, in any amount, would be the best way to thank me for my efforts.
 

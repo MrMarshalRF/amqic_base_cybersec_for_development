@@ -313,7 +313,7 @@ remain outside their guarantees.
 
 Official release signing is performed by the maintainer before publication. Verify the signed [SHA256SUMS registry](SHA256SUMS) at [AMQIC request verification](https://amqic.ai/pages/request-verification), then compare the exact release files with its entries. The maintainer's verification service and trusted signing identity are the authority for that check.
 
-The public support addresses are also listed in [wallets.txt](wallets.txt). Verify the registry signature and the wallets.txt hash before relying on its addresses. A matching address copied from two files in the same repository does not independently establish authenticity. Changed files require an updated registry and a new registry signature.
+The public support addresses are listed in [SUPPORT.md](SUPPORT.md). Verify the registry signature and the SUPPORT.md hash before relying on its addresses. A checksum without a trusted signature does not establish authenticity. Changed files require an updated registry and a new registry signature.
 
 ### VirusTotal file verification
 
