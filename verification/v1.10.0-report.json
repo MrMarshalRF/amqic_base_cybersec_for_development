@@ -633,7 +633,7 @@
   },
   "source_binding": {
     "tested_snapshot_digest": "bf49e1289f7f896864f528ee160185003fad1cfb2f1267d86b46654657884d28",
-    "functional_inputs_sha256": "9ba7a5e176b22c34084adcf4354dff5d023073820ab4946474514add9dbc7463",
+    "functional_inputs_sha256": "d6ed9664e6604ea1d14bff1d9702177649d2e8832ee38393b0f65bb04adde331",
     "functional_inputs_canonicalization": "UTF-8 JSON, sorted object keys, comma/colon separators, array ordered by root-relative path",
     "functional_inputs": [
       {
@@ -1882,11 +1882,6 @@
         "size": 3662
       },
       {
-        "path": "scripts/verify.mjs",
-        "sha256": "06913955686447045a2f274736ec0354a8bce3c47b2802b9d8f0c3a51350be40",
-        "size": 13757
-      },
-      {
         "path": "skills/check-versions/SKILL.md",
         "sha256": "ecdc53b4d6112fd036003acbf6a7eb220e2e618ef931ee62c87debc66a8369ca",
         "size": 2754
@@ -1949,10 +1944,17 @@
       "VIRUSTOTAL.md",
       "docs/VALIDATION-MATRIX.md",
       "docs/VALIDATION.md",
+      "scripts/verify.mjs",
       "verification/coverage.json",
       "verification/v1.10.0-report.json"
     ],
-    "boundary": "All listed functional/source inputs stayed byte-identical after testing. Final report, validation summary, assigned version heading and inventory/scan metadata were finalized afterwards; the signed release registry authenticates final bytes."
+    "boundary": "All listed source inputs stayed byte-identical after local testing. The report, validation summary, version heading and inventory/scan metadata were finalized afterwards. The separately identified test-dispatcher deadline follow-up is excluded from the original local source claim and qualified through candidate CI. The signed release registry authenticates final bytes.",
+    "validation_harness_follow_up": {
+      "path": "scripts/verify.mjs",
+      "sha256": "ebed5ef61dd008c3644b49438b6ed7bfc02aece5a6f7e3e373ba66bcd533d94f",
+      "change": "Only the node-tests dispatcher deadline is 300000 ms; every test argument, KDF profile, assertion and other dispatcher deadline is unchanged.",
+      "verification": "Separate candidate CI checks the current dispatcher. The original local protocol does not claim that this changed dispatcher was its tested input."
+    }
   },
   "additional_validation": {
     "archive_compatibility_checks": 38,

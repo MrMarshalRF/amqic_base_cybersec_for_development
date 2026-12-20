@@ -107,7 +107,7 @@ command('node-tests', process.execPath, ['--experimental-sqlite', '--test', '--t
   'scripts/test_aisvs_mapping.mjs',
   'enterprise/detection/detection.test.mjs', 'enterprise/config-review/config-review.test.mjs',
   'enterprise/policy/policy-properties.test.mjs', 'enterprise/agent-runtime/agent-runtime.test.mjs', 'enterprise/outbound/outbound.test.mjs', 'enterprise/recovery/recovery.test.mjs', 'enterprise/probe-defense/probe-defense.test.mjs',
-  'reference/upload-pipeline.test.mjs', 'reference/clamd-client.test.mjs', 'lab/web-app.test.mjs', 'lab/lifecycle.test.mjs', 'lab/all-local.test.mjs', 'lab/run-shell.test.mjs', 'scripts/test_crypto.mjs']);
+  'reference/upload-pipeline.test.mjs', 'reference/clamd-client.test.mjs', 'lab/web-app.test.mjs', 'lab/lifecycle.test.mjs', 'lab/all-local.test.mjs', 'lab/run-shell.test.mjs', 'scripts/test_crypto.mjs'], 300000);
 command('core-demo', process.execPath, ['--experimental-sqlite', 'reference/demo.mjs']);
 for (const [id, path] of [
   ['operations', 'scripts/test_operations.py'], ['production', 'scripts/test_prepare_production.py'],

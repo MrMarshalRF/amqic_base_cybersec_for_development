@@ -8,7 +8,7 @@ The isolated Docker laboratory completed all nine stages successfully: baseline,
 
 The review follow-up also includes 44 authentication/core/controller/session checks, 38 archive-compatibility checks, provider-token punctuation/near-match regressions, and conservative download-type assertions. Attestation YAML/permissions/pins, shell/tag validation and byte comparison were checked locally; actual hosted OIDC issuance and real-bundle offline verification remain release-stage work. See the [review scope and fixes](INDEPENDENT-REVIEW.md).
 
-The final completion document, validation text, version heading and file/scan inventories were finalized after execution. The protocol names those exclusions and supplies unchanged root-relative source hashes for the tested inputs; the final signed registry covers every delivered file. Existing dated reports below remain historical observations.
+The node-tests dispatcher has a bounded 300-second budget for the strengthened scrypt workload; test arguments, assertions, KDF parameters and other deadlines are unchanged. The local protocol identifies this dispatcher-only follow-up separately from its original tested inputs; candidate CI qualifies the updated dispatcher. The final completion document, validation text, version heading and file/scan inventories were finalized after execution. The protocol names those exclusions and supplies unchanged root-relative source hashes for the tested inputs; the final signed registry covers every delivered file. Existing dated reports below remain historical observations.
 
 ## v1.8 database and application references
 
