@@ -13,7 +13,7 @@ import tempfile
 import unicodedata
 
 from backup import publish_directory, safe_relative
-from client_secret_review import public_secret_rules
+from client_secret_review import PROVIDER_TOKEN, public_secret_rules
 
 MANIFEST = "PRODUCTION-MANIFEST.json"
 MAX_FILES = 10000
@@ -46,7 +46,7 @@ KEY_LITERAL = rf'''(?:^|[{{,])\s*["']?{CREDENTIAL_NAME}["']?\s*:\s*{QUOTED_VALUE
 RULES = {
     "private-key-material": re.compile(r"-----BEGIN (?:[A-Z0-9 ]+ )?PRIVATE KEY-----"),
     "credential-literal": re.compile(rf"(?:{ASSIGNMENT_LITERAL})|(?:{KEY_LITERAL})", re.IGNORECASE | re.MULTILINE),
-    "provider-token": re.compile(r"\b(?:AKIA[0-9A-Z]{16}|gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,})\b"),
+    "provider-token": PROVIDER_TOKEN,
     "bearer-literal": re.compile(r"(?i)\bBearer [A-Za-z0-9._~+/=-]{12,}"),
     "unquoted-credential-config": re.compile(r"(?i)(?:^|(?<=[\r\n]))[ \t]*(?:password|passwd|secret|token|api[_-]?key|private[_-]?key)[ \t]*[:=][ \t]*(?![\s#;]|$)[^\r\n]+"),
     "uri-password": re.compile(r"(?i)\b[a-z][a-z0-9+.-]*://[^\s/:@]+:[^\s/@]+@"),

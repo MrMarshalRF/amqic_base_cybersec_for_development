@@ -9,7 +9,7 @@ function fail(code) { const error = new Error(code); error.code = code; return e
 function identity(id, ownerId) {
   if (typeof id !== 'string' || typeof ownerId !== 'string' || !ID.test(id) || !OWNER.test(ownerId)) throw fail('invalid_identity');
 }
-const publicMetadata = ({ id, status, size, sha256, mediaType }) => ({ id, status, size, sha256, mediaType, filename: `${id}.bin` });
+const publicMetadata = ({ id, status, size, sha256 }) => ({ id, status, size, sha256, mediaType: 'application/octet-stream', filename: `${id}.bin` });
 
 /** The store root and scanner are trusted. Directories are not an OS sandbox.
  * One filesystem with atomic mkdir/link/rename and exclusive service ownership is required.
@@ -100,7 +100,9 @@ export async function createUploadStore({ root, scanner, maxBytes = 1048576, sca
       if (item.status !== 'clean') throw fail('not_available');
       const bytes = await readFile(blob('approved', id));
       if (bytes.length !== item.size || digest(bytes) !== item.sha256) throw fail('content_changed');
-      return { bytes, mediaType: item.mediaType, filename: `${id}.bin` };
+      // A scanner verdict does not make active content safe to render. Never
+      // trust the declared type, including metadata restored from older stores.
+      return { bytes, mediaType: 'application/octet-stream', filename: `${id}.bin` };
     },
     async close() {},
   };

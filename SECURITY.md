@@ -43,6 +43,17 @@ We appreciate coordinated reports and can credit reporters with their consent. T
 
 ## Identity and application data
 
+### Authentication review follow-up
+
+The [v1.9.5 external review follow-up](docs/INDEPENDENT-REVIEW.md) identifies the reviewed scope, changed references and acceptance boundaries. Password attempts now produce the same CAPTCHA-stage response for correct, incorrect and unknown credentials; the private verdict is consumed only after challenge verification. Source and source/identity budgets avoid a separate unauthenticated account-wide hard lock. Deployment-wide distributed admission and abuse monitoring remain required.
+
+| Measure | Primary reference | Implemented boundary and limit |
+| --- | --- | --- |
+| Challenge-gated credential progression and layered limits | [OWASP Authentication](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html), [Credential Stuffing Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.html); NIST SP 800-53 IA-5, AC-7 | Synthetic correct/wrong/unknown and cross-source lockout regressions. Uniform response shape is not proof of timing noninterference or global bot prevention. |
+| Versioned password and archive KDF profiles | [OWASP Password Storage](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html#scrypt), [RFC 7914](https://www.rfc-editor.org/rfc/rfc7914.html); NIST IA-5, SC-13 | New fixed scrypt N=131072/r=8/p=1; bounded legacy profiles and explicit migration. This does not assert FIPS validation or a new cryptographic result. |
+| Optional trusted session-context enforcement | [OWASP Session Management](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html#binding-the-session-id-to-other-user-properties); NIST AC-3, SC-23 | Session authorization, step-up and dispatch use the configured trusted context. An IP/context hash alone does not establish device possession; legitimate network changes require policy. |
+| Token-pattern review and safe download defaults | [OWASP Secrets Management](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html), [File Upload](https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html); NIST IA-5, SI-10 | Literal pattern findings contain metadata only; token validity/encoded forms are outside scope. Store downloads force application/octet-stream; HTTP adapters still enforce attachment/nosniff and authorization. |
+
 ### Website personal-data input
 
 The [web input module and guide](docs/WEB-INPUT-PROTECTION.md) separate strict contact-field validation from injection prevention: database statements are fixed and values bound; output uses text-safe contexts and the handler does not invoke a shell. Container privilege, runtime/tool, filesystem and network restrictions add containment without making submitted bytes trusted. The module is not an HTTP server, universal identity validator or encrypted PII store. Applications must implement body limits, CSRF where applicable, authorization, safe views/exports, privacy controls and target-container checks. OWASP input-validation, SQL/OS-command injection and XSS guidance is linked with scope in the guide.
@@ -314,6 +325,10 @@ remain outside their guarantees.
 Official release signing is performed by the maintainer before publication. Verify the signed [SHA256SUMS registry](SHA256SUMS) at [AMQIC request verification](https://amqic.ai/pages/request-verification), then compare the exact release files with its entries. The maintainer's verification service and trusted signing identity are the authority for that check.
 
 The public support addresses are listed in [SUPPORT.md](SUPPORT.md). Verify the registry signature and the SUPPORT.md hash before relying on its addresses. A checksum without a trusted signature does not establish authenticity. Changed files require an updated registry and a new registry signature.
+
+### Offline provenance verification
+
+The [release-attestation workflow and guide](docs/OFFLINE-VERIFICATION.md) add a separate GitHub/Sigstore provenance channel for the exact registry. A bundle is usable only after actual workflow issuance and trusted-root preparation. Verify repository/workflow identity and exact artifact bytes; offline verification cannot discover later revocation. This channel is not a verifier for QSM or the maintainer's post-quantum signature. See [GitHub offline verification](https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/verify-attestations-offline), NIST SSDF PS.2/PS.3 and SP 800-53 SI-7 for related integrity objectives.
 
 ### VirusTotal file verification
 

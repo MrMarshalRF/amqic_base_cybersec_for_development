@@ -23,14 +23,19 @@ export function passwordRecord(password) {
     throw new TypeError('Password must contain 12 to 1024 UTF-8 bytes');
   }
   const salt = randomBytes(16).toString('hex');
-  const digest = scryptSync(password, salt, 32, { N: 32768, r: 8, p: 1, maxmem: 64 * 1024 * 1024 }).toString('hex');
-  return { salt, digest };
+  const digest = scryptSync(password, salt, 32, { N: 131072, r: 8, p: 1, maxmem: 256 * 1024 * 1024 }).toString('hex');
+  return { salt, digest, version: 2, N: 131072, r: 8, p: 1 };
 }
 
 export function checkPassword(password, record) {
+  const legacy = record.version === undefined || record.version === 1;
+  if (!/^[a-f0-9]{32}$/.test(record.salt) || !/^[a-f0-9]{64}$/.test(record.digest) ||
+      (!legacy && (record.version !== 2 || record.N !== 131072 || record.r !== 8 || record.p !== 1))) {
+    throw new TypeError('Unsupported password record');
+  }
   const valid = typeof password === 'string' && Buffer.byteLength(password) <= 1024;
   const input = valid ? password : 'invalid-password-input';
-  const actual = scryptSync(input, record.salt, 32, { N: 32768, r: 8, p: 1, maxmem: 64 * 1024 * 1024 });
+  const actual = scryptSync(input, record.salt, 32, { N: legacy ? 32768 : 131072, r: 8, p: 1, maxmem: 256 * 1024 * 1024 });
   return timingSafeEqual(actual, Buffer.from(record.digest, 'hex')) && valid;
 }
 

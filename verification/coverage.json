@@ -2318,6 +2318,51 @@
         "sha256-registry"
       ],
       "scope": "Editorial and link review; asset/network/address strings preserved from the previously verified support snapshot. Authenticate the registry, then compare the SUPPORT.md hash. No payment or wallet operation."
+    },
+    {
+      "path": ".github/workflows/release-attestation.yml",
+      "category": "configuration",
+      "checks": [
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Pinned workflow, scoped permissions, YAML/shell/tag/byte-comparison review. Actual hosted OIDC issuance remains not run."
+    },
+    {
+      "path": "CONTRIBUTORS.md",
+      "category": "source-reviewed-documentation",
+      "checks": [
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Editorial/relative-link review and source-bound attribution; no fabricated commit authorship or repository access."
+    },
+    {
+      "path": "docs/INDEPENDENT-REVIEW.md",
+      "category": "source-reviewed-documentation",
+      "checks": [
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Audit scope and actual implementation/test evidence reviewed; external reviewer reports distinguished from executed local results."
+    },
+    {
+      "path": "docs/OFFLINE-VERIFICATION.md",
+      "category": "source-reviewed-documentation",
+      "checks": [
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Primary-source command/identity/trust-root review. Hosted issuance and actual offline verification require release-stage evidence."
+    },
+    {
+      "path": "verification/v1.10.0-report.json",
+      "category": "source-reviewed-documentation",
+      "checks": [
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Sanitized actual local completion results, explicit omissions and unchanged tested-input hashes; no hosted/OIDC/signature/deployment claim."
     }
   ]
 }

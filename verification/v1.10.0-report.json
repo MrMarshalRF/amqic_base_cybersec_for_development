@@ -1,0 +1,1972 @@
+{
+  "schema_version": 1,
+  "version": "v1.10.0",
+  "scope": "Final local audit-follow-up completion; synthetic fixtures and isolated owned services only.",
+  "status": "local_accepted",
+  "completed_utc": "2026-12-20T08:29:43.458Z",
+  "baselines": [
+    {
+      "node": "v22.14.0",
+      "python": "3.13.5",
+      "platform": "win32",
+      "status": "incomplete",
+      "os_exit_code": null,
+      "exit_observation": "Completed report verified; parent process OS exit status unavailable. Per-check exit/status observations retained.",
+      "checks": [
+        {
+          "id": "coverage-membership",
+          "status": "passed"
+        },
+        {
+          "id": "sha256-registry",
+          "status": "passed"
+        },
+        {
+          "id": "node-runtime",
+          "status": "passed"
+        },
+        {
+          "id": "python-runtime",
+          "status": "passed",
+          "exit_code": 0,
+          "skipped_subtests": 0
+        },
+        {
+          "id": "node-syntax",
+          "status": "passed",
+          "exit_code": 0,
+          "skipped_subtests": 0
+        },
+        {
+          "id": "node-tests",
+          "status": "passed",
+          "exit_code": 0,
+          "skipped_subtests": 0
+        },
+        {
+          "id": "core-demo",
+          "status": "passed",
+          "exit_code": 0,
+          "skipped_subtests": 0
+        },
+        {
+          "id": "operations",
+          "status": "passed",
+          "exit_code": 0,
+          "skipped_subtests": 3
+        },
+        {
+          "id": "production",
+          "status": "passed",
+          "exit_code": 0,
+          "skipped_subtests": 0
+        },
+        {
+          "id": "versions",
+          "status": "passed",
+          "exit_code": 0,
+          "skipped_subtests": 0
+        },
+        {
+          "id": "quarantine",
+          "status": "passed",
+          "exit_code": 0,
+          "skipped_subtests": 0
+        },
+        {
+          "id": "nginx-harness",
+          "status": "passed",
+          "exit_code": 0,
+          "skipped_subtests": 0
+        },
+        {
+          "id": "firewall-render",
+          "status": "passed",
+          "exit_code": 0,
+          "skipped_subtests": 0
+        },
+        {
+          "id": "terminal",
+          "status": "not_run"
+        },
+        {
+          "id": "compose-runtime",
+          "status": "passed",
+          "exit_code": 0,
+          "skipped_subtests": 0
+        },
+        {
+          "id": "compose",
+          "status": "passed",
+          "exit_code": 0,
+          "skipped_subtests": 0
+        },
+        {
+          "id": "live-consumers",
+          "status": "not_run"
+        },
+        {
+          "id": "nginx-runtime",
+          "status": "not_run"
+        },
+        {
+          "id": "source-stability",
+          "status": "passed"
+        }
+      ],
+      "source_digest": "bf49e1289f7f896864f528ee160185003fad1cfb2f1267d86b46654657884d28"
+    },
+    {
+      "node": "v24.22.3",
+      "python": "3.13.5",
+      "platform": "win32",
+      "status": "incomplete",
+      "os_exit_code": null,
+      "exit_observation": "Completed report verified; parent process OS exit status unavailable. Per-check exit/status observations retained.",
+      "checks": [
+        {
+          "id": "coverage-membership",
+          "status": "passed"
+        },
+        {
+          "id": "sha256-registry",
+          "status": "passed"
+        },
+        {
+          "id": "node-runtime",
+          "status": "passed"
+        },
+        {
+          "id": "python-runtime",
+          "status": "passed",
+          "exit_code": 0,
+          "skipped_subtests": 0
+        },
+        {
+          "id": "node-syntax",
+          "status": "passed",
+          "exit_code": 0,
+          "skipped_subtests": 0
+        },
+        {
+          "id": "node-tests",
+          "status": "passed",
+          "exit_code": 0,
+          "skipped_subtests": 0
+        },
+        {
+          "id": "core-demo",
+          "status": "passed",
+          "exit_code": 0,
+          "skipped_subtests": 0
+        },
+        {
+          "id": "operations",
+          "status": "passed",
+          "exit_code": 0,
+          "skipped_subtests": 3
+        },
+        {
+          "id": "production",
+          "status": "passed",
+          "exit_code": 0,
+          "skipped_subtests": 0
+        },
+        {
+          "id": "versions",
+          "status": "passed",
+          "exit_code": 0,
+          "skipped_subtests": 0
+        },
+        {
+          "id": "quarantine",
+          "status": "passed",
+          "exit_code": 0,
+          "skipped_subtests": 0
+        },
+        {
+          "id": "nginx-harness",
+          "status": "passed",
+          "exit_code": 0,
+          "skipped_subtests": 0
+        },
+        {
+          "id": "firewall-render",
+          "status": "passed",
+          "exit_code": 0,
+          "skipped_subtests": 0
+        },
+        {
+          "id": "terminal",
+          "status": "not_run"
+        },
+        {
+          "id": "compose-runtime",
+          "status": "passed",
+          "exit_code": 0,
+          "skipped_subtests": 0
+        },
+        {
+          "id": "compose",
+          "status": "passed",
+          "exit_code": 0,
+          "skipped_subtests": 0
+        },
+        {
+          "id": "live-consumers",
+          "status": "not_run"
+        },
+        {
+          "id": "nginx-runtime",
+          "status": "not_run"
+        },
+        {
+          "id": "source-stability",
+          "status": "passed"
+        }
+      ],
+      "source_digest": "bf49e1289f7f896864f528ee160185003fad1cfb2f1267d86b46654657884d28"
+    }
+  ],
+  "all_local": {
+    "status": "local_accepted",
+    "exit_code": 0,
+    "checks": [
+      {
+        "id": "baseline",
+        "status": "passed",
+        "exit_code": 0
+      },
+      {
+        "id": "live-consumers",
+        "status": "passed",
+        "exit_code": 0
+      },
+      {
+        "id": "nginx-runtime",
+        "status": "passed",
+        "exit_code": 0
+      },
+      {
+        "id": "infra-runtime",
+        "status": "passed",
+        "exit_code": 0
+      },
+      {
+        "id": "cache-runtime",
+        "status": "passed",
+        "exit_code": 0
+      },
+      {
+        "id": "upload-isolation-runtime",
+        "status": "passed",
+        "exit_code": 0
+      },
+      {
+        "id": "database-runtime",
+        "status": "passed",
+        "exit_code": 0
+      },
+      {
+        "id": "terminal-coverage",
+        "status": "passed"
+      },
+      {
+        "id": "source-stability",
+        "status": "passed"
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "staged-authentication",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "web-input-and-sql",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "machine-signatures",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "sensitive-operations",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "upload-and-clamd",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "upload-role-isolation",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "pow-replay",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "redis-limiter",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "encrypted-backups",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "source-preparation",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "version-checking",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "dependency-quarantine",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "origin-configuration",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "container-configuration",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "vpn-and-cloudflare",
+        "category": "source-reviewed",
+        "status": "source_reviewed"
+      },
+      {
+        "id": "binary-obfuscation",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "release-provenance",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "nginx-cache",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "ssh-key-only",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "firewall-and-vpn",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "api-mcp-catalog",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "secrets-terminal",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "keepassxc",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "external-cloudflare",
+        "category": "external",
+        "status": "external_not_run"
+      },
+      {
+        "id": "external-identity-captcha",
+        "category": "external",
+        "status": "external_not_run"
+      },
+      {
+        "id": "external-signature",
+        "category": "external",
+        "status": "external_not_run"
+      },
+      {
+        "id": "external-vpn",
+        "category": "external",
+        "status": "external_not_run"
+      },
+      {
+        "id": "external-binary-hardening",
+        "category": "external",
+        "status": "external_not_run"
+      },
+      {
+        "id": "all-local-control",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "database-row-and-column-isolation",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "distributed-database-replay",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "field-envelope-encryption",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "production-database-and-kms",
+        "category": "external",
+        "status": "external_not_run"
+      },
+      {
+        "id": "billing-offer-eligibility",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "enterprise-policy",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "enterprise-evidence",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "enterprise-supply",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "enterprise-secrets",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "enterprise-runtime",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "distributed-admission",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "cloud-kms-adapters",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "identity-federation",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "siem-export",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "policy-properties",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "nginx-parser-response",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "agent-runtime-boundary",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "automated-probing-defense",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "agent-config-exclusions",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "database-engine-patching",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "outbound-and-return-boundaries",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "recovery-token-lifecycle",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "ssh-key-integrity",
+        "category": "source-reviewed",
+        "status": "source_reviewed"
+      },
+      {
+        "id": "service-child-shell-starting-rules",
+        "category": "source-reviewed",
+        "status": "source_reviewed"
+      },
+      {
+        "id": "host-egress-monitoring",
+        "category": "source-reviewed",
+        "status": "source_reviewed"
+      },
+      {
+        "id": "indicator-handling",
+        "category": "source-reviewed",
+        "status": "source_reviewed"
+      },
+      {
+        "id": "identity-plane-monitoring",
+        "category": "source-reviewed",
+        "status": "source_reviewed"
+      },
+      {
+        "id": "host-telemetry-siem-schema",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "agentic-behavior-review",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "behavior-starting-profiles",
+        "category": "source-reviewed",
+        "status": "source_reviewed"
+      },
+      {
+        "id": "agent-config-static-review",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "client-secret-exposure-review",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "directory-identity-review",
+        "category": "source-reviewed",
+        "status": "source_reviewed"
+      },
+      {
+        "id": "c2-behavior-review",
+        "category": "source-reviewed",
+        "status": "source_reviewed"
+      },
+      {
+        "id": "multistage-agent-boundaries",
+        "category": "source-reviewed",
+        "status": "source_reviewed"
+      },
+      {
+        "id": "agentic-probing-countermeasures",
+        "category": "source-reviewed",
+        "status": "source_reviewed"
+      },
+      {
+        "id": "external-recon-countermeasures",
+        "category": "source-reviewed",
+        "status": "source_reviewed"
+      },
+      {
+        "id": "llm-jailbreak-resilience",
+        "category": "source-reviewed",
+        "status": "source_reviewed"
+      },
+      {
+        "id": "ai-memory-and-private-cache",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "ai-consent-chain-audit",
+        "category": "local",
+        "status": "passed"
+      },
+      {
+        "id": "aisvs-applicability-index",
+        "category": "source-reviewed",
+        "status": "source_reviewed"
+      }
+    ],
+    "owned_services_cleanup_verified": true,
+    "production_verified": false
+  },
+  "source_binding": {
+    "tested_snapshot_digest": "bf49e1289f7f896864f528ee160185003fad1cfb2f1267d86b46654657884d28",
+    "functional_inputs_sha256": "9ba7a5e176b22c34084adcf4354dff5d023073820ab4946474514add9dbc7463",
+    "functional_inputs_canonicalization": "UTF-8 JSON, sorted object keys, comma/colon separators, array ordered by root-relative path",
+    "functional_inputs": [
+      {
+        "path": ".gitattributes",
+        "sha256": "be55ee050241b6b477f88f0b97bd4a705efe8f06bcaca3d68a33dd8f4cf43f1f",
+        "size": 101
+      },
+      {
+        "path": ".github/CODEOWNERS",
+        "sha256": "5ceb181a129fd8e2b32ccd761e95ea0f4425a71a68aa5eb19fb501d57d8b4dc4",
+        "size": 319
+      },
+      {
+        "path": ".github/dependabot.yml",
+        "sha256": "55ba4a21930b49733432c79c9641c13b7972d4b1cf97cd7c9f6b41cd2e38b1a0",
+        "size": 249
+      },
+      {
+        "path": ".github/workflows/dependency-review.yml",
+        "sha256": "9aa1abbea0483cff766f8bffb4ed57e6c27dbd07b6bc79f192f10423ea6ad70c",
+        "size": 438
+      },
+      {
+        "path": ".github/workflows/release-attestation.yml",
+        "sha256": "8c81956311e9fc2d698cb7ce118df7a8d598eaae76977079a401881d32ce7143",
+        "size": 2504
+      },
+      {
+        "path": ".github/workflows/verify.yml",
+        "sha256": "d3da5ffd253fff3b8f1693b022531ed08d0504a3a9ee19892282b604b02cf5aa",
+        "size": 4227
+      },
+      {
+        "path": ".gitignore",
+        "sha256": "f528a3b65307e22bc0673efd367d030061fe54b05a969e577906f8ac7ba07882",
+        "size": 4146
+      },
+      {
+        "path": "AGENTS.md",
+        "sha256": "27f60ef073e0db406e44b70af5025e2578352330699766e556160de03a24a2f1",
+        "size": 14959
+      },
+      {
+        "path": "CAPABILITIES.md",
+        "sha256": "e489c6a303e6eab7bdfd8fe0a98b526893d11518fdedfe487c643c5e618e20be",
+        "size": 54628
+      },
+      {
+        "path": "CONTRIBUTORS.md",
+        "sha256": "da93446f70fa1e0559e4a7622fafa537cec81b7b2331ba126ef7ded63bb38fbd",
+        "size": 984
+      },
+      {
+        "path": "LICENSE",
+        "sha256": "a24ad987320e08d35846979de41396560fcafd56d055f1770a81d819b00eae66",
+        "size": 1066
+      },
+      {
+        "path": "LICENSES/CC-BY-SA-4.0.txt",
+        "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
+        "size": 20138
+      },
+      {
+        "path": "LICENSING.md",
+        "sha256": "9d5b39838c97a637924322ca82c7b7d6032777947aed73e51ce2de88acd31667",
+        "size": 2183
+      },
+      {
+        "path": "MANIFESTO.md",
+        "sha256": "27d57da70ab2b73bd8dbb7524217c014a610b581db1efcf23ccf478552b9ccaf",
+        "size": 1311
+      },
+      {
+        "path": "README.md",
+        "sha256": "70dda1d4fc4d2c7749118f9cf3746bebca3bb073b8f0f47c209998fdb7e9321a",
+        "size": 41303
+      },
+      {
+        "path": "RECOMMENDATIONS.md",
+        "sha256": "7a91d6951d44a5ae33baea3de950cfe338a46bd0aeaf016c5cbe8cc399906a32",
+        "size": 5974
+      },
+      {
+        "path": "SECURITY.md",
+        "sha256": "b5a9e1634406cfa81be0d3c1855c21ac49ba39792582e9556cfb371b87527c21",
+        "size": 74624
+      },
+      {
+        "path": "SUPPORT.md",
+        "sha256": "884151e9c3e9a799a484d00c41a76d2128d37f52db1e201cb79c407423e8753f",
+        "size": 1043
+      },
+      {
+        "path": "THIRD-PARTY-NOTICES.md",
+        "sha256": "84e83154427890f5e6d421e46b753e6cad432c4a0e6dbfe3f313f9e0df53cd4b",
+        "size": 1990
+      },
+      {
+        "path": "THREAT-DATA.md",
+        "sha256": "bdaac72418d69d72b39b95fac5327c1405906b313367cb29dd3dc1361a647b18",
+        "size": 50399
+      },
+      {
+        "path": "assets/demo.gif",
+        "sha256": "88330f1d6e0b305d3e6cd51398e57790d34f384355f5b7621ea27ad5ea3182d3",
+        "size": 203004
+      },
+      {
+        "path": "assets/threat-data-daily.png",
+        "sha256": "0c47eb03a32ff9aaa58b9695e782f7379fc25af92251683bfe12f48d3d68d7e9",
+        "size": 172249
+      },
+      {
+        "path": "docs/AGENT-CONFIG-REVIEW.md",
+        "sha256": "0a54fd13140cf9865b33338a1ddf8e4ead5ff2defeaaa3cb8aae42d7207c446f",
+        "size": 8982
+      },
+      {
+        "path": "docs/AGENT-RUNTIME-INTEGRITY.md",
+        "sha256": "98a714126eb666c7587d3a57bc37be44eecfdd1865bcba8add48ad599dc19007",
+        "size": 12168
+      },
+      {
+        "path": "docs/AGENTIC-ATTACK-DETECTION.md",
+        "sha256": "9dadb51c6117c820ceb8b7c57bf3e9222764f3b681d8eebb40a74577c7c4e85b",
+        "size": 14997
+      },
+      {
+        "path": "docs/AGENTIC-OFFENSE-DEGRADATION.md",
+        "sha256": "ce91ae8bdc6fa57d671e1cee6ba88e9d775ebdf0592e19f977fdc17c190de286",
+        "size": 29315
+      },
+      {
+        "path": "docs/AI-AGENT-RUNTIME.md",
+        "sha256": "376d352ed1531633be2280f78b8cdf1383c859fd0190ff405cb39ec9036dc560",
+        "size": 21035
+      },
+      {
+        "path": "docs/AISVS-MAPPING.md",
+        "sha256": "7712efe02251f47c703bf358139c71b808766b7302c1f4d618348f1a6882692e",
+        "size": 10150
+      },
+      {
+        "path": "docs/ALL-LAB.md",
+        "sha256": "4ed9fe43daf7f4cd1d540178ca36b6a60a070c103b6ddec1a297e5c83bda5a9a",
+        "size": 6503
+      },
+      {
+        "path": "docs/ANALYST-TOOLING-SECURITY.md",
+        "sha256": "b136750b2a1080105aa2684360886603a1ca37b9a2d2e945eb6e390d63bee52d",
+        "size": 7188
+      },
+      {
+        "path": "docs/APPLICATION-BOUNDARIES.md",
+        "sha256": "94de708989ade32abc739129d27ca3a6aa41de2d79dec663377c3ff9b270af47",
+        "size": 6419
+      },
+      {
+        "path": "docs/AUTOMATED-PROBING-DEFENSE.md",
+        "sha256": "5cf76f184f74ce527bec3e20d51d95f4ef002d55df811a79e00e9d7d5e620b07",
+        "size": 21491
+      },
+      {
+        "path": "docs/BINARY-OBFUSCATION.md",
+        "sha256": "b75ddba599f1544ac3fa4bafbf27180939a23c9928afdde00bc6f7cfc46a067e",
+        "size": 15511
+      },
+      {
+        "path": "docs/CLIENT-SECRET-EXPOSURE.md",
+        "sha256": "7c2fecd44adb3dd7dabe9f5b4cb7b789bdd985f7729d4397f172ecf1ce579f5c",
+        "size": 7373
+      },
+      {
+        "path": "docs/CLOUDFLARE-EDGE.md",
+        "sha256": "12d30a894ad55c8fb30442ea14ba47dc49c9bf43e5536d6fbbd782c684403670",
+        "size": 24141
+      },
+      {
+        "path": "docs/COMMAND-AND-CONTROL-MONITORING.md",
+        "sha256": "fe22cb4da6cfd9d6a6ef3969126a9e64dbad5f0af4f1aadc73eecfa27667443f",
+        "size": 12193
+      },
+      {
+        "path": "docs/DATABASE-ENGINE-PATCHING.md",
+        "sha256": "e1117f144f605cd273bf4ab2d4e39751a4812b15b036aa29c690b09273d6db92",
+        "size": 13111
+      },
+      {
+        "path": "docs/DATABASE-SECURITY.md",
+        "sha256": "3870e5896cf418f8fb26c25905f4ce7ce55836cc2eeae4c1305327428d83452f",
+        "size": 14063
+      },
+      {
+        "path": "docs/DEPLOYMENT.md",
+        "sha256": "c161f53000db8d6c45af7e21c9c980c2ac391ba97684020130d0375612c7a7a4",
+        "size": 11177
+      },
+      {
+        "path": "docs/DIRECTORY-IDENTITY-MONITORING.md",
+        "sha256": "9e5e55ad0f06b65185efcd48b546e3f98e70327b619dd889229182c35096a219",
+        "size": 12859
+      },
+      {
+        "path": "docs/DISCLOSURE-POLICY.md",
+        "sha256": "b0dbeba9e2f86c82e229fec1ba5971eadcf668b7a756dd6bd0ed93a0bb4c7ddc",
+        "size": 3428
+      },
+      {
+        "path": "docs/EXTERNAL-RECON-DEGRADATION.md",
+        "sha256": "6b4a5222bbc51708c0a7b3b769a10923cc108ec578b2c277d757f6ed44ca007a",
+        "size": 15749
+      },
+      {
+        "path": "docs/GITHUB-RELEASES.md",
+        "sha256": "1080254d7e2b7d0e52fa79078ebbe56d518c7d4877c0bd5d3f3974b63d16ee25",
+        "size": 16798
+      },
+      {
+        "path": "docs/HOST-EGRESS-MONITORING.md",
+        "sha256": "1e8df97c840411517aca4366a2b44b9d476c3936e698d1da8e4fdbf87f0710df",
+        "size": 7805
+      },
+      {
+        "path": "docs/IDENTITY-MONITORING.md",
+        "sha256": "2e1992878cc6551d4af16cb1c9d43448880ee5908eb8fd07fb8a472f0d1300e7",
+        "size": 7017
+      },
+      {
+        "path": "docs/INDEPENDENT-REVIEW.md",
+        "sha256": "a9e37bf721bcaee026ea9012417e6e23e08471a57820753a0054cda7ffee8849",
+        "size": 5255
+      },
+      {
+        "path": "docs/INDICATOR-HANDLING.md",
+        "sha256": "9e358ab2f0f73789d82aae84211b81b55fe33dbdb641dc624feaebb8b0b71b37",
+        "size": 5427
+      },
+      {
+        "path": "docs/INFRASTRUCTURE.md",
+        "sha256": "098a5502eaf2098e3996fc2ecc8caf058646ae59d706852d609aa5a4288d076c",
+        "size": 27796
+      },
+      {
+        "path": "docs/INITIAL-DEPLOYMENT.md",
+        "sha256": "65adf466f57f15fcffa09f7fadbba713e3176cbea198995470dc79d484bbe21f",
+        "size": 11883
+      },
+      {
+        "path": "docs/KEEPASSXC.md",
+        "sha256": "5477ec9062869c20cd0b2e56240f547951475fdeaccf67514b4d799d1aa70977",
+        "size": 3496
+      },
+      {
+        "path": "docs/LLM-JAILBREAK-RESILIENCE.md",
+        "sha256": "ee7bc9d82d8fcf5fbbeaabb96ee6cec13b6113018f0352ac0af7c56f7854a02a",
+        "size": 14468
+      },
+      {
+        "path": "docs/NGINX-EDGE-SECURITY.md",
+        "sha256": "7e04cc8689b9a92b064cb2619789dcb5806fb88d77a2aa3b7811950643ec492e",
+        "size": 8769
+      },
+      {
+        "path": "docs/OFFLINE-VERIFICATION.md",
+        "sha256": "1aafe1a74f3cf1535af4997af3586bae1eeb2bf72af72b05c78b0eaeaa41f37d",
+        "size": 5124
+      },
+      {
+        "path": "docs/OPERATIONS.md",
+        "sha256": "03e0ef68f0f5969b37e0a07b3d64c2e5f673abb4146069a7fb2a8b7190f66482",
+        "size": 15124
+      },
+      {
+        "path": "docs/OWASP-MAPPING.md",
+        "sha256": "9f2427945ca3dd30618924a3c5a47e10b98e6b65317c8548d23fea7c10d61ba8",
+        "size": 20933
+      },
+      {
+        "path": "docs/PRODUCTION.md",
+        "sha256": "d74e78ca342cd3cdbb43bc13ea79ba874828e51c420424ea69fe419c1632a8e1",
+        "size": 11291
+      },
+      {
+        "path": "docs/RELEASE-VERIFICATION.md",
+        "sha256": "cf14596208a2ef14caec23e3d38e9bb531d76ee1a0ec5735575720113837efc5",
+        "size": 3154
+      },
+      {
+        "path": "docs/REPRODUCIBLE-LAB.md",
+        "sha256": "dc3c419035c56cfe0cd59e270d1e81fa09d866ffc0794ff3e0c19f4362ae92a4",
+        "size": 9172
+      },
+      {
+        "path": "docs/SANDHIVE.md",
+        "sha256": "02d9b773e69ae40c4b6ebc082606d87f6de5796104a24f5d52c3078f19fd7fa3",
+        "size": 2520
+      },
+      {
+        "path": "docs/SECURITY-BASICS.md",
+        "sha256": "4669f139b1b766512e2b73c0c963991aedd4995589541e1696a793e6a60b3a4e",
+        "size": 27994
+      },
+      {
+        "path": "docs/SECURITY-MODEL.md",
+        "sha256": "a5852bbb15875cec93c031fd53ebb9c3ae61b34e7d5977a18f0be78193390f62",
+        "size": 5647
+      },
+      {
+        "path": "docs/SERVICE-PROTECTION.md",
+        "sha256": "665720fd4af53a747e64fd548b5ed528e08656ea9ba21f6707a8b8b165ff933c",
+        "size": 17519
+      },
+      {
+        "path": "docs/SSH-KEY-INTEGRITY.md",
+        "sha256": "2150ee3265131ab6ab509894457ac447363ad3886adceba380631a0dbddfb6a3",
+        "size": 4174
+      },
+      {
+        "path": "docs/UPLOAD-ISOLATION.md",
+        "sha256": "4c9a3208f64f142ffa19d8befa68d34f56a780f77d6a827bdb61e127efc267cc",
+        "size": 11628
+      },
+      {
+        "path": "docs/VERIFICATION.md",
+        "sha256": "093652d49cae25a12d8b8f646c16792c80c4d50edc6b4c409acc1445a5936e0f",
+        "size": 10214
+      },
+      {
+        "path": "docs/VERSIONS.md",
+        "sha256": "6bb7e323e45bbace4f898a94dc56e102dcc60ee1c7c4cd6efa25d0f82cbaeae4",
+        "size": 8821
+      },
+      {
+        "path": "docs/VPN-TUNNELS.md",
+        "sha256": "afddda80388ef852ea6175db6395533ca58511dc00f7db424c08630315417314",
+        "size": 13978
+      },
+      {
+        "path": "docs/WEB-INPUT-PROTECTION.md",
+        "sha256": "a86648094f25a2fb4a50821c1d5cada7c78881f59089c246b0c4d2a8f6212df4",
+        "size": 15532
+      },
+      {
+        "path": "enterprise/README.md",
+        "sha256": "62447c0e2fb73db195d179faddf598cbdd80150d82b4b923e75e7c4a3d7d2c1d",
+        "size": 6898
+      },
+      {
+        "path": "enterprise/THREAT-MODELS.md",
+        "sha256": "3a8b1de179ae9fdb562d2bb84e6ba5f27adec26448546295e903edecd8dd7413",
+        "size": 2217
+      },
+      {
+        "path": "enterprise/agent-runtime/README.md",
+        "sha256": "7766d294075e6543692935063326f1722eeaa38f5b3e683dabe6335438790e93",
+        "size": 8107
+      },
+      {
+        "path": "enterprise/agent-runtime/agent-runtime.mjs",
+        "sha256": "ba039ce4f43094b13c4c7923abe8bd6ffb0e69306d1daa4b74495f7094e2d055",
+        "size": 10848
+      },
+      {
+        "path": "enterprise/agent-runtime/agent-runtime.test.mjs",
+        "sha256": "4b9fbb3d0b7ed5ef20740323030ddf9fede99c3a5bd594d2448480eeda5243f6",
+        "size": 13563
+      },
+      {
+        "path": "enterprise/ai-boundaries/README.md",
+        "sha256": "1bfa56dd1a82468295f9fe1f147d0aa44bfd5c309b9f646411eb5a9cbf50c359",
+        "size": 10840
+      },
+      {
+        "path": "enterprise/ai-boundaries/action-audit.mjs",
+        "sha256": "08c5acfbcc62a11421455c64bc997c565f45db36a3bd36a871c3b2dfbf0efe17",
+        "size": 8593
+      },
+      {
+        "path": "enterprise/ai-boundaries/action-chain.mjs",
+        "sha256": "3702a9ee7ca536f64a491cdd59409ba59cd23ab106ede42564ddc17bf1070ddc",
+        "size": 5552
+      },
+      {
+        "path": "enterprise/ai-boundaries/ai-boundaries.test.mjs",
+        "sha256": "a9f54e9aacc732238000278599a96d7aba4175498a5b41a5528e0ca8e3130184",
+        "size": 19864
+      },
+      {
+        "path": "enterprise/ai-boundaries/bounded-schema.mjs",
+        "sha256": "c0bf0a47a7d82f5390b1ceb1aa312ef7f4b99e079fc39f02382cb097c434aa98",
+        "size": 3042
+      },
+      {
+        "path": "enterprise/ai-boundaries/data.mjs",
+        "sha256": "e23a98c02f8e4abd4e65900b605e7f1933aae74bb1aa20dbbfcd02fbde3a3d1d",
+        "size": 3152
+      },
+      {
+        "path": "enterprise/ai-boundaries/mcp-consent.mjs",
+        "sha256": "6a1a784f7dcc4a73ea2a60ab6c1348c49a7c57fbe8b06249400bab50202b39c3",
+        "size": 3980
+      },
+      {
+        "path": "enterprise/ai-memory/README.md",
+        "sha256": "5637e9296c78233c9861d95c62c8c442507c65fc78f9be6eaee7f387a0735ef2",
+        "size": 9232
+      },
+      {
+        "path": "enterprise/ai-memory/ai-memory.mjs",
+        "sha256": "86edf141d1f23d134c712de79a942be1db8319b083dc413e868f07fa09f2053d",
+        "size": 6488
+      },
+      {
+        "path": "enterprise/ai-memory/ai-memory.test.mjs",
+        "sha256": "19436c64bbabf67570c0994fe4d24e0e2f52df371d99b2c6e808dffd95e9c21e",
+        "size": 17421
+      },
+      {
+        "path": "enterprise/ai-memory/boundary.mjs",
+        "sha256": "3227dedda7f3336c98687e397bdc91e0700f9a604ab3bb57e50edf2f23b51ca8",
+        "size": 6345
+      },
+      {
+        "path": "enterprise/ai-memory/private-cache.mjs",
+        "sha256": "8d9ce78c076bfbddc6657856d39e90927eda6edec45a4b23bc82ceb6b3174a94",
+        "size": 4000
+      },
+      {
+        "path": "enterprise/cloud-kms/README.md",
+        "sha256": "a2f0fa03ce14e3a631a6b52d75f377cad4a2b5f9a1e5d4820953a50dc371b329",
+        "size": 8448
+      },
+      {
+        "path": "enterprise/cloud-kms/cloud-kms.mjs",
+        "sha256": "b01a91ebedbf651c635d2e5e2b7c49d1861d849037c8a36528a9995dcc8de76b",
+        "size": 9414
+      },
+      {
+        "path": "enterprise/cloud-kms/cloud-kms.test.mjs",
+        "sha256": "b65f2a7523450543917e2bc30ec7897113f101b83a5c004dc20dd12a3294eb00",
+        "size": 11311
+      },
+      {
+        "path": "enterprise/config-review/README.md",
+        "sha256": "1d0f70c40d934b0ba266a6eacac0f652167ac1a87f3009ccccad7395964ce346",
+        "size": 7695
+      },
+      {
+        "path": "enterprise/config-review/config-review.mjs",
+        "sha256": "af68b685cf9e03c5d793c1186f9f47be1d048cac5b923b94cf94abf915f10c9c",
+        "size": 8452
+      },
+      {
+        "path": "enterprise/config-review/config-review.test.mjs",
+        "sha256": "f8f0ae73f03bc228531f237934495f81b21ee24ced9dedb100a117e2a042220f",
+        "size": 8805
+      },
+      {
+        "path": "enterprise/detection/README.md",
+        "sha256": "e2ac693cf4ba29a9d3291be4e196403a052bca1e34c0a1abb56016e9e20f5578",
+        "size": 9842
+      },
+      {
+        "path": "enterprise/detection/detection.mjs",
+        "sha256": "40fc38ab7e54d43c2b71b802d9d374a902767533ea831fe702d2059cdde2de8d",
+        "size": 10381
+      },
+      {
+        "path": "enterprise/detection/detection.test.mjs",
+        "sha256": "a2058ef4ebc9ba2b1183bd950f9af649017c8308e68424f1113deadf4d391267",
+        "size": 12588
+      },
+      {
+        "path": "enterprise/distributed/README.md",
+        "sha256": "d827d2bb175fd2558e290a4f0557144a0d2c7c01bb06964cede65a69361b8ccd",
+        "size": 8206
+      },
+      {
+        "path": "enterprise/distributed/admission.mjs",
+        "sha256": "551481faa482297a7b8283afc0d3f815cd53f2dee850388f6598d9748e445c41",
+        "size": 2335
+      },
+      {
+        "path": "enterprise/distributed/admission.test.mjs",
+        "sha256": "5feca01ad7d755ba0ca01b33a9efdd4c63da82cce575bf32a03a801fb9df0d21",
+        "size": 2548
+      },
+      {
+        "path": "enterprise/distributed/integration.mjs",
+        "sha256": "654e2fb69e7dfba024cdebaebcac898ef9fb3678e1fe0f9d404b8fe1dd213a29",
+        "size": 14377
+      },
+      {
+        "path": "enterprise/distributed/postgres.sql",
+        "sha256": "c04d133be9c874228a1eb7ea3c1cbf048f1a3f2d96790fd5006a82103a01608d",
+        "size": 3600
+      },
+      {
+        "path": "enterprise/distributed/redis.lua",
+        "sha256": "5281dc2f98f0bfd9197c6d23aa133cc7e387e7312a0a994d9d570440e6186f79",
+        "size": 2603
+      },
+      {
+        "path": "enterprise/evidence/README.md",
+        "sha256": "5affc5f5b986e57a83aad6fb53c90e5c01b19319584953b052255b37dbd094a6",
+        "size": 6525
+      },
+      {
+        "path": "enterprise/evidence/audit.mjs",
+        "sha256": "2d3daea980bf7817d36f9217d1de3ce985a60450b29c615142f1e561e8ab95c1",
+        "size": 4999
+      },
+      {
+        "path": "enterprise/evidence/cli.mjs",
+        "sha256": "a3256d1a711cdd6f76590b3b4beb000fbb6c22dedd61fa7e1c065440ecb1c017",
+        "size": 1908
+      },
+      {
+        "path": "enterprise/evidence/evidence.mjs",
+        "sha256": "8259ff73df5843fbe60122dde66db56781edcd12e8a863cd961b2bfcb35b1874",
+        "size": 16444
+      },
+      {
+        "path": "enterprise/evidence/evidence.test.mjs",
+        "sha256": "857c261b466188f5a57d580536d8b391136300496ecb1e8148d7ff9f8312c01f",
+        "size": 7367
+      },
+      {
+        "path": "enterprise/federation/README.md",
+        "sha256": "eed2481141a4530386a56eb1dec01402b31f310aaab104c7d86e2ee13d4db742",
+        "size": 8307
+      },
+      {
+        "path": "enterprise/federation/adapters.mjs",
+        "sha256": "1702362f99801861ba59de5953bdbbaf4f4545ca16d64f04ba628bbf1f2ec426",
+        "size": 8539
+      },
+      {
+        "path": "enterprise/federation/federation.mjs",
+        "sha256": "6cf9be6aa6c8b7fc43fa6840818905d4404381c03568127e66fd6838f6822db3",
+        "size": 7832
+      },
+      {
+        "path": "enterprise/federation/federation.test.mjs",
+        "sha256": "43494ee23c13763514cd6a37143ddbd9b6163bb48ebb34229db449aa0c0011c1",
+        "size": 10963
+      },
+      {
+        "path": "enterprise/operations/README.md",
+        "sha256": "6137f819722f3201f3608d2f1fd358d06e02329a8c345b6954648cee0343a82d",
+        "size": 13098
+      },
+      {
+        "path": "enterprise/operations/siem-cli.mjs",
+        "sha256": "0485790597c40825443631c3a930fd5f1fa39471b9ac78ea9cfb9d8d00f68c31",
+        "size": 1483
+      },
+      {
+        "path": "enterprise/operations/siem.mjs",
+        "sha256": "f3c844999e74616a187cc597827b0fa30261aa4f29f13d3a1e79eae2f99adde0",
+        "size": 3574
+      },
+      {
+        "path": "enterprise/operations/siem.schema.json",
+        "sha256": "2dced51403fb9f374cb1701a7acece985cc9a12c657b15af703f6104729cbe82",
+        "size": 4189
+      },
+      {
+        "path": "enterprise/operations/siem.test.mjs",
+        "sha256": "0ac41d20d891757879cbb4c849a184ebe9d57bcdb5224bfe26356d6ff7799bb1",
+        "size": 12317
+      },
+      {
+        "path": "enterprise/outbound/README.md",
+        "sha256": "57408b1926dc86c832f5aeb86dc52512df1cc0c5aba2fcb3ee59da8e6c6d47fe",
+        "size": 5617
+      },
+      {
+        "path": "enterprise/outbound/outbound.mjs",
+        "sha256": "a0fdf1c33ec343f2f38160cfe128b49fb1895a65dce83aa88709114ebb683e54",
+        "size": 8423
+      },
+      {
+        "path": "enterprise/outbound/outbound.test.mjs",
+        "sha256": "4e5bfbdccf7dd04fc6257fab219d17a2216cfc426e5b6aa1ac9e271acb39e30f",
+        "size": 9485
+      },
+      {
+        "path": "enterprise/policy/README.md",
+        "sha256": "2f73b57129bd9697d63a12ed3fb83bd2739cc880e28dcac3758f4126815f410f",
+        "size": 6850
+      },
+      {
+        "path": "enterprise/policy/example-policy.json",
+        "sha256": "6c79db16cdd75a5e3fd261129776916af293961609683f5435e06806950aed6c",
+        "size": 1002
+      },
+      {
+        "path": "enterprise/policy/policy-cli.mjs",
+        "sha256": "e6fb72061d461aad3e22dd63acba169dff74a1b8edb7c31051d6df1dd53b6ec9",
+        "size": 1902
+      },
+      {
+        "path": "enterprise/policy/policy-properties.test.mjs",
+        "sha256": "456f14a5e670414ce38d82208af3d5b0f437225e1f2c9356186378ce71f7781e",
+        "size": 2487
+      },
+      {
+        "path": "enterprise/policy/policy.mjs",
+        "sha256": "60b683159c53e6470f7776b5de336b7f100b5114effb8792854cb3cfb7b85e5d",
+        "size": 8886
+      },
+      {
+        "path": "enterprise/policy/policy.test.mjs",
+        "sha256": "185537684644da52083f90427ceac490d8cb42ebe0b343e645cc2d6d5e1eadc4",
+        "size": 5821
+      },
+      {
+        "path": "enterprise/probe-defense/README.md",
+        "sha256": "96adc3e87730747cebdd0898ae27c6b1a2871602305896a11b4d62be244b5b8e",
+        "size": 9334
+      },
+      {
+        "path": "enterprise/probe-defense/probe-defense.mjs",
+        "sha256": "787d3329d404db37db165626e62b7f4d75cd4a9a9afea057f273faa7f8e475b9",
+        "size": 8819
+      },
+      {
+        "path": "enterprise/probe-defense/probe-defense.test.mjs",
+        "sha256": "e2e8c11bace73d03277cb3b3bd5bdaa12eb354eae2d3a81580638463b1868136",
+        "size": 11467
+      },
+      {
+        "path": "enterprise/recovery/README.md",
+        "sha256": "fff4070eac13ff7c6e81f531d09f35e3dac908ec324d59f6ac0ff669ad37716b",
+        "size": 9630
+      },
+      {
+        "path": "enterprise/recovery/recovery.mjs",
+        "sha256": "b984db8fc5a619292d5ff46845cf33b12d20b6b56c58eb7e041574e22db2c712",
+        "size": 9596
+      },
+      {
+        "path": "enterprise/recovery/recovery.test.mjs",
+        "sha256": "8cf34c09a5572d7f1fde672dc499540abe93c030de485c31c8430e6d180de749",
+        "size": 10151
+      },
+      {
+        "path": "enterprise/rotation/README.md",
+        "sha256": "b81a8335dd8af05040842c6a09839bf6163bbe2b22f08b6fac6cf236833e5ffd",
+        "size": 6324
+      },
+      {
+        "path": "enterprise/rotation/rotation.mjs",
+        "sha256": "0e5e566b090c3e9eb86f390dbc6ff5de18eb12e11cf5d468300529f9666f9e90",
+        "size": 5489
+      },
+      {
+        "path": "enterprise/rotation/rotation.test.mjs",
+        "sha256": "0cc44d8afcec005877e325e1f761f08efeb90e088f9e92e20d390cccee31bc44",
+        "size": 6678
+      },
+      {
+        "path": "enterprise/runtime/README.md",
+        "sha256": "7a9d7e762b096f192aedc0edc6e82190aa3dbe6ed8f8c8ca30de6fd1c6a6f770",
+        "size": 9658
+      },
+      {
+        "path": "enterprise/runtime/helm/Chart.yaml",
+        "sha256": "46fc4cc240a121076fd33780b25438d9a1487ea6b633465b7818270a9e0c931f",
+        "size": 148
+      },
+      {
+        "path": "enterprise/runtime/helm/files/pod-spec.json",
+        "sha256": "7cc6f3fba5128d31c2ac4bf9162e0020189d02413d823f886eb878344ae57227",
+        "size": 1192
+      },
+      {
+        "path": "enterprise/runtime/helm/templates/deployment.yaml",
+        "sha256": "ac8a7c467fb98d3f3b6e42a5b5f8a988c23d8bc5eee4de56b5f60cf1c49fa99d",
+        "size": 848
+      },
+      {
+        "path": "enterprise/runtime/helm/templates/networkpolicy.yaml",
+        "sha256": "187f660eff14a41ca8f8f27453917c257f540258f6667bb13ed819d586162b37",
+        "size": 309
+      },
+      {
+        "path": "enterprise/runtime/helm/values.yaml",
+        "sha256": "a8ba5a83a631e11fcca0afb9ca1b4685ba2930f22174c0c2888323979cae8e10",
+        "size": 80
+      },
+      {
+        "path": "enterprise/runtime/java-inventory.mjs",
+        "sha256": "2e36440dfc576c8ee9e44085de8806fe7c6a75e11c92b7a6e5bea322511691a3",
+        "size": 6608
+      },
+      {
+        "path": "enterprise/runtime/nginx-rollout.mjs",
+        "sha256": "aec7fe36fc269c2f426c8d03fe314283dc9bd69cd76046f2e4f487275bd77a71",
+        "size": 9485
+      },
+      {
+        "path": "enterprise/runtime/nginx-rollout.test.mjs",
+        "sha256": "206d5a38108c6bd0f2f5b2f57512c6d08c38af027f525b5611d889d0f193b718",
+        "size": 8250
+      },
+      {
+        "path": "enterprise/runtime/profiles/agent-tool-spawn.falco.yaml.template",
+        "sha256": "8502b728a29d4ff323bf8d26b7cd90d0af327da8100ac5c0c6a54d7d947f0e76",
+        "size": 1023
+      },
+      {
+        "path": "enterprise/runtime/profiles/host-service-shell.falco.yaml.template",
+        "sha256": "fe6b5842cbdf4c65b8b3a46820803e0f56535b95206a6ffedd6f77a5ace0584f",
+        "size": 1037
+      },
+      {
+        "path": "enterprise/runtime/profiles/java-shell.falco.yaml",
+        "sha256": "d2db0a383c694e41cdcad6ab5f103be66968c02b8c3774b6e30d8de7fe4e1d99",
+        "size": 487
+      },
+      {
+        "path": "enterprise/runtime/profiles/nginx-shell.falco.yaml",
+        "sha256": "f067e5d81b6f4ed25b7ddecbceb80b16a29423008a3984f4fe43e69855757215",
+        "size": 493
+      },
+      {
+        "path": "enterprise/runtime/profiles/node-shell.falco.yaml",
+        "sha256": "af0824ffa8471dab0ca11953e0aa3ad3331765f9a4116244a7c10110056b7f5e",
+        "size": 498
+      },
+      {
+        "path": "enterprise/runtime/profiles/postgres-shell.falco.yaml",
+        "sha256": "ec89ba81d47e1f61040211892aeddd930a88a42a6bb8599d083ae7a14279196e",
+        "size": 513
+      },
+      {
+        "path": "enterprise/runtime/profiles/windows-service-shell.profile.json",
+        "sha256": "da7ba7833b232ba4eb2d1b4631db65b8ee865e61ec616224eec0f681c86487cc",
+        "size": 778
+      },
+      {
+        "path": "enterprise/runtime/runtime.test.mjs",
+        "sha256": "f3b3f74b52707758e35c67bb2bb794adc0889ca3598fab05cfa7ae54a06585ab",
+        "size": 7974
+      },
+      {
+        "path": "enterprise/runtime/tofu/main.tf",
+        "sha256": "07a71574e2dedbab1770a95bff19669dc70e54e6f63fef116175c6086a74daf8",
+        "size": 1067
+      },
+      {
+        "path": "enterprise/runtime/tofu/variables.tf",
+        "sha256": "4c894f8b67cffd5c0c6a095c84f01633612dc71aea526d42308c79a37cbbc2d8",
+        "size": 1205
+      },
+      {
+        "path": "enterprise/supply/README.md",
+        "sha256": "66aa6d5c305bba8faa64f7de74bd352074b52b22db63620615def14b900d3266",
+        "size": 6443
+      },
+      {
+        "path": "enterprise/supply/ci.github.example.yml",
+        "sha256": "3884df0425a7750ad3753e0ae701f9b4a7c521fa93333e9dcf6508ddbe411f6c",
+        "size": 1082
+      },
+      {
+        "path": "enterprise/supply/ci.gitlab.example.yml",
+        "sha256": "9a518db3ecb14d6d1b24504f228bb02082f336c44e3ee418f6dcf629ac3670ce",
+        "size": 634
+      },
+      {
+        "path": "enterprise/supply/supply.mjs",
+        "sha256": "54746f9bd1fd6a5db30c01eda77aa6c2c3864533faa41618324bdb666b463e5a",
+        "size": 12575
+      },
+      {
+        "path": "enterprise/supply/supply.test.mjs",
+        "sha256": "3217110a5f0545dfff332761c08fb42579be1d29e07aa9e6824845b5de9a4239",
+        "size": 6952
+      },
+      {
+        "path": "infra/container/Dockerfile",
+        "sha256": "81d9a4d72a511e2ed360eb1a42211399b944893b5db1227c8749fc7dbcc9e459",
+        "size": 255
+      },
+      {
+        "path": "infra/container/compose.yaml",
+        "sha256": "ae597cf4cecf0d756ecb94db9e80ce3d58c20fd0285e36c210bbfcff5fd7001d",
+        "size": 1131
+      },
+      {
+        "path": "infra/container/quarantine.compose.yaml",
+        "sha256": "ef9280bf281d8257e97df94e90a9fa684ec1173e1c287f4cd5c41c2acdfab423",
+        "size": 2375
+      },
+      {
+        "path": "infra/container/quarantine.py",
+        "sha256": "02721ac466640d6fb08b8e77a5722fdc763cf2a6753698858f6a2b684b35ceb9",
+        "size": 7980
+      },
+      {
+        "path": "infra/container/test_compose.py",
+        "sha256": "ffab8a3af627a5cc46d9c6ad941968a4916e6dbfeb20efdca256ed293de072a4",
+        "size": 6497
+      },
+      {
+        "path": "infra/container/test_quarantine.py",
+        "sha256": "739047d5a5a08bf36ed2ddbf03b8dafc4f7121a65b3b7687b9b90a55dc0d75c4",
+        "size": 8296
+      },
+      {
+        "path": "infra/container/uploads.compose.yaml",
+        "sha256": "a250eeb6ba99ce47f07f5c6a43acf015ab84d7d831f4d4195be6938ece0ae7d3",
+        "size": 3257
+      },
+      {
+        "path": "infra/database/README.md",
+        "sha256": "a2b858bc50c856f67ec7147d0c302af691165a300442be963caa700fb084ca12",
+        "size": 6061
+      },
+      {
+        "path": "infra/database/schema.sql",
+        "sha256": "20650a5efc5518204d8de762133c2bf52825ecfb794330a1604751dfdf96404c",
+        "size": 4552
+      },
+      {
+        "path": "infra/database/test_rls.sql",
+        "sha256": "80d77280cba0d81307756a7bf3e224b0b9e901e0e3ebf0c396d2b2745e9c0b2b",
+        "size": 6009
+      },
+      {
+        "path": "infra/firewall/__init__.py",
+        "sha256": "5dbd69f612da5f186ac6d144e36eeee36d55443b2da4fbcca6b5d0e88cf12daa",
+        "size": 60
+      },
+      {
+        "path": "infra/firewall/addresses.py",
+        "sha256": "826eca34cbb363a2aacb8c710ba27bb7cfef638d23c63c4a0d257b057bae6e3b",
+        "size": 2207
+      },
+      {
+        "path": "infra/firewall/nftables.conf.template",
+        "sha256": "9c1dc00deec03ac46591ea4d24054ca933481bc88b0f1bf80cd89bdb8338ed72",
+        "size": 1168
+      },
+      {
+        "path": "infra/firewall/policy.example.json",
+        "sha256": "2564419107dba9866056a0a6e15c88c18a6dac0eb441b4afeefb16dc07cb35d6",
+        "size": 152
+      },
+      {
+        "path": "infra/firewall/render.py",
+        "sha256": "439d0198cb719220f4f4d4aa0acbf58ef0f30426f67afad72ba76938927c2460",
+        "size": 2218
+      },
+      {
+        "path": "infra/nginx/allowlist.client.example.json",
+        "sha256": "53571799770abdcfa39b39af15f6c1396acb726e2fc68cddbaff5c2b2f362d69",
+        "size": 195
+      },
+      {
+        "path": "infra/nginx/allowlist.peer.example.json",
+        "sha256": "0a7c5ab3dd40e94ee7d45d090a15261798a30b996a3d9c62bb1c3378aeb1b3c2",
+        "size": 106
+      },
+      {
+        "path": "infra/nginx/nginx.conf.template",
+        "sha256": "123e9c39e28ad858951748185d36fe8b3d3b4f10a0326e3f78741a1a72e2f21c",
+        "size": 8618
+      },
+      {
+        "path": "infra/nginx/render.py",
+        "sha256": "240fee95e07e2c3736a524f5f365e1428ce2c3d0d479bd11b19ed5f3a3ca9c38",
+        "size": 5980
+      },
+      {
+        "path": "infra/nginx/test_harness.py",
+        "sha256": "e96f479906365e1818cf9b5a58edda7d671bec4f6141788377bdecbe51a44264",
+        "size": 30100
+      },
+      {
+        "path": "infra/nginx/test_nginx.py",
+        "sha256": "c968810d9cf382f37a6d43e799c514f3fa19cae186ac0f23e850f8b90b73aa13",
+        "size": 36493
+      },
+      {
+        "path": "infra/protected-paths.json",
+        "sha256": "ae9b224faf9d4f6cbbb2f23eba5c3cd50276b37e80bea4be8b185782cc41d724",
+        "size": 3593
+      },
+      {
+        "path": "infra/ssh/00-security.conf.template",
+        "sha256": "4b5569e91e23b4bec57e6d3942c5f91975caa9ead1eccb3c151a10ca36fc4f30",
+        "size": 445
+      },
+      {
+        "path": "infra/ssh/authorized-keys-integrity.audit.rules.template",
+        "sha256": "6180525ad223199d264866fab69f4fadcc1eda9921c589a9eb4218cc33be5daf",
+        "size": 1533
+      },
+      {
+        "path": "lab/admission.README.md",
+        "sha256": "7a9171a2e55c0d1d2fe4114974669983662c5be211690f133f1d600a5a23c388",
+        "size": 4499
+      },
+      {
+        "path": "lab/all-local.mjs",
+        "sha256": "f6bda43666046d38a016b4e2641baa92f16dcc763db41736b342f4f682773531",
+        "size": 23968
+      },
+      {
+        "path": "lab/all-local.test.mjs",
+        "sha256": "c5dbd5198f238e428a85b3e2b2edd14d199e45cd6c2b7014758dd88e554b289e",
+        "size": 6156
+      },
+      {
+        "path": "lab/cache-fixtures/proxy.conf",
+        "sha256": "b62268144241b2304ba5fef0176ae1f21535e41fc9ef65b9bab7bcd2010dead8",
+        "size": 1249
+      },
+      {
+        "path": "lab/cache-fixtures/upstream.conf",
+        "sha256": "75dfb06bebc8abc44b77b9a5bea155616681f7a15c43eda5aaffb9b23274f9f5",
+        "size": 1675
+      },
+      {
+        "path": "lab/cache-verify.mjs",
+        "sha256": "126f3f0d67ff8712567f6e61d3624a89189096a94ac2fae45cd5c3b18b81d054",
+        "size": 9786
+      },
+      {
+        "path": "lab/cache.README.md",
+        "sha256": "9b634ea06a55f8dab598c0e4fd04679403931f912e3bec565a56e46295ba2aec",
+        "size": 3442
+      },
+      {
+        "path": "lab/database-verify.mjs",
+        "sha256": "3fb363a72124a438a8ab735ec95c0b1c9fc306ebfa05970ff5ceb56eab4a07e0",
+        "size": 13629
+      },
+      {
+        "path": "lab/database.README.md",
+        "sha256": "0077ab684ebe63d3e0c42fdb162c793528478044bc7c61e141a79853a2eaee16",
+        "size": 4734
+      },
+      {
+        "path": "lab/host-requirements.md",
+        "sha256": "493af27362a871fed0f14432f02fd80a411e7c9387e62587c636a3cce6f56d76",
+        "size": 5139
+      },
+      {
+        "path": "lab/infra-fixtures/Dockerfile",
+        "sha256": "355f33b68d78d728b692ec359e16f27f1bc111557f937e5eb3d11750b31e9238",
+        "size": 1275
+      },
+      {
+        "path": "lab/infra-fixtures/probes.py",
+        "sha256": "4e2c3b3c8129c72c3329ff17434020a5dc4c1c8fbb1bcd1f4a17cc4cd2e886b7",
+        "size": 9190
+      },
+      {
+        "path": "lab/infra-fixtures/runtime-probe.c",
+        "sha256": "86a1a4fa606db9bc74ca8cd454bd7c9d55ddac0544cc2fadd9569e54452fb033",
+        "size": 1362
+      },
+      {
+        "path": "lab/infra-verify.mjs",
+        "sha256": "d2c233360c8539da7a69e20e7635a2279ec415ee310c8c11e67f27fba8928845",
+        "size": 15456
+      },
+      {
+        "path": "lab/infra.README.md",
+        "sha256": "3fc1a696b96d4c06ae2aedd8d3c2459769c91457ea482499be6f5cc3b4c400da",
+        "size": 3041
+      },
+      {
+        "path": "lab/lifecycle.test.mjs",
+        "sha256": "33705191bc60f8d814cf93d8a82e689effc94dc0610d826be505b5844eba4f67",
+        "size": 7140
+      },
+      {
+        "path": "lab/live-verify.mjs",
+        "sha256": "b2b299b9a658696447a35cf00cbe002e2e6e8f83aa0c49e688edf391e039b1dc",
+        "size": 15264
+      },
+      {
+        "path": "lab/protocol.schema.json",
+        "sha256": "30babf67fa480d5e17ec9f11e9e750bd734ac2d36d7a3ffeb79af095dfd83a01",
+        "size": 2525
+      },
+      {
+        "path": "lab/public/app.js",
+        "sha256": "8b1a3b29ca3e4b8a60e903b86b9e32257cc269810e5ac64ea79d589bcdc77b29",
+        "size": 3326
+      },
+      {
+        "path": "lab/public/index.html",
+        "sha256": "f73a761b14dc750cf19ac75035b1213cb009904a0306f109fe47ed86b1f7c0a7",
+        "size": 1781
+      },
+      {
+        "path": "lab/redis-live.mjs",
+        "sha256": "8355ecc37e73dcf4bea49c981883a1a9da94f95d692e746aebcf4a7ce97d3f16",
+        "size": 1632
+      },
+      {
+        "path": "lab/run-lab.mjs",
+        "sha256": "921c50d53098913122bc352c12a123aeea1b408b663d7403ad3792a89a97377e",
+        "size": 12416
+      },
+      {
+        "path": "lab/run-shell.test.mjs",
+        "sha256": "58381fd47a390c1560d4cb12e87938e1147d6d863601b193b09ff93d71c3cda7",
+        "size": 1407
+      },
+      {
+        "path": "lab/run.sh",
+        "sha256": "6a849d047d544dc467677c139cb17fdc4630c9fa01b7bf01e01357fa744116a1",
+        "size": 1775
+      },
+      {
+        "path": "lab/scenarios.json",
+        "sha256": "0a6eb84c3bca08dc7efed662c5da1a773a993be75c8c7d4e9728c35936917944",
+        "size": 63114
+      },
+      {
+        "path": "lab/upload-isolation-verify.mjs",
+        "sha256": "054f8ed40a3d04717418b44e2455c4fb01fb3da050da9290a91c3888c2ab3be5",
+        "size": 12481
+      },
+      {
+        "path": "lab/upload-isolation.README.md",
+        "sha256": "50400b21ccf752550224c37eb7e05ad39b4dcee103ac4bee16f2f93440e5ea7e",
+        "size": 3111
+      },
+      {
+        "path": "lab/upload-pipeline.README.md",
+        "sha256": "49ae954ebe93df3de418f3112a53251bedf212d64f3961d5665cf058375b6f49",
+        "size": 3145
+      },
+      {
+        "path": "lab/upload-service.mjs",
+        "sha256": "4c43d3da90d3c7423ba56d21551c18632dfc93739b4993a0714662c216184647",
+        "size": 538
+      },
+      {
+        "path": "lab/web-app.mjs",
+        "sha256": "d16881cc34b445d2ea446079174aa7ed36ea1d2aee15b86306b72cfcbc77310f",
+        "size": 19676
+      },
+      {
+        "path": "lab/web-app.test.mjs",
+        "sha256": "e8838b3472024d5367d88dfa6c33081e8649a81662a8c86cda719b3b1561887d",
+        "size": 15659
+      },
+      {
+        "path": "lab/web.README.md",
+        "sha256": "1db4297231bd3ba53e82920659148abe14478b349e9d7e31525a4a94d45be307",
+        "size": 4746
+      },
+      {
+        "path": "reference/README.md",
+        "sha256": "3762e64534c5209c5e2d91564973ae6f3b53d94b386629e323af179055038b1a",
+        "size": 21288
+      },
+      {
+        "path": "reference/admission.mjs",
+        "sha256": "2f402ba8e82ce93859810a2f72c92950fd064426b19b5b90cf7844e006ad52f9",
+        "size": 8417
+      },
+      {
+        "path": "reference/admission.test.mjs",
+        "sha256": "5f8c6024e6971919f3e83948cfc69c73737f26a7a6c6a701284037770f7bbc51",
+        "size": 9897
+      },
+      {
+        "path": "reference/billing-offer.mjs",
+        "sha256": "c38f997493ac7ffadef1c2873e3854c512e97d33c8e90d6b83521c7484a13964",
+        "size": 2927
+      },
+      {
+        "path": "reference/billing-offer.test.mjs",
+        "sha256": "0f7e70f30e6f4448de6e56c9a7b91d1c87e1f31ab7bfa9d5b6e20635d5fdde05",
+        "size": 3315
+      },
+      {
+        "path": "reference/clamd-client.mjs",
+        "sha256": "e1c2355532f07aae8613f00122619c80d29400427f8c3d51431d5510ae07b500",
+        "size": 3875
+      },
+      {
+        "path": "reference/clamd-client.test.mjs",
+        "sha256": "0d68a1ae1de1c0697d6401285f0d73299f9a7346b555afbacce6948db529d3d5",
+        "size": 4039
+      },
+      {
+        "path": "reference/core.mjs",
+        "sha256": "32061221cc81795065a144a3f06cdaa0e1beba611f9fc4049a84b9a76da67397",
+        "size": 20412
+      },
+      {
+        "path": "reference/core.test.mjs",
+        "sha256": "34510b567ca4ea1c4627f20cae56118cd08abdd1f295640e0aadda3299d8a9d9",
+        "size": 24674
+      },
+      {
+        "path": "reference/crypto.mjs",
+        "sha256": "7e5ea010c497e551c15b1de1df447ebe9786dccdede7dbede817e436ec07a300",
+        "size": 3706
+      },
+      {
+        "path": "reference/demo.mjs",
+        "sha256": "2e1062ff238840f24733154b370a0b87437af98b8c318d372fd922b0e3a7e061",
+        "size": 875
+      },
+      {
+        "path": "reference/field-encryption.README.md",
+        "sha256": "52007a45df6788823a7727bf96c26dba74136fb9a4b05060210b549f1f5604af",
+        "size": 9458
+      },
+      {
+        "path": "reference/field-encryption.mjs",
+        "sha256": "0c096479a0ab7e6495cb78fc925c5f6fab675064db51b2e250e470f991884eb6",
+        "size": 6692
+      },
+      {
+        "path": "reference/field-encryption.test.mjs",
+        "sha256": "c17458ad61ed99cf685857523117b702449c8383561526d3ae05be49138625a2",
+        "size": 13265
+      },
+      {
+        "path": "reference/fixtures.mjs",
+        "sha256": "dcf402c4c69945621a60e786d9eed4ec896b44ec2b31254d6ad7c48b1b192bed",
+        "size": 2311
+      },
+      {
+        "path": "reference/login-client.mjs",
+        "sha256": "b7172fb41b1726ec9541a3b08e110a3610e0f728e3189ce71e6164d6c900b24a",
+        "size": 3021
+      },
+      {
+        "path": "reference/login-client.test.mjs",
+        "sha256": "169f50354133de5912d1d1e3e4dcd8e0bb0692c663892e93c9e365cbfd832f2b",
+        "size": 9343
+      },
+      {
+        "path": "reference/pii-input.mjs",
+        "sha256": "04f3113d0d75f2f58a9340d505794ecda10c512251410441190ac41f1f84b9ef",
+        "size": 3958
+      },
+      {
+        "path": "reference/pii-input.test.mjs",
+        "sha256": "402b2a40b37dd4a8fcb036bc59a7c3a3e4acf6c914246b7ebb28ed731b8df24c",
+        "size": 5387
+      },
+      {
+        "path": "reference/race-worker.mjs",
+        "sha256": "b4e8e0ba93a24ce1105a130af6be86c8db5fa8e74bba1faaa7aa3b7ca0d6dec6",
+        "size": 1384
+      },
+      {
+        "path": "reference/session-authorization.test.mjs",
+        "sha256": "075a2cde51bfb3236ed935db8e0f49d14e16d8ba2f2557fc0189c26a4f2f33de",
+        "size": 1333
+      },
+      {
+        "path": "reference/upload-pipeline.mjs",
+        "sha256": "9ac745e20b7723aa0d10b45da9d462179cb8579c1855129a00ad1788029b50c0",
+        "size": 7044
+      },
+      {
+        "path": "reference/upload-pipeline.test.mjs",
+        "sha256": "d00644c90bc6a8a7f669c090139dba3d23bd9aa4d04bade9d07c494429dc9776",
+        "size": 7240
+      },
+      {
+        "path": "scripts/archive_crypto.mjs",
+        "sha256": "101cd382d5967c7d9b7e14556d4560171d7dbd0cff3c32302723e32799ed0cbd",
+        "size": 7015
+      },
+      {
+        "path": "scripts/backup.py",
+        "sha256": "50901570952c229c8d14b3dd094b575196865e0bd840ed3bfe89048a1671af2c",
+        "size": 13469
+      },
+      {
+        "path": "scripts/check_versions.py",
+        "sha256": "ae0f02fbbc7ee7e0136fa66d3ec4c8c5f488971d8ad98c687d925bfc5d3afbdd",
+        "size": 29835
+      },
+      {
+        "path": "scripts/client_secret_review.py",
+        "sha256": "21ca3569aef6782d99cac096c34f827a784b956c7d0d3751928e3b8fbb0e216a",
+        "size": 8421
+      },
+      {
+        "path": "scripts/prepare_production.py",
+        "sha256": "11935bca2ebbdd8bf3b8464a1568e841957e0589631e53421af596740529a536",
+        "size": 13611
+      },
+      {
+        "path": "scripts/protected_input.mjs",
+        "sha256": "c82f789df79aa9ff6fc3f443de7405882bd30e55c4437daa2617bf99cfe532a1",
+        "size": 2796
+      },
+      {
+        "path": "scripts/secure_backup.mjs",
+        "sha256": "f09d11766314defe84d6ddc8de00dc7b97ec6dbecf5ed5b6982c2e8da419e3ef",
+        "size": 2593
+      },
+      {
+        "path": "scripts/test_aisvs_mapping.mjs",
+        "sha256": "316c4f1ddaf97abe55685bfc3596823746085bafc80b8ec378c9ae291807a7de",
+        "size": 8734
+      },
+      {
+        "path": "scripts/test_check_versions.py",
+        "sha256": "d3260127942a0912e1bdd422475a26192b851252ba3429497838dad464eea0a5",
+        "size": 18200
+      },
+      {
+        "path": "scripts/test_client_secret_review.py",
+        "sha256": "a5c0fa1da1f3e1825fc475f12ba018259627fa82dcb3ab997ffade7d6f16076d",
+        "size": 9720
+      },
+      {
+        "path": "scripts/test_crypto.mjs",
+        "sha256": "ef4e59ef34f39cd042d30fc5f7b924e5b746ef1d6d9319211f7013aa91c0e36a",
+        "size": 6627
+      },
+      {
+        "path": "scripts/test_operations.py",
+        "sha256": "e6071ae56de245071f3ee5fe6e398d3d3b9306f4d5f21d027d8030232f7f1fb4",
+        "size": 10295
+      },
+      {
+        "path": "scripts/test_prepare_production.py",
+        "sha256": "549b0cf8f70ea3740bbfe2bc66921ca61f9abf2907347b4a2532bb2b24bffe40",
+        "size": 20999
+      },
+      {
+        "path": "scripts/test_terminal_input.py",
+        "sha256": "847e93155a80b77f353ed00847d26885e7f82a708311d0d473a7d0117954a4b5",
+        "size": 3662
+      },
+      {
+        "path": "scripts/verify.mjs",
+        "sha256": "06913955686447045a2f274736ec0354a8bce3c47b2802b9d8f0c3a51350be40",
+        "size": 13757
+      },
+      {
+        "path": "skills/check-versions/SKILL.md",
+        "sha256": "ecdc53b4d6112fd036003acbf6a7eb220e2e618ef931ee62c87debc66a8369ca",
+        "size": 2754
+      },
+      {
+        "path": "skills/obfuscate-binaries/SKILL.md",
+        "sha256": "17b83843c87bb6baab040b7d4bf36e10f18fcb7648c42281f83fd123d16b3555",
+        "size": 4253
+      },
+      {
+        "path": "skills/prepare-production/SKILL.md",
+        "sha256": "8faf42ca4f53b2570373d622550dafbccbf4ce29db873ec06928c364f6bbcdf6",
+        "size": 4782
+      },
+      {
+        "path": "skills/protected-terminal-input/SKILL.md",
+        "sha256": "599943a8608c9f99e5b64a20ed1dfc237c7a5b6ac1ca674f8e3c78e55c1e0fd7",
+        "size": 2812
+      },
+      {
+        "path": "skills/review-dependencies/SKILL.md",
+        "sha256": "e32caca29db1f4b6c17c9fb00a925bf78a936838300c1a814072a3c0dde14b4a",
+        "size": 4547
+      },
+      {
+        "path": "skills/review-with-sandhive/SKILL.md",
+        "sha256": "22a34a2cd14a1338f45e376fc08a193cc32c190793e5759ddcc9634ea2b1745d",
+        "size": 1709
+      },
+      {
+        "path": "skills/run-security-lab/SKILL.md",
+        "sha256": "bbe55df96d345a0b1569eb2ee1ae29e21d0d0877531c8b2a451f770883adf253",
+        "size": 3315
+      },
+      {
+        "path": "skills/verified-backup/SKILL.md",
+        "sha256": "d3eee3cdae437d8c291fae21c059e90397ff2d652fc449b7d535815369e2eaa0",
+        "size": 3148
+      },
+      {
+        "path": "verification/aisvs-v1.01.json",
+        "sha256": "5779c69ce09a636fc30bcf03f32577d14dd7ac6bd43266313744269ba9b8b589",
+        "size": 300673
+      },
+      {
+        "path": "verification/claims.json",
+        "sha256": "a5697b012b82708c3a228cf835442ba687fb855950151bca581507e05f2ee6e4",
+        "size": 39096
+      },
+      {
+        "path": "verification/v1.2.0-report.json",
+        "sha256": "2d1f58769b565720b13dc7c238dde5fed3defde7cc43f161063793bbe26d22c3",
+        "size": 63568
+      }
+    ],
+    "post_test_editorial_or_generated_paths": [
+      "CHANGELOG.md",
+      "SHA256SUMS",
+      "VIRUSTOTAL.json",
+      "VIRUSTOTAL.md",
+      "docs/VALIDATION-MATRIX.md",
+      "docs/VALIDATION.md",
+      "verification/coverage.json",
+      "verification/v1.10.0-report.json"
+    ],
+    "boundary": "All listed functional/source inputs stayed byte-identical after testing. Final report, validation summary, assigned version heading and inventory/scan metadata were finalized afterwards; the signed release registry authenticates final bytes."
+  },
+  "additional_validation": {
+    "archive_compatibility_checks": 38,
+    "authentication_core_controller_session_checks": 44,
+    "client_secret_review_checks": 12,
+    "production_preparation_checks": 24,
+    "upload_and_clamd_unit_checks": 13,
+    "attestation": "YAML, pinned-action/permission, shell syntax, tag-validation and exact byte-comparison checks; real OIDC issuance and real-bundle offline verification not run."
+  },
+  "limits": [
+    "External/manual deployment scenarios retain their reported statuses.",
+    "A source-reviewed scenario is not a passed runtime scenario.",
+    "The baselines retain integration not_run and platform-specific skipped subtests; all-local supplies separately observed local integrations.",
+    "Hosted CI for this candidate, release signing, external malware scans, attestation issuance and publication are separate stages, not established by this local protocol.",
+    "Response-shape tests do not prove elimination of all timing channels; source context does not prove device possession."
+  ]
+}

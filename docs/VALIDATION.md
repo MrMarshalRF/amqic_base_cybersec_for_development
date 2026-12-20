@@ -1,5 +1,15 @@
 # Verification results and scope
 
+## v1.10.0 external-review follow-up
+
+The [local completion protocol](../verification/v1.10.0-report.json) records the executed snapshot, source bindings, per-check results and omissions. Windows Node.js 22.14.0 and 24.22.3 with Python 3.13.5 each completed 16 checks without a failed check; three integration checks retain `not_run` in each baseline and platform-specific skipped subtests remain explicit. Parent-process OS exit codes were unavailable after the launcher returned; completed reports and individual check exit codes were inspected instead of inventing an aggregate exit code.
+
+The isolated Docker laboratory completed all nine stages successfully: baseline, live consumers, Nginx, infrastructure, cache, upload isolation, database, terminal coverage and source stability. Its 70 scenarios retain 50 `passed`, 14 `source_reviewed` and 6 `external_not_run` results. These categories are not interchangeable. Exact owned service teardown and unchanged tested source were verified; no production system was tested.
+
+The review follow-up also includes 44 authentication/core/controller/session checks, 38 archive-compatibility checks, provider-token punctuation/near-match regressions, and conservative download-type assertions. Attestation YAML/permissions/pins, shell/tag validation and byte comparison were checked locally; actual hosted OIDC issuance and real-bundle offline verification remain release-stage work. See the [review scope and fixes](INDEPENDENT-REVIEW.md).
+
+The final completion document, validation text, version heading and file/scan inventories were finalized after execution. The protocol names those exclusions and supplies unchanged root-relative source hashes for the tested inputs; the final signed registry covers every delivered file. Existing dated reports below remain historical observations.
+
 ## v1.8 database and application references
 
 The fixed runner includes synthetic outbound transport/return-route and real local SQLite recovery tests. The PostgreSQL fixture records actual server_version and server_version_num, requires the reviewed 17-branch fixed minimum, and tests effective TEMP/public-schema denial under runtime roles while retaining allowed CRUD/replay. Distributed admission separately records its actual version and fixed-minimum result. No CVE triggers or external offensive tooling are executed.

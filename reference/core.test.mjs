@@ -1,6 +1,7 @@
+import { DatabaseSync } from 'node:sqlite';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { generateKeyPairSync } from 'node:crypto';
+import { scryptSync, generateKeyPairSync } from 'node:crypto';
 import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -77,14 +78,16 @@ test('every login stage is mandatory, ordered, bound to client and single use', 
   assert.throws(() => f.core.secondFactor(captcha.ticket, f.code(), 'client'), AccessDenied);
 });
 
-test('unknown identities receive the same login shape and generic password denial', t => {
+test('unknown identities receive the same login shape and CAPTCHA before credential denial', t => {
   const f = setup(t);
   const unknown = f.core.login('absent@example.test', 'client');
   const known = f.core.login('person@example.test', 'client');
   assert.deepEqual(Object.keys(unknown), Object.keys(known));
   assert.equal(unknown.next, known.next);
   for (const ticket of [known.ticket, unknown.ticket]) {
-    assert.throws(() => f.core.password(ticket, 'wrong-password', 'client'), error => error instanceof AccessDenied && error.message === 'Request denied');
+    const challenge = f.core.password(ticket, 'wrong-password', 'client');
+    assert.equal(challenge.next, 'captcha');
+    assert.throws(() => f.core.captcha(challenge.ticket, f.captchaProof(challenge.ticket), 'client'), AccessDenied);
   }
 });
 
@@ -99,10 +102,10 @@ test('wrong captcha and expired tickets cannot advance', t => {
   assert.throws(() => f.core.password(expired.ticket, 'synthetic-long-password', 'client'), AccessDenied);
 });
 
-test('identity limits survive attempts with different client labels', t => {
+test('identity attempts from other sources cannot lock out a victim', t => {
   const f = setup(t);
   for (let i = 0; i < 10; i++) f.core.login('person@example.test', 'client-' + i);
-  assert.throws(() => f.core.login('person@example.test', 'new-client'), AccessDenied);
+  assert.equal(f.core.login('person@example.test', 'new-client').next, 'password');
   f.advance(60);
   assert.equal(f.core.login('person@example.test', 'new-client').next, 'password');
 });
@@ -375,4 +378,89 @@ test('unexpected rejected adapter Promises fail synchronously without an unhandl
     finally { core.close(); }
   }
   await new Promise(resolve => setImmediate(resolve));
+});
+
+
+test('password budget independently bounds horizontal attempts and survives invalid tickets', t => {
+  const f = setup(t);
+  for (let i = 0; i < 10; i++) {
+    const a = f.core.login('unknown-' + i, 'stuffing-source');
+    assert.equal(f.core.password(a.ticket, 'wrong-password', 'stuffing-source').next, 'captcha');
+  }
+  const a = f.core.login('person@example.test', 'stuffing-source');
+  assert.throws(() => f.core.password(a.ticket, 'synthetic-long-password', 'stuffing-source'), AccessDenied);
+  assert.throws(() => f.core.password(a.ticket, 'synthetic-long-password', 'stuffing-source'), AccessDenied);
+  f.advance(60);
+  assert.equal(f.core.password(a.ticket, 'synthetic-long-password', 'stuffing-source').next, 'captcha');
+});
+
+test('context bound sessions cover authorization, step-up and dispatch', t => {
+  const f = setup(t, { sessionBinding: 'context', context: 'trusted-device' });
+  const session = f.login();
+  assert.throws(() => f.core.authorizeSession(session, 'records.remove'), AccessDenied);
+  assert.throws(() => f.core.authorizeSession(session, 'records.remove', 'different'), AccessDenied);
+  assert.equal(f.core.authorizeSession(session, 'records.remove', 'trusted-device').userId, 'user-1');
+  f.advance();
+  const input = { session, action: 'records.remove', args: { id: 'bound' }, operation: 'bound', code: f.code() };
+  assert.throws(() => f.core.stepUp(input), AccessDenied);
+  assert.throws(() => f.core.stepUp(input, 'different'), AccessDenied);
+  const grant = f.core.stepUp(input, 'trusted-device').grant;
+  const body = { session, action: input.action, args: input.args, operation: input.operation, grant };
+  assert.throws(() => f.core.dispatch(f.request(body)), AccessDenied);
+  assert.throws(() => f.core.dispatch(f.request(body), 'different'), AccessDenied);
+  assert.equal(f.core.dispatch(f.request(body), 'trusted-device').removed, 0);
+  assert.throws(() => f.core.dispatch(f.request(body), 'different'), AccessDenied);
+});
+
+
+test('legacy store upgrades only after valid CAPTCHA and stores strict versioned parameters', t => {
+  const directory = mkdtempSync(join(tmpdir(), 'auth-legacy-'));
+  const database = join(directory, 'legacy.sqlite');
+  // Retain this bounded synthetic artifact for inspection; no user data is involved.
+  const f = setup(t, { database });
+  const db = new DatabaseSync(database);
+  t.after(() => db.close());
+  const salt = '12345678901234567890123456789012';
+  const digest = scryptSync('synthetic-long-password', salt, 32,
+    { N: 32768, r: 8, p: 1, maxmem: 64 * 1024 * 1024 }).toString('hex');
+  db.prepare('UPDATE users SET salt=?,digest=?,password_version=1,password_params=NULL').run(salt, digest);
+  const a = f.core.login('person@example.test', 'legacy');
+  const b = f.core.password(a.ticket, 'wrong-password', 'legacy');
+  assert.throws(() => f.core.captcha(b.ticket, f.captchaProof(b.ticket), 'legacy'), AccessDenied);
+  assert.equal(db.prepare('SELECT password_version FROM users').get().password_version, 1);
+  const c = f.core.login('person@example.test', 'legacy');
+  const d = f.core.password(c.ticket, 'synthetic-long-password', 'legacy');
+  assert.equal(db.prepare('SELECT password_version FROM users').get().password_version, 1);
+  assert.equal(f.core.captcha(d.ticket, f.captchaProof(d.ticket), 'legacy').next, 'totp');
+  const record = db.prepare('SELECT * FROM users').get();
+  assert.equal(record.password_version, 2);
+  assert.deepEqual(JSON.parse(record.password_params), { N: 131072, p: 1, r: 8 });
+});
+
+
+test('genuine previous schema upgrades concurrently and preserves legacy login', async t => {
+  const directory = mkdtempSync(join(tmpdir(), 'auth-schema-upgrade-'));
+  const database = join(directory, 'old.sqlite');
+  const db = new DatabaseSync(database);
+  const salt = '12345678901234567890123456789012';
+  const digest = scryptSync('synthetic-long-password', salt, 32,
+    { N: 32768, r: 8, p: 1, maxmem: 64 * 1024 * 1024 }).toString('hex');
+  db.exec(`CREATE TABLE users (id TEXT PRIMARY KEY, identity TEXT UNIQUE NOT NULL, salt TEXT NOT NULL,
+    digest TEXT NOT NULL, factor_ref TEXT NOT NULL, scopes TEXT NOT NULL, epoch INTEGER NOT NULL DEFAULT 1,
+    disabled INTEGER NOT NULL DEFAULT 0, totp_counter INTEGER NOT NULL DEFAULT -1);
+    CREATE TABLE tickets (digest TEXT PRIMARY KEY, user_id TEXT, stage TEXT NOT NULL,
+      source TEXT NOT NULL, expires INTEGER NOT NULL, epoch INTEGER);
+    CREATE TABLE sessions (digest TEXT PRIMARY KEY, user_id TEXT NOT NULL, expires INTEGER NOT NULL, epoch INTEGER NOT NULL);`);
+  db.prepare('INSERT INTO users(id,identity,salt,digest,factor_ref,scopes) VALUES(?,?,?,?,?,?)')
+    .run('user-1', 'person@example.test', salt, digest, 'factor-1', '["records.remove"]');
+  db.close();
+  assert.deepEqual(await race(database, 1800000000, [{}, {}], 'migration'), ['accepted', 'accepted']);
+  const f = fixture({ database }); t.after(() => f.core.close());
+  assert.match(f.login(), /^[A-Za-z0-9_-]{43}$/);
+  const verify = new DatabaseSync(database);
+  try {
+    assert.equal(verify.prepare('SELECT password_version FROM users').get().password_version, 2);
+    assert.ok(verify.prepare('PRAGMA table_info(tickets)').all().some(row => row.name === 'password_verified'));
+    assert.ok(verify.prepare('PRAGMA table_info(sessions)').all().some(row => row.name === 'context_hash'));
+  } finally { verify.close(); }
 });

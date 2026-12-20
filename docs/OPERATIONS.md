@@ -48,7 +48,9 @@ python3 scripts/backup.py verify /secure-restore/example.tar.gz
 python3 scripts/backup.py restore /secure-restore/example.tar.gz --target /restore-check/example-new
 ```
 
-`archive_crypto.mjs` requires Node.js 22+ and uses built-in crypto without npm packages. Format v1 contains `AMQICENC1`, a random 16-byte salt, a 12-byte nonce, ciphertext, and a 16-byte GCM tag. The entire header is authenticated as AAD. The 256-bit key is derived using scrypt with N=32768, r=8, p=1 and a memory limit of 64 MiB. These parameters are fixed by the format version. Use a long random passphrase stored separately in a protected store. A weak password permits offline brute force.
+`archive_crypto.mjs` requires Node.js 22+ and uses built-in crypto without npm packages. New writes use format v2: `AMQICENC2`, a random 16-byte salt, a 12-byte nonce, ciphertext, and a 16-byte GCM tag. The entire header is authenticated as AAD. The 256-bit key uses scrypt with fixed N=131072, r=8, p=1 and a 256 MiB memory cap. The reader also accepts existing `AMQICENC1` archives using their original fixed N=32768, r=8, p=1 and 64 MiB cap. Unknown versions are rejected before key derivation; envelope-supplied KDF tuning is not supported. Use a long random passphrase stored separately in a protected store.
+
+Existing archives are not rewritten automatically. Older readers accept only v1. To convert, decrypt into private staging and encrypt to a new destination using the current reader/writer. Preserve the original and verify the restored bytes and backup manifest before any separate owner decision to delete it.
 
 Output is created exclusively. During decryption, plaintext bytes are temporarily written to a neighboring `.partial` file with Unix permissions 0600, and the final name appears only after tag verification. An incorrect password, modified header/data, or truncation does not publish the final plaintext file. The temporary file is removed after a normal handled error. If the process crashes, it may remain in the protected directory. System snapshots and physical media erasure require a separate policy. Windows also requires a previously verified directory ACL for encryption.
 

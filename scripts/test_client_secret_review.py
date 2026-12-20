@@ -20,6 +20,22 @@ def finding(path, rule, severity="high"):
 
 
 class ClientReviewTests(unittest.TestCase):
+    def test_provider_shapes_and_near_matches_without_value_output(self):
+        tokens = ['AKIA' + 'A' * 16, 'ghp_' + 'A' * 24,
+                  'github_pat_' + 'A' * 24, 'sk_live_' + 'A' * 24,
+                  'rk_test_' + 'A' * 24, 'xoxb-' + '1' * 12 + '-' + 'A' * 24,
+                  'AIza' + 'A' * 35, 'sk-' + 'A' * 48,
+                  'sk-proj-' + 'A' * 64, 'sk-ant-api03-' + 'A' * 64,
+                  'eyJ' + 'A' * 12 + '.eyJ' + 'B' * 12 + '.' + 'C' * 24]
+        for token in tokens:
+            for newline in ('\n', '\r\n', '\r'):
+                result = self.check('SAFE_LABEL=' + newline + '"' + token + '"',
+                                    [finding('app/config.js', 'provider-token')])
+                self.assertNotIn(token, json.dumps(result))
+            self.check('Token: ' + token + '.', [finding('app/config.js', 'provider-token')])
+            for near in ('prefix_' + token, token + 'A' * 300, token[:4] + '<required>'):
+                self.check('"' + near + '"', [])
+
     def check(self, text, expected, path="app/config.js", committed=False):
         result = client.review(snapshot(text, path, committed))
         self.assertEqual(result["findings"], expected)

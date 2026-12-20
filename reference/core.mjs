@@ -33,14 +33,17 @@ export class SecurityCore {
   #audience;
   #dummy;
   #tools;
+  #sessionBinding;
 
-  constructor({ database = ':memory:', audience, captcha, factors, clock = () => Math.floor(Date.now() / 1000), tools = {} }) {
+  constructor({ database = ':memory:', audience, captcha, factors, clock = () => Math.floor(Date.now() / 1000), tools = {}, sessionBinding = 'bearer' }) {
     if (!audience || typeof audience !== 'string' || typeof captcha?.verify !== 'function' ||
         typeof factors?.assertEnrollment !== 'function' || typeof factors?.secretFor !== 'function') {
       throw new TypeError('Trusted adapters and audience are required');
     }
     if ([clock, captcha.verify, factors.assertEnrollment, factors.secretFor].some(fn =>
       typeof fn !== 'function' || types.isAsyncFunction(fn))) throw new TypeError('Synchronous trusted adapters required');
+    if (!['bearer', 'context'].includes(sessionBinding)) throw new TypeError('Invalid session binding');
+    this.#sessionBinding = sessionBinding;
     this.#clock = clock;
     this.#captcha = captcha;
     this.#factors = factors;
@@ -54,7 +57,7 @@ export class SecurityCore {
       this.#tools.set(name, Object.freeze({ ...definition }));
     }
     this.#db = new DatabaseSync(database);
-    this.#db.exec(`PRAGMA journal_mode=WAL; PRAGMA synchronous=FULL; PRAGMA busy_timeout=5000;
+    this.#db.exec(`PRAGMA busy_timeout=5000; PRAGMA journal_mode=WAL; PRAGMA synchronous=FULL;
       CREATE TABLE IF NOT EXISTS clock_guard (id INTEGER PRIMARY KEY CHECK(id=1), observed INTEGER NOT NULL);
       CREATE TABLE IF NOT EXISTS users (id TEXT PRIMARY KEY, identity TEXT UNIQUE NOT NULL, salt TEXT NOT NULL,
         digest TEXT NOT NULL, factor_ref TEXT NOT NULL, scopes TEXT NOT NULL, epoch INTEGER NOT NULL DEFAULT 1,
@@ -73,6 +76,24 @@ export class SecurityCore {
       CREATE TABLE IF NOT EXISTS operations (user_id TEXT NOT NULL, operation TEXT NOT NULL,
         action TEXT NOT NULL, args_hash TEXT NOT NULL, result TEXT NOT NULL, PRIMARY KEY(user_id, operation));
       CREATE TABLE IF NOT EXISTS synthetic_records (id TEXT PRIMARY KEY, owner_id TEXT NOT NULL, value TEXT NOT NULL);`);
+    // Additive migration: old records retain their legacy verification parameters.
+    const migrate = (table, column, declaration) => {
+      if (!this.#db.prepare('PRAGMA table_info(' + table + ')').all().some(row => row.name === column))
+        this.#db.exec('ALTER TABLE ' + table + ' ADD COLUMN ' + column + ' ' + declaration);
+    };
+    this.#db.exec('BEGIN IMMEDIATE');
+    try {
+      migrate('users', 'password_version', 'INTEGER NOT NULL DEFAULT 1');
+      migrate('users', 'password_params', 'TEXT');
+      migrate('tickets', 'password_verified', 'INTEGER NOT NULL DEFAULT 0');
+      migrate('tickets', 'password_upgrade', 'TEXT');
+      migrate('sessions', 'context_hash', 'TEXT');
+      this.#db.exec('COMMIT');
+    } catch (error) {
+      this.#db.exec('ROLLBACK');
+      this.#db.close();
+      throw error;
+    }
   }
 
   close() { this.#db.close(); }
@@ -102,6 +123,20 @@ export class SecurityCore {
     if (this.#db.prepare('SELECT count FROM limits WHERE bucket=?').get(name).count > maximum) deny();
   }
 
+  #budget(buckets) {
+    const allowed = this.#transaction(now => {
+      let allowed = true;
+      for (const [bucket, maximum] of buckets) {
+        try { this.#rate(bucket, now, maximum); } catch (error) {
+          if (!(error instanceof AccessDenied)) throw error;
+          allowed = false;
+        }
+      }
+      return allowed;
+    });
+    if (!allowed) deny();
+  }
+
   #source(source) {
     if (typeof source !== 'string' || source.length < 1 || source.length > 256) deny();
     return hash(source);
@@ -115,8 +150,8 @@ export class SecurityCore {
     }
     const record = passwordRecord(password);
     const scopeList = checkedList(scopes);
-    this.#transaction(() => this.#db.prepare('INSERT INTO users(id,identity,salt,digest,factor_ref,scopes) VALUES(?,?,?,?,?,?)')
-      .run(id, normalized, record.salt, record.digest, factorRef, canonical(scopeList)));
+    this.#transaction(() => this.#db.prepare('INSERT INTO users(id,identity,salt,digest,factor_ref,scopes,password_version,password_params) VALUES(?,?,?,?,?,?,?,?)')
+      .run(id, normalized, record.salt, record.digest, factorRef, canonical(scopeList), record.version, canonical({ N: record.N, r: record.r, p: record.p })));
   }
 
   registerKey({ keyId, userId, publicKey, scopes }) {
@@ -144,19 +179,18 @@ export class SecurityCore {
     });
   }
 
-  #issueTicket(user, stage, source, now) {
+  #issueTicket(user, stage, source, now, verified = false, upgrade = null) {
     const ticket = opaque();
-    this.#db.prepare('INSERT INTO tickets VALUES(?,?,?,?,?,?)')
-      .run(hash(ticket), user?.id ?? null, stage, source, now + 180, user?.epoch ?? null);
+    this.#db.prepare('INSERT INTO tickets(digest,user_id,stage,source,expires,epoch,password_verified,password_upgrade) VALUES(?,?,?,?,?,?,?,?)')
+      .run(hash(ticket), user?.id ?? null, stage, source, now + 180, user?.epoch ?? null, verified ? 1 : 0, upgrade ? canonical(upgrade) : null);
     return { next: stage, ticket };
   }
 
   login(identity, source) {
     const normalized = identityKey(identity);
     const sourceHash = this.#source(source);
+    this.#budget([['login-source:' + sourceHash, 30], ['login-source-identity:' + sourceHash + ':' + normalized, 10]]);
     return this.#transaction(now => {
-      this.#rate('login-source:' + sourceHash, now, 30);
-      this.#rate('login-identity:' + normalized, now, 10);
       const user = this.#db.prepare('SELECT * FROM users WHERE identity=? AND disabled=0').get(normalized);
       return this.#issueTicket(user, 'password', sourceHash, now);
     });
@@ -165,29 +199,43 @@ export class SecurityCore {
   #advance(ticket, stage, source, callback) {
     const digest = tokenHash(ticket);
     const sourceHash = this.#source(source);
+    this.#budget([['stage:' + sourceHash, 30], ...(stage === 'password' ? [['password-source:' + sourceHash, 10]] : [])]);
     const result = this.#transaction(now => {
-      this.#rate('stage:' + sourceHash, now, 30);
       const state = this.#db.prepare('SELECT * FROM tickets WHERE digest=?').get(digest);
       if (!state || state.stage !== stage || state.source !== sourceHash || state.expires <= now) return null;
       this.#db.prepare('DELETE FROM tickets WHERE digest=?').run(digest);
-      const user = this.#db.prepare('SELECT * FROM users WHERE id=? AND disabled=0').get(state.user_id);
-      if (user && user.epoch !== state.epoch) return null;
-      return callback(user, now, sourceHash, digest);
+      let user = this.#db.prepare('SELECT * FROM users WHERE id=? AND disabled=0').get(state.user_id);
+      if (user && user.epoch !== state.epoch) {
+        if (stage !== 'password') return null;
+        user = null;
+      }
+      return callback(user, now, sourceHash, digest, state);
     });
     return result ?? deny();
   }
 
   password(ticket, password, source) {
     return this.#advance(ticket, 'password', source, (user, now, sourceHash) => {
-      const matches = checkPassword(password, user ?? this.#dummy);
-      if (!user || !matches) return null;
-      return this.#issueTicket(user, 'captcha', sourceHash, now);
+      const record = user ? { salt: user.salt, digest: user.digest, version: user.password_version,
+        ...(user.password_params ? JSON.parse(user.password_params) : {}) } : this.#dummy;
+      const matches = checkPassword(password, record);
+      // Both correct and incorrect legacy attempts derive the same upgrade work.
+      const upgrade = record.version === 1 ? passwordRecord(
+        typeof password === 'string' && Buffer.byteLength(password) >= 12 && Buffer.byteLength(password) <= 1024
+          ? password : 'invalid-password-input') : null;
+      return this.#issueTicket(user, 'captcha', sourceHash, now, Boolean(user && matches), upgrade);
     });
   }
 
   captcha(ticket, proof, source) {
-    return this.#advance(ticket, 'captcha', source, (user, now, sourceHash, challenge) => {
-      if (!user || synchronous(this.#captcha.verify({ proof, challenge, source: sourceHash, now })) !== true) return null;
+    return this.#advance(ticket, 'captcha', source, (user, now, sourceHash, challenge, state) => {
+      const verified = synchronous(this.#captcha.verify({ proof, challenge, source: sourceHash, now })) === true;
+      if (!verified || !user || state.password_verified !== 1) return null;
+      if (state.password_upgrade && user.password_version === 1) {
+        const upgrade = JSON.parse(state.password_upgrade);
+        this.#db.prepare('UPDATE users SET salt=?,digest=?,password_version=2,password_params=? WHERE id=? AND password_version=1')
+          .run(upgrade.salt, upgrade.digest, canonical({ N: upgrade.N, r: upgrade.r, p: upgrade.p }), user.id);
+      }
       return this.#issueTicket(user, 'totp', sourceHash, now);
     });
   }
@@ -205,20 +253,26 @@ export class SecurityCore {
       .run(accepted, user.id, accepted).changes === 1;
   }
 
-  secondFactor(ticket, code, source) {
+  secondFactor(ticket, code, source, context) {
     return this.#advance(ticket, 'totp', source, (user, now) => {
       if (!user || !this.#consumeTotp(user, code, now)) return null;
       const session = opaque();
-      this.#db.prepare('INSERT INTO sessions VALUES(?,?,?,?)').run(hash(session), user.id, now + 900, user.epoch);
+      this.#db.prepare('INSERT INTO sessions(digest,user_id,expires,epoch,context_hash) VALUES(?,?,?,?,?)').run(hash(session), user.id, now + 900, user.epoch, this.#context(context));
       return { session, expires: now + 900 };
     });
   }
 
-  #session(session, now) {
+  #context(context) {
+    if (this.#sessionBinding === 'bearer') return null;
+    if (typeof context !== 'string' || context.length < 1 || context.length > 256) deny();
+    return hash(context);
+  }
+
+  #session(session, now, context) {
     const digest = tokenHash(session);
-    const user = this.#db.prepare(`SELECT u.*,s.digest AS session_digest FROM users u JOIN sessions s ON s.user_id=u.id
+    const user = this.#db.prepare(`SELECT u.*,s.digest AS session_digest,s.context_hash AS session_context FROM users u JOIN sessions s ON s.user_id=u.id
       WHERE s.digest=? AND s.expires>? AND s.epoch=u.epoch AND u.disabled=0`).get(digest, now);
-    if (!user) deny();
+    if (!user || user.session_context !== this.#context(context)) deny();
     return user;
   }
 
@@ -231,10 +285,10 @@ export class SecurityCore {
   }
 
   // HTTP adapters use this on every protected request, not a cached login result.
-  authorizeSession(session, requiredScope) {
+  authorizeSession(session, requiredScope, context) {
     if (!validId(requiredScope)) deny();
     return this.#transaction(now => {
-      const user = this.#session(session, now);
+      const user = this.#session(session, now, context);
       if (!JSON.parse(user.scopes).includes(requiredScope)) deny();
       return Object.freeze({ userId: user.id });
     });
@@ -246,10 +300,10 @@ export class SecurityCore {
     return tool;
   }
 
-  stepUp({ session, action, args, operation, code }) {
+  stepUp({ session, action, args, operation, code }, context) {
     if (!validId(operation)) deny();
     return this.#transaction(now => {
-      const user = this.#session(session, now);
+      const user = this.#session(session, now, context);
       this.#rate('stepup:' + user.id, now, 5);
       const tool = this.#tool(action, args, user);
       if (!tool.stepUp || !this.#consumeTotp(user, code, now)) return null;
@@ -284,7 +338,7 @@ export class SecurityCore {
   }
 
   // A transport-neutral tool call core, intended behind an authenticated MCP adapter.
-  dispatch(request) {
+  dispatch(request, context) {
     return this.#transaction(now => {
       if (request.method !== 'POST' || request.target !== '/tools/call') deny();
       if (!Buffer.isBuffer(request.body) || request.body.length > 65536) deny();
@@ -292,7 +346,7 @@ export class SecurityCore {
       try { input = JSON.parse(request.body.toString('utf8')); } catch { deny(); }
       if (!input || Array.isArray(input) || Object.keys(input).sort().join(',') !== 'action,args,grant,operation,session' ||
           !Buffer.from(canonical(input), 'utf8').equals(request.body) || !validId(input.operation)) deny();
-      const user = this.#session(input.session, now);
+      const user = this.#session(input.session, now, context);
       const tool = this.#tool(input.action, input.args, user);
       if (this.#verifyRequest(request, tool.scope, now) !== user.id) deny();
       const argsHash = hash(canonical(input.args));

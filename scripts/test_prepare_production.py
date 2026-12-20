@@ -12,6 +12,36 @@ import prepare_production as production
 
 
 class ProductionTests(unittest.TestCase):
+    def test_shared_provider_patterns_block_staging_and_readback(self):
+        tokens = ['AKIA' + 'A' * 16, 'ghp_' + 'A' * 24,
+                  'github_pat_' + 'A' * 24, 'sk_live_' + 'A' * 24,
+                  'rk_test_' + 'A' * 24, 'xoxb-' + '1' * 12 + '-' + 'A' * 24,
+                  'AIza' + 'A' * 35, 'sk-' + 'A' * 48,
+                  'sk-proj-' + 'A' * 64, 'sk-ant-api03-' + 'A' * 64,
+                  'eyJ' + 'A' * 12 + '.eyJ' + 'B' * 12 + '.' + 'C' * 24]
+        path = self.source / 'app/main.mjs'
+        for index, token in enumerate(tokens):
+            for newline in ('\n', '\r\n', '\r'):
+                path.write_text('const label =' + newline + '"' + token + '";', encoding='utf-8')
+                with self.assertRaises(production.Blocked) as failure:
+                    self.prepare()
+                self.assertEqual(failure.exception.finding, {'path': 'app/main.mjs', 'rule': 'provider-token'})
+                self.assertNotIn(token, str(failure.exception))
+            self.assertIsNotNone(production.PROVIDER_TOKEN.search('Token: ' + token + '.'))
+            for near in ('prefix_' + token, token + 'A' * 300, token[:4] + '<required>'):
+                self.assertIsNone(production.PROVIDER_TOKEN.search(near))
+            # A matching manifest hash must not bypass the content check.
+            target = self.root / ('readback-' + str(index))
+            (target / 'app').mkdir(parents=True)
+            data = ('"' + token + '"').encode('utf-8')
+            (target / 'app/main.mjs').write_bytes(data)
+            import hashlib
+            manifest = production.manifest_for([{'path': 'app/main.mjs', 'size': len(data), 'sha256': hashlib.sha256(data).hexdigest()}])
+            (target / production.MANIFEST).write_text(json.dumps(manifest), encoding='utf-8')
+            with self.assertRaises(production.Blocked) as failure:
+                production.validate(target)
+            self.assertEqual(failure.exception.finding['rule'], 'provider-token')
+
     def setUp(self):
         self.temporary = tempfile.TemporaryDirectory(prefix="amqic-production-test-")
         self.addCleanup(self.temporary.cleanup)

@@ -14,6 +14,29 @@ async function fixture(t, options = {}) {
 }
 const input = () => ({ ownerId: 'alice', bytes: Buffer.from('ordinary upload'), mediaType: 'text/plain' });
 
+test('clean active content always has conservative serving metadata, including restored legacy records', async t => {
+  const { root, store } = await fixture(t);
+  for (const [mediaType, content] of [['text/html', '<h1>synthetic fixture</h1>'],
+    ['image/svg+xml', '<svg xmlns="http://www.w3.org/2000/svg"></svg>'],
+    ['application/javascript', 'const syntheticFixture = true;']]) {
+    const bytes = Buffer.from(content);
+    const staged = await store.stage({ ownerId: 'alice', bytes, mediaType });
+    assert.equal(staged.mediaType, 'application/octet-stream');
+    const request = { id: staged.id, ownerId: 'alice' };
+    assert.equal((await store.scanAndPromote(request)).mediaType, 'application/octet-stream');
+    const metadataPath = join(root, 'metadata', `${staged.id}.json`);
+    const legacy = JSON.parse(await readFile(metadataPath, 'utf8'));
+    legacy.mediaType = mediaType;
+    await writeFile(metadataPath, JSON.stringify(legacy));
+    const restored = await createUploadStore({ root, scanner: cleanFixture });
+    const result = await restored.get(request);
+    assert.equal(result.mediaType, 'application/octet-stream');
+    assert.equal(result.filename, `${staged.id}.bin`);
+    assert.deepEqual(result.bytes, bytes);
+    assert.equal((await restored.scanAndPromote(request)).mediaType, 'application/octet-stream');
+  }
+});
+
 test('pending is inaccessible; clean result is durable and owner-bound', async t => {
   const { root, store } = await fixture(t);
   const request = input(); const original = Buffer.from(request.bytes);

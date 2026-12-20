@@ -25,6 +25,20 @@ ENV_ASSIGNMENTS = re.compile(ASSIGNMENTS.pattern.replace(r"\s*", r"[ \t]*"))
 SECRET_NAME = re.compile(r"(?:^|_)(?:PASSWORD|PASSWD|SECRET|TOKEN|API_?KEY|PRIVATE_?KEY|ACCESS_?KEY|AUTH_?KEY)(?:_|$)", re.I)
 PLACEHOLDER = re.compile(r"(?:|<[^<>]+>|\$\{[^{}]+\}|(?:YOUR|REPLACE|CHANGE|INSERT|EXAMPLE|PLACEHOLDER)(?:[_ -].*)?|CHANGEME|REDACTED|NONE|NULL|UNSET|TODO|X{3,})", re.I)
 REFERENCE = re.compile(r"(?:process\.env\.|import\.meta\.env\.|\$[A-Za-z_{]|os\.environ|env\[)")
+# Bounded token-shape hints shared with production staging. They do not verify
+# issuers, signatures, entropy or validity. Explicit token boundaries prevent a
+# valid-looking substring inside a longer identifier from becoming a finding.
+PROVIDER_TOKEN = re.compile(
+    r"(?<![A-Za-z0-9_-])(?:"
+    r"AKIA[0-9A-Z]{16}|gh[pousr]_[A-Za-z0-9]{20,255}|github_pat_[A-Za-z0-9_]{20,255}|"
+    r"[sr]k_(?:live|test)_[A-Za-z0-9]{20,255}|"
+    r"xox[baprs]-[A-Za-z0-9-]{20,255}|"
+    r"AIza[A-Za-z0-9_-]{35}|"
+    r"sk-ant-[A-Za-z0-9_-]{20,255}|sk-(?:proj-|svcacct-)?[A-Za-z0-9_-]{20,255}"
+    r")(?![A-Za-z0-9_-])|"
+    r"(?<![A-Za-z0-9_.-])eyJ[A-Za-z0-9_-]{8,255}\.eyJ[A-Za-z0-9_-]{8,255}\.[A-Za-z0-9_-]{16,256}"
+    r"(?![A-Za-z0-9_-]|\.[A-Za-z0-9_-])"
+)
 
 
 class InvalidReview(ValueError):
@@ -86,6 +100,8 @@ def review(document, expected_input_etag=None):
         findings.append({"path": path, "rule": rule, "severity": severity})
     for item in files:
         path, text = item["path"], item["text"]
+        if PROVIDER_TOKEN.search(text):
+            add(path, "provider-token", "high")
         name = path.rsplit("/", 1)[-1].lower()
         example = bool(re.fullmatch(r"\.env(?:\.[a-z0-9_-]+)*\.(?:example|sample|template)|(?:example|sample)\.env", name))
         environment = name == ".env" or name.startswith(".env.") or example

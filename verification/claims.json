@@ -17,7 +17,7 @@
         "NIST SP 800-63B-4",
         "OWASP ASVS 5.0.0"
       ],
-      "limits": "Synthetic enrollment and CAPTCHA only; production identity/factor storage is external.",
+      "limits": "Synthetic enrollment/CAPTCHA. Credential verdict is private until challenge verification; optional trusted context binding is not device possession. Source budgets do not establish distributed abuse prevention. Production identity/factor storage, ingress and lifecycle remain external.",
       "lab_scenarios": [
         "staged-authentication"
       ]
@@ -176,7 +176,7 @@
         "NIST SP 800-38D",
         "NIST SP 800-53 CP-9"
       ],
-      "limits": "Database consistency requires database-native snapshot/dump; terminal consumer requires Linux.",
+      "limits": "AMQICENC2 new writes and strict AMQICENC1 compatibility; fixed versioned KDF profiles. Database consistency requires native snapshot/dump; terminal consumer requires Linux. No production key recovery or archival deployment claim.",
       "lab_scenarios": [
         "encrypted-backups"
       ]
@@ -1011,7 +1011,7 @@
       "references": [
         "Existing credential/source protection relationships in SECURITY.md"
       ],
-      "limits": "Pattern-based explicit snapshot review and production-staging integration with redacted findings and synthetic public-variable/environment fixtures. No secret validity test, whole-Git-history scan, data-flow analysis or clean-bundle certification. Environment examples preserve LF/CRLF/CR line boundaries and subsequent public-secret detection; general JavaScript/JSON assignment review retains multiline support.",
+      "limits": "Bounded shared provider-token and public-variable patterns; positive/near-match/punctuation/line-boundary fixtures. No token validation, complete Git-history review, encoded-value/data-flow analysis or clean-bundle certification.",
       "lab_scenarios": [
         "client-secret-exposure-review"
       ]
@@ -1203,6 +1203,27 @@
       "limits": "Version-pinned 213 active chapter and 69 AI-assisted-coding requirement dispositions with one removed placeholder. Source-derived mapping/index licensed CC BY-SA 4.0; independently written code remains MIT. No achieved AISVS level, certification or complete application assessment.",
       "lab_scenarios": [
         "aisvs-applicability-index"
+      ]
+    },
+    {
+      "id": "offline-release-attestation",
+      "kind": "configuration",
+      "checks": [
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "files": [
+        ".github/workflows/release-attestation.yml",
+        "docs/OFFLINE-VERIFICATION.md"
+      ],
+      "references": [
+        "GitHub artifact attestations/offline verification",
+        "NIST SSDF PS.2/PS.3",
+        "NIST SP 800-53 SI-7"
+      ],
+      "limits": "Source-reviewed pinned workflow, permissions, tag and byte-comparison checks; actual hosted OIDC issuance and real-bundle offline verification not run before this release. Separate from owner post-quantum signature verification.",
+      "lab_scenarios": [
+        "release-provenance"
       ]
     }
   ]
