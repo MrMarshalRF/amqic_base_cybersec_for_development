@@ -29,6 +29,19 @@ See the [complete capability catalog](CAPABILITIES.md) for the full feature list
 
 <a id="who-this-is-for"></a>
 
+## Integration requirements
+
+Before connecting a real application, supply these trusted boundaries:
+
+- Derive `source` from the connection or explicitly trusted proxy chain; never copy an arbitrary `X-Forwarded-For` value. Configure shared ingress admission for distributed traffic.
+- Use HTTPS and `Secure`, `HttpOnly`, appropriately selected `SameSite` cookies, CSRF protection and request/body limits. Authorize every protected request; keep session material out of URLs and logs.
+- Connect a real CAPTCHA provider. Asynchronous verification must produce an expiring, single-use server-side receipt bound to the exact challenge and source before the synchronous core consumes it. A password response alone must not reveal whether credentials matched.
+- Provide verified TOTP enrollment, protected factor-secret storage, recovery, rotation and revocation. Synthetic fixtures are demonstration data.
+- Choose the optional trusted session-context policy deliberately and pass its context outside request bodies. Source binding has NAT/mobile-network tradeoffs and does not prove device possession.
+- Pin and qualify the runtime/storage profile. `node:sqlite` is experimental in the original Node.js 22.14 baseline; production migrations, durability, retention and upgrades require your own acceptance checks.
+
+See the [core integration contracts](reference/README.md) and [external review follow-up](docs/INDEPENDENT-REVIEW.md) for implementation boundaries and regression coverage.
+
 ## Where it helps
 
 Developers building web applications, APIs, MCP integrations, and containerized services who want a concrete baseline before production. The runnable examples and step-by-step templates are intended for developers who are starting to formalize their security practices.
@@ -300,6 +313,8 @@ Every payload file is classified in [coverage.json](verification/coverage.json).
 
 ### Signed release verification
 
+The additive [offline attestation procedure](docs/OFFLINE-VERIFICATION.md) provides a separate GitHub provenance channel when a release has actually produced its bundle. It does not replace or verify the maintainer's post-quantum signature.
+
 Official releases use a post-quantum electronic signature on the [SHA256SUMS file registry](SHA256SUMS). Validate that signed registry at [amqic.ai/pages/request-verification](https://amqic.ai/pages/request-verification), then compare the SHA-256 of every release file with its registry entry. The maintainer signs the final registry before publication. See [release verification](docs/RELEASE-VERIFICATION.md) for the scope and checks.
 
 Report suspected vulnerabilities privately to [cyber@amqic.ai](mailto:cyber@amqic.ai). The [security policy](SECURITY.md) describes response targets and coordinated disclosure.
@@ -339,6 +354,8 @@ Quantum Information, Artificial Intelligence, Mathematical Physics Scientist | C
 AI-assisted development, testing, and review — **[OpenAI Codex](https://openai.com/codex/)**, under the direction of the project maintainer.
 
 Thanks to **Orvar Odd**, a cybersecurity researcher, for feedback on this toolkit. [Telegram group](https://t.me/b0ster).
+
+Thanks to **[DarkOnTheWeb](https://github.com/DarkOnTheWeb)** ([LinkedIn](https://www.linkedin.com/in/javid-h-8ab4821ab/)) for an external review of v1.9.5 and concrete regression feedback. See [contributors](CONTRIBUTORS.md) and the [review scope and follow-up](docs/INDEPENDENT-REVIEW.md).
 
 <a id="recommended-security-resources"></a>
 

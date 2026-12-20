@@ -167,3 +167,28 @@ test('reset from a successful state notification makes the completed attempt sta
   assert.equal(await client.submit('identity'), false);
   assert.deepEqual(client.state, { step: 'login', busy: false, error: null });
 });
+
+
+test('wrong credentials reach CAPTCHA then allow a fresh successful attempt', async () => {
+  const f = fixture(); f.provision();
+  let challenge;
+  const client = new LoginClient({ onState: () => {}, transport: async ({ step, value, ticket: current }) => {
+    if (step === 'login') return f.core.login(value, 'controller-source');
+    if (step === 'password') { const next = f.core.password(current, value, 'controller-source'); challenge = next.ticket; return next; }
+    if (step === 'captcha') return f.core.captcha(current, value, 'controller-source');
+    f.core.secondFactor(current, value, 'controller-source'); return { authenticated: true };
+  } });
+  try {
+    await client.submit('person@example.test');
+    assert.equal(await client.submit('wrong-password'), true);
+    assert.equal(client.state.step, 'captcha');
+    assert.equal(await client.submit(f.captchaProof(challenge)), false);
+    assert.equal(client.state.error, 'request_failed');
+    client.reset();
+    await client.submit('person@example.test');
+    await client.submit('synthetic-long-password');
+    await client.submit(f.captchaProof(challenge));
+    assert.equal(await client.submit(f.code()), true);
+    assert.equal(client.state.step, 'authenticated');
+  } finally { f.core.close(); }
+});

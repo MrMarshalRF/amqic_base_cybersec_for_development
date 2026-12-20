@@ -6,20 +6,23 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { emitKeypressEvents } from 'node:readline';
 
-const MAGIC = Buffer.from('AMQICENC1');
+const MAGIC = Buffer.from('AMQICENC2');
+const PROFILES = Object.freeze({
+  AMQICENC1: Object.freeze({ N: 32768, r: 8, p: 1, maxmem: 64 * 1024 * 1024 }),
+  AMQICENC2: Object.freeze({ N: 131072, r: 8, p: 1, maxmem: 256 * 1024 * 1024 }),
+});
 const HEADER_SIZE = MAGIC.length + 16 + 12;
 const TAG_SIZE = 16;
-const N = 32768;
-const R = 8;
-const P = 1;
-
-function derive(password, salt) {
-  return scryptSync(password, salt, 32, { N, r: R, p: P, maxmem: 64 * 1024 * 1024 });
+function derive(password, header) {
+  // Closed version mapping: never accept KDF parameters from the envelope.
+  const version = header.subarray(0, MAGIC.length).toString('latin1');
+  if (!Object.hasOwn(PROFILES, version)) throw Error('unsupported envelope');
+  return scryptSync(password, header.subarray(MAGIC.length, MAGIC.length + 16), 32, PROFILES[version]);
 }
 
 export function encryptBytes(bytes, password) {
   const header = Buffer.concat([MAGIC, randomBytes(16), randomBytes(12)]);
-  const key = derive(password, header.subarray(MAGIC.length, MAGIC.length + 16));
+  const key = derive(password, header);
   try {
     const cipher = createCipheriv('aes-256-gcm', key, header.subarray(MAGIC.length + 16));
     cipher.setAAD(header);
@@ -55,7 +58,7 @@ export async function transform(mode, input, output, password) {
     let end;
     if (mode === 'encrypt') {
       header = Buffer.concat([MAGIC, randomBytes(16), randomBytes(12)]);
-      key = derive(password, header.subarray(MAGIC.length, MAGIC.length + 16));
+      key = derive(password, header);
       cipher = createCipheriv('aes-256-gcm', key, header.subarray(MAGIC.length + 16));
       writeAll(descriptor, header);
       start = 0;
@@ -63,8 +66,8 @@ export async function transform(mode, input, output, password) {
     } else {
       if (length < HEADER_SIZE + TAG_SIZE) throw Error('truncated envelope');
       header = Buffer.alloc(HEADER_SIZE);
-      if (readSync(inputDescriptor, header, 0, HEADER_SIZE, 0) !== HEADER_SIZE || !header.subarray(0, MAGIC.length).equals(MAGIC)) throw Error('unsupported envelope');
-      key = derive(password, header.subarray(MAGIC.length, MAGIC.length + 16));
+      if (readSync(inputDescriptor, header, 0, HEADER_SIZE, 0) !== HEADER_SIZE) throw Error('unsupported envelope');
+      key = derive(password, header);
       cipher = createDecipheriv('aes-256-gcm', key, header.subarray(MAGIC.length + 16));
       const tag = Buffer.alloc(TAG_SIZE);
       if (readSync(inputDescriptor, tag, 0, TAG_SIZE, length - TAG_SIZE) !== TAG_SIZE) throw Error('truncated envelope');

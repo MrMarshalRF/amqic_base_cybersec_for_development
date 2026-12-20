@@ -3,12 +3,12 @@ import { SecurityCore, syntheticTools } from './core.mjs';
 import { canonical, hash, signRequest, totp } from './crypto.mjs';
 
 // Synthetic adapters only. Never import this file into an application deployment.
-export function fixture({ database = ':memory:', tools = syntheticTools, initialTime = 1800000000 } = {}) {
+export function fixture({ database = ':memory:', tools = syntheticTools, initialTime = 1800000000, sessionBinding = 'bearer', context } = {}) {
   let now = initialTime;
   const secret = Buffer.from('12345678901234567890');
   const pair = generateKeyPairSync('ed25519');
   const proofs = new Set();
-  const core = new SecurityCore({ database, audience: 'synthetic-example', tools, clock: () => now,
+  const core = new SecurityCore({ database, sessionBinding, audience: 'synthetic-example', tools, clock: () => now,
     captcha: { verify: ({ proof, challenge }) => proofs.delete(challenge + ':' + proof) },
     factors: { assertEnrollment: ({ id, factorRef }) => id === 'user-1' && factorRef === 'factor-1',
       secretFor: ref => ref === 'factor-1' ? secret : undefined }
@@ -29,7 +29,7 @@ export function fixture({ database = ':memory:', tools = syntheticTools, initial
     const a = core.login('person@example.test', 'synthetic-client');
     const b = core.password(a.ticket, 'synthetic-long-password', 'synthetic-client');
     const c = core.captcha(b.ticket, captchaProof(b.ticket), 'synthetic-client');
-    return core.secondFactor(c.ticket, code(), 'synthetic-client').session;
+    return core.secondFactor(c.ticket, code(), 'synthetic-client', context).session;
   };
   const request = body => signRequest(pair.privateKey, { keyId: 'example-key', method: 'POST', target: '/tools/call',
     audience: 'synthetic-example', timestamp: now, body: Buffer.from(canonical(body)) });

@@ -2,8 +2,13 @@
 
 This file records user-visible additions, changes and validation notes by version. See [GitHub Releases](https://github.com/MrMarshalRF/amqic_base_cybersec_for_development/releases) for release assets and [VALIDATION.md](docs/VALIDATION.md) for the tested scope.
 
-## Unreleased
+## v1.10.0
 
+- Address external review feedback on pre-CAPTCHA credential disclosure, victim lockout through account-wide limits and optional trusted session-context binding.
+- Version new scrypt password records and archive formats, preserve supported legacy verification/decryption, and upgrade legacy password records after successful challenge verification.
+- Expand provider-token review with boundary regressions and make upload-store downloads use a conservative content type, including legacy metadata.
+- Add a release-attestation workflow and offline verification instructions; successful hosted issuance remains a release-stage check.
+- Promote integration requirements and operational limitations, update security/control mappings and recognize DarkOnTheWeb's contribution.
 - Improve README evidence navigation, badges and published-CI references; consolidate optional support details in SUPPORT.md.
 
 ## v1.9.5

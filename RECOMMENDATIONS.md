@@ -49,3 +49,11 @@ Use official distribution channels and test update delivery, telemetry settings 
 - [WinRust](https://github.com/Lemxy/WinRust) is a Rust-based Windows shell replacement with a taskbar, file manager, NTFS search and task manager.
 - [WinMemClean](https://github.com/nusu-github/WinMemClean) is a Windows memory-management utility written in Rust. It reports memory use and offers cleanup operations for working sets and system caches.
 - [rust-anything](https://github.com/erkamyaman/rust-anything) supports incremental migrations to Rust by replaying recorded behavior against rewritten components.
+
+## Complementary secret scanners
+
+[Gitleaks](https://github.com/gitleaks/gitleaks) and [TruffleHog](https://github.com/trufflesecurity/trufflehog) provide additional token patterns and history-review options. Use reviewed pinned executables and explicit paths; they are optional external tools, not bundled dependencies or kit validation passes.
+
+For passive local review, disable network egress and retain output outside the repository. Gitleaks supports `dir` for a payload, `git` for history, and `--redact=100` for displayed findings. Review configuration and suppressions as part of interpreting the result. With TruffleHog, use `filesystem` with `--no-verification --no-update`; otherwise provider verification may contact services using discovered credentials. Do not select verified-only results when verification is disabled. Check the exact pinned tool's flags before use.
+
+Keep reports private until a metadata-only projection is reviewed: redacted stdout does not establish that every report field is safe to publish. A clean pattern scan does not prove absence of credentials, and a shape match does not establish that a token is valid. No recommendation authorizes installation, network probing, use of discovered credentials or transmission of private source.

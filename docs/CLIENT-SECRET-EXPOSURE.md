@@ -45,6 +45,7 @@ The result tag covers the result without its own `result_etag` field.
 
 | Rule | Severity | Review action |
 | --- | --- | --- |
+| `provider-token` | high | Review a recognized provider-token or JWT-shaped literal independently of variable name; a shape match does not establish credential validity. |
 | `client-public-secret-literal` | high | Inspect a public-prefixed assignment whose name suggests a credential and whose literal value is not a recognized placeholder. |
 | `committed-environment-file` | high | Review caller-confirmed committed `.env` / `.env.*` files, even with harmless text. Examples are assessed separately. |
 | `example-environment-nonplaceholder` | high | Replace credential-like example values with explicit placeholders; keep any real credential outside source. |
@@ -72,6 +73,12 @@ Ignore handling is deliberately conservative, not a complete Git parser:
 only explicit `.env` plus `.env.*` (or both root-anchored equivalents), without
 any negation, suppress the hint. Valid complex policies can still require
 manual review. An ignore rule cannot remove an already committed file.
+
+## Provider-pattern boundaries
+
+Both snapshot review and production preparation/readback use the same bounded provider-token patterns. Coverage includes AWS access-key IDs, GitHub tokens, Stripe, Slack, Google API keys, OpenAI and Anthropic forms, plus JWT-shaped three-part literals. JWT payloads are not decoded or executed and no credential is tested against a provider. Some tokens or JWT-shaped data may be intentionally public; findings require contextual review. Sentence punctuation, truncated/placeholder forms and assignment line boundaries have distinguishing regressions. Encoded, concatenated, future or unrecognized formats can evade literal review.
+
+Use an independently reviewed complementary scanner for payload and history coverage; see [recommendations](../RECOMMENDATIONS.md#complementary-secret-scanners). Keep every report private until a metadata-only projection is checked.
 
 ## Assignment boundaries
 
