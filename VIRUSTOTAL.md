@@ -1,6 +1,6 @@
 # VirusTotal current file register
 
-266 ordinary files have matching completed observations. No ordinary files are pending scans. Three generated metadata files have external integrity references.
+264 ordinary files have matching completed observations. Two post-release documentation files are pending scans. Three generated metadata files have external integrity references.
 
 Completed analysis on file does not mean every engine passed. Unsupported types are not successful checks. Undetected is not proof of safety or a source-code security audit. Per-file dates identify cached observations.
 
@@ -8,7 +8,7 @@ Generated reports are hashed by SHA256SUMS; the registry excludes itself and req
 
 Engine unavailable denotes the original provider failure category. Timeouts and unsupported types remain partial engine coverage; none is a successful check. Raw JSON retains original categories and every engine observation.
 
-Category totals: malicious=0, suspicious=0, harmless=0, undetected=16134, type-unsupported=3410, failure=25, timeout=56, confirmed-timeout=0
+Category totals: malicious=0, suspicious=0, harmless=0, undetected=16012, type-unsupported=3386, failure=25, timeout=56, confirmed-timeout=0
 
 | File | Status | SHA-256 / report | Malicious | Suspicious | Harmless | Undetected | Unsupported | Engine unavailable (failure) | Timeout | Confirmed timeout | Analysis time (UTC) |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
@@ -23,8 +23,8 @@ Category totals: malicious=0, suspicious=0, harmless=0, undetected=16134, type-u
 | assets/demo.gif | completed | [88330f1d6e0b305d3e6cd51398e57790d34f384355f5b7621ea27ad5ea3182d3](https://www.virustotal.com/gui/file/88330f1d6e0b305d3e6cd51398e57790d34f384355f5b7621ea27ad5ea3182d3) | 0 | 0 | 0 | 61 | 14 | 0 | 0 | 0 | 2026-11-13T09:36:26+00:00 |
 | assets/threat-data-daily.png | completed | [0c47eb03a32ff9aaa58b9695e782f7379fc25af92251683bfe12f48d3d68d7e9](https://www.virustotal.com/gui/file/0c47eb03a32ff9aaa58b9695e782f7379fc25af92251683bfe12f48d3d68d7e9) | 0 | 0 | 0 | 61 | 13 | 0 | 0 | 0 | 2026-11-18T06:18:41+00:00 |
 | CAPABILITIES.md | completed | [e489c6a303e6eab7bdfd8fe0a98b526893d11518fdedfe487c643c5e618e20be](https://www.virustotal.com/gui/file/e489c6a303e6eab7bdfd8fe0a98b526893d11518fdedfe487c643c5e618e20be) | 0 | 0 | 0 | 61 | 12 | 0 | 0 | 0 | 2026-12-20T08:39:12+00:00 |
-| CHANGELOG.md | completed | [b06ffe93120d4f7603c568a9ca3b5dc9985cbb31c73a5d12230b0a7035d9de1c](https://www.virustotal.com/gui/file/b06ffe93120d4f7603c568a9ca3b5dc9985cbb31c73a5d12230b0a7035d9de1c) | 0 | 0 | 0 | 61 | 12 | 0 | 0 | 0 | 2026-12-20T08:39:31+00:00 |
-| CONTRIBUTORS.md | completed | [da93446f70fa1e0559e4a7622fafa537cec81b7b2331ba126ef7ded63bb38fbd](https://www.virustotal.com/gui/file/da93446f70fa1e0559e4a7622fafa537cec81b7b2331ba126ef7ded63bb38fbd) | 0 | 0 | 0 | 61 | 12 | 0 | 0 | 0 | 2026-12-20T08:39:51+00:00 |
+| CHANGELOG.md | pending_scan | `a7df99511140eddcfd12ef7138f38bb3b1cfe9631b6c5ccb54b3e34b5030cd1d` | — | — | — | — | — | — | — | — | Not scanned for these bytes |
+| CONTRIBUTORS.md | pending_scan | `e94ae46abc81e8729a216de4c2554b9f5c035de1b5c74dd8315042245954fb46` | — | — | — | — | — | — | — | — | Not scanned for these bytes |
 | docs/AGENT-CONFIG-REVIEW.md | completed | [0a54fd13140cf9865b33338a1ddf8e4ead5ff2defeaaa3cb8aae42d7207c446f](https://www.virustotal.com/gui/file/0a54fd13140cf9865b33338a1ddf8e4ead5ff2defeaaa3cb8aae42d7207c446f) | 0 | 0 | 0 | 60 | 12 | 0 | 0 | 0 | 2026-11-27T13:26:53+00:00 |
 | docs/AGENT-RUNTIME-INTEGRITY.md | completed | [98a714126eb666c7587d3a57bc37be44eecfdd1865bcba8add48ad599dc19007](https://www.virustotal.com/gui/file/98a714126eb666c7587d3a57bc37be44eecfdd1865bcba8add48ad599dc19007) | 0 | 0 | 0 | 60 | 13 | 0 | 0 | 0 | 2026-11-23T15:06:50+00:00 |
 | docs/AGENTIC-ATTACK-DETECTION.md | completed | [9dadb51c6117c820ceb8b7c57bf3e9222764f3b681d8eebb40a74577c7c4e85b](https://www.virustotal.com/gui/file/9dadb51c6117c820ceb8b7c57bf3e9222764f3b681d8eebb40a74577c7c4e85b) | 0 | 0 | 0 | 60 | 14 | 0 | 0 | 0 | 2026-11-27T03:46:08+00:00 |
