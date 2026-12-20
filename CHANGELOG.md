@@ -2,6 +2,10 @@
 
 This file records user-visible additions, changes and validation notes by version. See [GitHub Releases](https://github.com/MrMarshalRF/amqic_base_cybersec_for_development/releases) for release assets and [VALIDATION.md](docs/VALIDATION.md) for the tested scope.
 
+## Unreleased
+
+- Clarify the external review contribution and record its Git co-author attribution.
+
 ## v1.10.0
 
 - Address external review feedback on pre-CAPTCHA credential disclosure, victim lockout through account-wide limits and optional trusted session-context binding.
