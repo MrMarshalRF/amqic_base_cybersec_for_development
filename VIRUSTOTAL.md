@@ -1,14 +1,14 @@
 # VirusTotal current file register
 
-267 ordinary files have matching completed observations. No ordinary files are pending scans. Three generated metadata files have external integrity references.
+265 ordinary files have matching completed observations. README.md and CHANGELOG.md are pending scans for their current development bytes. Three generated metadata files have external integrity references.
 
 Completed analysis on file does not mean every engine passed. Unsupported types are not successful checks. Undetected is not proof of safety or a source-code security audit. Per-file dates identify cached observations.
 
-Generated reports are hashed by SHA256SUMS; the registry excludes itself and requires maintainer authentication after changes. No recursive antivirus self-scan is asserted.
+Generated reports are hashed by the current unsigned development SHA256SUMS; that registry excludes itself. The separately signed immutable v1.10.1 release registry is available from the published release assets. No recursive antivirus self-scan is asserted.
 
 Engine unavailable denotes the original provider failure category. Timeouts and unsupported types remain partial engine coverage; none is a successful check. Raw JSON retains original categories and every engine observation.
 
-Category totals: malicious=0, suspicious=0, harmless=0, undetected=16204, type-unsupported=3428, failure=28, timeout=64, confirmed-timeout=0
+Category totals: malicious=0, suspicious=0, harmless=0, undetected=16081, type-unsupported=3404, failure=27, timeout=64, confirmed-timeout=0
 
 | File | Status | SHA-256 / report | Malicious | Suspicious | Harmless | Undetected | Unsupported | Engine unavailable (failure) | Timeout | Confirmed timeout | Analysis time (UTC) |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
@@ -23,7 +23,7 @@ Category totals: malicious=0, suspicious=0, harmless=0, undetected=16204, type-u
 | assets/demo.gif | completed | [88330f1d6e0b305d3e6cd51398e57790d34f384355f5b7621ea27ad5ea3182d3](https://www.virustotal.com/gui/file/88330f1d6e0b305d3e6cd51398e57790d34f384355f5b7621ea27ad5ea3182d3) | 0 | 0 | 0 | 61 | 14 | 0 | 0 | 0 | 2026-11-13T09:36:26+00:00 |
 | assets/threat-data-daily.png | completed | [0c47eb03a32ff9aaa58b9695e782f7379fc25af92251683bfe12f48d3d68d7e9](https://www.virustotal.com/gui/file/0c47eb03a32ff9aaa58b9695e782f7379fc25af92251683bfe12f48d3d68d7e9) | 0 | 0 | 0 | 61 | 13 | 0 | 0 | 0 | 2026-11-18T06:18:41+00:00 |
 | CAPABILITIES.md | completed | [46c4c81fd5ecf6e00dc874860c1d9d9b875f25b8eb55a77e78fc0dbc448697b7](https://www.virustotal.com/gui/file/46c4c81fd5ecf6e00dc874860c1d9d9b875f25b8eb55a77e78fc0dbc448697b7) | 0 | 0 | 0 | 61 | 12 | 0 | 1 | 0 | 2026-12-26T00:31:59+00:00 |
-| CHANGELOG.md | completed | [fdcdb4c87f55c481878077bc05015990c07600d23fed52c848c50b8994320389](https://www.virustotal.com/gui/file/fdcdb4c87f55c481878077bc05015990c07600d23fed52c848c50b8994320389) | 0 | 0 | 0 | 62 | 12 | 0 | 0 | 0 | 2026-12-26T01:03:24+00:00 |
+| CHANGELOG.md | pending_scan | `6b83a8341d4409df1cfa8e354b4eb5e2a2a04779a7941e8f4dc7e4a20e0f7313` — no matching scan | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
 | CONTRIBUTORS.md | completed | [06633f0144201dbc501f131b46f621c0daf414c2cd5c8cbbb5b8918e0761cb44](https://www.virustotal.com/gui/file/06633f0144201dbc501f131b46f621c0daf414c2cd5c8cbbb5b8918e0761cb44) | 0 | 0 | 0 | 62 | 12 | 0 | 0 | 0 | 2026-12-26T00:32:39+00:00 |
 | docs/AGENT-CONFIG-REVIEW.md | completed | [258077021cdafdf9328f1991bb6f87327379d2996a13cd3865595e8641b1fa73](https://www.virustotal.com/gui/file/258077021cdafdf9328f1991bb6f87327379d2996a13cd3865595e8641b1fa73) | 0 | 0 | 0 | 60 | 13 | 1 | 0 | 0 | 2026-12-26T00:32:58+00:00 |
 | docs/AGENT-RUNTIME-INTEGRITY.md | completed | [98a714126eb666c7587d3a57bc37be44eecfdd1865bcba8add48ad599dc19007](https://www.virustotal.com/gui/file/98a714126eb666c7587d3a57bc37be44eecfdd1865bcba8add48ad599dc19007) | 0 | 0 | 0 | 60 | 13 | 0 | 0 | 0 | 2026-11-23T15:06:50+00:00 |
@@ -222,7 +222,7 @@ Category totals: malicious=0, suspicious=0, harmless=0, undetected=16204, type-u
 | LICENSES/CC-BY-SA-4.0.txt | completed | [28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5](https://www.virustotal.com/gui/file/28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5) | 0 | 0 | 0 | 60 | 12 | 0 | 0 | 0 | 2026-11-30T02:10:26+00:00 |
 | LICENSING.md | completed | [9d5b39838c97a637924322ca82c7b7d6032777947aed73e51ce2de88acd31667](https://www.virustotal.com/gui/file/9d5b39838c97a637924322ca82c7b7d6032777947aed73e51ce2de88acd31667) | 0 | 0 | 0 | 54 | 12 | 0 | 6 | 0 | 2026-11-30T02:10:45+00:00 |
 | MANIFESTO.md | completed | [27d57da70ab2b73bd8dbb7524217c014a610b581db1efcf23ccf478552b9ccaf](https://www.virustotal.com/gui/file/27d57da70ab2b73bd8dbb7524217c014a610b581db1efcf23ccf478552b9ccaf) | 0 | 0 | 0 | 60 | 15 | 0 | 0 | 0 | 2026-11-13T09:35:06+00:00 |
-| README.md | completed | [02ecf4130d048e6ed055c3765a380c44cc785d0afd929d4f58ff05d03ac7aa2e](https://www.virustotal.com/gui/file/02ecf4130d048e6ed055c3765a380c44cc785d0afd929d4f58ff05d03ac7aa2e) | 0 | 0 | 0 | 61 | 12 | 1 | 0 | 0 | 2026-12-26T00:35:55+00:00 |
+| README.md | pending_scan | `312063d819551a9860a6235a85f8d5ce8fdd4dc7ab9836a7b66979ca85a2d170` — no matching scan | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
 | RECOMMENDATIONS.md | completed | [7a91d6951d44a5ae33baea3de950cfe338a46bd0aeaf016c5cbe8cc399906a32](https://www.virustotal.com/gui/file/7a91d6951d44a5ae33baea3de950cfe338a46bd0aeaf016c5cbe8cc399906a32) | 0 | 0 | 0 | 61 | 12 | 0 | 0 | 0 | 2026-12-20T08:43:09+00:00 |
 | reference/admission.mjs | completed | [2f402ba8e82ce93859810a2f72c92950fd064426b19b5b90cf7844e006ad52f9](https://www.virustotal.com/gui/file/2f402ba8e82ce93859810a2f72c92950fd064426b19b5b90cf7844e006ad52f9) | 0 | 0 | 0 | 62 | 13 | 0 | 0 | 0 | 2026-11-14T12:47:04+00:00 |
 | reference/admission.test.mjs | completed | [5f8c6024e6971919f3e83948cfc69c73737f26a7a6c6a701284037770f7bbc51](https://www.virustotal.com/gui/file/5f8c6024e6971919f3e83948cfc69c73737f26a7a6c6a701284037770f7bbc51) | 0 | 0 | 0 | 62 | 13 | 0 | 0 | 0 | 2026-11-15T14:21:27+00:00 |

@@ -2,6 +2,10 @@
 
 This file records user-visible additions, changes and validation notes by version. See [GitHub Releases](https://github.com/MrMarshalRF/amqic_base_cybersec_for_development/releases) for release assets and [VALIDATION.md](docs/VALIDATION.md) for the tested scope.
 
+## Unreleased
+
+- Refresh README published-verification links to the v1.10.1 tag CI and immutable release evidence; distinguish the signed release registry from subsequent development metadata.
+
 ## v1.10.1
 
 - Bound SQLite startup contention handling and close the connection on initialization failure; serialize schema creation and additive migration, with repeated concurrent-start and locked-store regressions.
