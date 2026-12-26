@@ -1,8 +1,8 @@
 # Contributors and review acknowledgements
 
-- **Aleksei Musienko** — project developer and maintainer; copyright holder: amqic.ai.
+- **Aleksei Musienko** — author, creator and maintainer; [ORCID](https://orcid.org/0009-0000-3652-5093). Quantum Information, Artificial Intelligence and Mathematical Physics Scientist | Quantum Developer & Security Architect (Blue Team, PQC). Copyright holder: amqic.ai.
 - **[OpenAI Codex](https://openai.com/codex/)** — AI-assisted implementation, documentation, tests and review under the maintainer's direction.
-- **[DarkOnTheWeb](https://github.com/DarkOnTheWeb)** ([LinkedIn](https://www.linkedin.com/in/javid-h-8ab4821ab/)) — external review of v1.9.5, concrete security findings and regression feedback. The [follow-up](docs/INDEPENDENT-REVIEW.md) records scope and resulting changes.
+- **Javid Huseynzade — [DarkOnTheWeb](https://github.com/DarkOnTheWeb)** ([LinkedIn](https://www.linkedin.com/in/javid-h-8ab4821ab/)) — contributor and external reviewer of v1.9.5, with concrete security findings and regression feedback. Network Security Engineer | AI Security & Automation | SOC/IR | CCNP Security • PCNSE-NG • CCNA • CCAI. The [follow-up](docs/INDEPENDENT-REVIEW.md) records scope and resulting changes.
 - **Orvar Odd** — cybersecurity feedback; [Telegram group](https://t.me/b0ster).
 
 Review credit records the contribution described here. It does not imply certification, endorsement of every module, repository write access or authorship of commits created by somebody else. GitHub's automatic contributor graph follows actual eligible commit authorship; this acknowledgement preserves external review contributions as well.

@@ -85,3 +85,7 @@ discover harness directories or implement new capability classifications.
 ## Persona and retrieval trust outside static patterns
 
 [LLM resilience](LLM-JAILBREAK-RESILIENCE.md) covers independent host authorization, output handling, minimal evidence and harmless offline cases. Instruction-shaped strings can occur in legitimate code, incident text or quoted material; the current ten-rule normalized-profile review is not a semantic jailbreak detector. The reviewed snapshot, role claims or exceptions cannot grant themselves runtime authority. Review [external inventory tooling](EXTERNAL-RECON-DEGRADATION.md#govern-your-own-inventory-tooling) before granting scanner/controller, MCP or model-analysis access.
+
+### Bundled management and remote-control servers
+
+Extend the manual capability inventory to child services started with the agent, same-origin management proxies and nested MCP servers. Listener creation, executable-client generation, remote commands, file transfer and proxy/relay creation each need a separately scoped high-risk grant. A legitimate read-only asset query is not that grant. Verify actual launch, OS identity, network and update/restart permissions before enabling the package; no added closed-schema field or executable rule is supplied here. See [runtime admission](AI-AGENT-RUNTIME.md#remote-control-mcp-capabilities).

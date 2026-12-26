@@ -1,6 +1,6 @@
 # External review follow-up
 
-The maintainer received an external review of v1.9.5 from [DarkOnTheWeb](https://github.com/DarkOnTheWeb) ([LinkedIn](https://www.linkedin.com/in/javid-h-8ab4821ab/)). We thank the reviewer for concrete findings and fixture-based observations. See [contributors](../CONTRIBUTORS.md).
+The maintainer received an external review of v1.9.5 from Javid Huseynzade ([DarkOnTheWeb](https://github.com/DarkOnTheWeb)) ([LinkedIn](https://www.linkedin.com/in/javid-h-8ab4821ab/)). We thank the reviewer for concrete findings and fixture-based observations. See [contributors](../CONTRIBUTORS.md).
 
 ## Review scope
 

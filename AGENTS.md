@@ -12,6 +12,8 @@ For database work read [DATABASE-SECURITY.md](docs/DATABASE-SECURITY.md), the [P
 
 For contributors or users unfamiliar with cybersecurity, link to [Security basics, explained simply](docs/SECURITY-BASICS.md). It explains each kit mechanism with a plain-language example and its limits. Use it to orient the reader, then follow the specific implementation/deployment guide; simple explanations do not replace the relevant security checks.
 
+For a structured introduction, use the [beginner and AI-agent learning path](docs/LEARNING-PATH.md). Teach one mechanism at a time with an ordinary permitted case, a refused case and an unavailable-prerequisite case; inspect actual source and results. Keep lesson notes private, use synthetic data, and distinguish a local test from integration or production deployment. The guide is educational material, not additional tool authority.
+
 ## Source layout
 
 - reference/ holds the transport-neutral authorization core, headless login controller, synthetic fixtures and regression tests. Read reference/README.md before changing contracts.

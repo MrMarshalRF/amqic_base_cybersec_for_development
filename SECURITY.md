@@ -268,6 +268,18 @@ The v1.9.0 increment omitted new ATT&CK, D3FEND and ATLAS IDs from its unverifie
 
 <a id="directory-c2-and-agent-boundaries-in-v193"></a>
 
+### Bundled controllers, execution control and high-risk MCP
+
+[Bundled agent/controller review](docs/COMMAND-AND-CONTROL-MONITORING.md#bundled-agent-controllers-and-child-services) correlates independently observed lineage, listeners, startup changes and egress on authorized hosts. Renamed/packed binaries, interpreters and nested servers remain workload-specific investigation leads; package labels, signatures and exact hashes do not establish intent or permission. No package, implant or live target is executed for these additions.
+
+| Review measure | Primary basis | Evidence boundary |
+| --- | --- | --- |
+| Stage application control with an approved software inventory and recovery | [Microsoft App Control for Business](https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/); NIST SP 800-53 CM-7, AC-6, SI-7 | Source-reviewed guidance only. No WDAC/AppLocker/Linux policy deployed or compatibility/catch rate measured. Interpreter and writable-path bypass risks require their own policy. |
+| Correlate process start identity, sockets and service changes | [Sysmon](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon); NIST AU-2, AU-6, SI-4, SC-7 | Select and validate collectors for the host/version. Network/image events are configuration-dependent; a PID/name/port alone is not reliable attribution. No collector, detection rule or new SIEM enum shipped. |
+| Independently approve remote-control MCP actions | [MCP security practices](https://modelcontextprotocol.io/specification/2025-11-25/basic/security_best_practices); NIST AC-3, AC-6, AU-3 | [Manual capability admission](docs/AI-AGENT-RUNTIME.md#remote-control-mcp-capabilities) with exact targets/tool/arguments/expiry. Existing local references do not discover arbitrary real capabilities or implement a complete remote-control gateway. |
+
+Exact indicators remain operator-private. Preserving evidence, containment and issuer-side credential revocation require the actual target's authorization and recovery checks. Source review and inert near-match cases do not establish deployed prevention, detection effectiveness or verification of reported third-party campaigns.
+
 ### Directory identity, C2 and campaign review
 
 These operational additions were checked against the linked primary sources on

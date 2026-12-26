@@ -1,5 +1,15 @@
 # Verification results and scope
 
+## v1.10.1 guidance increment
+
+This increment changes source-reviewed documentation and existing guidance-claim limits. The added controller/lineage, application-control and relay/MCP review cases are inert human acceptance examples, with legitimate and unknown cases; no third-party package, implant, live target, host policy or collector is executed. No new detection family, schema, rule or measured false-positive/catch rate is claimed. Existing dated executable/laboratory results below remain historical and are not relabeled as a new run.
+
+Acceptance for this scope is independent source/logic review against official references, exact local links/anchors, current inventory/coverage/matrix agreement, absence of private indicators, and final file hashes. The bundled-controller static pass checked its relative links/anchors, exact file/hash and coverage/matrix membership, and unchanged runtime/test sources. The subsequent learning/profile pass additionally checked all 60 current claim-to-lesson mappings, 12 lesson sections, current 270-file inventory with 269 checksum entries, exact owner-supplied biography strings and navigation links. Independent logic review checked the legitimate/unknown examples and official-source limits. New scan observations and owner registry signing remain separate stages. A documentation update does not require pretending to retest or deploy a detector that was not changed.
+
+### Learning path and profile metadata
+
+The new [learning path](LEARNING-PATH.md) is source-reviewed educational guidance. Its commands and effects were compared with existing module/laboratory contracts, and every current claim has a study route. Permitted/refused/unknown exercises are instructions for a learner, not newly executed classroom sessions or additional runtime mechanisms. Human-provided names, roles and credentials are attribution metadata; this source review does not independently certify the biographies. Creator ORCID and reviewer profile links are preserved exactly as supplied.
+
 ## v1.10.0 external-review follow-up
 
 The [local completion protocol](../verification/v1.10.0-report.json) records the executed snapshot, source bindings, per-check results and omissions. Windows Node.js 22.14.0 and 24.22.3 with Python 3.13.5 each completed 16 checks without a failed check; three integration checks retain `not_run` in each baseline and platform-specific skipped subtests remain explicit. Parent-process OS exit codes were unavailable after the launcher returned; completed reports and individual check exit codes were inspected instead of inventing an aggregate exit code.

@@ -65,6 +65,14 @@ Manual approval can become ineffective through fatigue. Bound proposal rates and
 
 Allowlist server identity, transport, version and tool catalog. Review tool descriptions on first use and after a change. Treat tool results and streamed responses as untrusted even if the request passed a gateway check. Run local MCP servers under their own constrained identity and egress policy. Pin and quarantine skills, plugins and helper packages using the [dependency workflow](OPERATIONS.md#dependency-quarantine). Avoid piping an installer directly into a shell. Inspect the artifact and authenticate its provenance first.
 
+## Remote-control MCP capabilities
+
+Treat tools that create listeners, generate executable clients, issue remote commands, transfer files or open relays/proxies as high-risk capabilities in agents you operate. Classify their effective actions and destination/host reach, not their names, package branding or a read-only-looking description. A bundled service that auto-starts has already crossed a launch boundary; review admission before launch, including nested servers, interpreters and update/restart helpers.
+
+Default deny until an independent human authority grants the exact actor, tool/catalog revision, artifact, managed target, action/argument digest, destination/listener scope, budget and expiry. Recheck after asynchronous approval and immediately before dispatch; changed targets, tool definitions or policy invalidate prior consent. An opaque approval field or the model's statement that it has permission is not a verifier. Read-only inventory access is a distinct capability and does not grant remote execution or relay creation. Keep credentials and emergency revocation outside the tool server's writable authority.
+
+Log authorized proposals, decisions, dispatch and observed/unknown completion separately through protected custody. Do not export commands, screenshots, raw tool arguments, credentials or target details into general SIEM logs. Use the existing [manual high-risk admission contract](AGENT-CONFIG-REVIEW.md#manual-admission-for-high-risk-capabilities), [action-boundary reference](../enterprise/ai-boundaries/README.md) and [C2 review guide](COMMAND-AND-CONTROL-MONITORING.md). Those references do not automatically classify a real MCP server or implement a complete C2 admission gate; effective transport and OS enforcement need target verification.
+
 ## Operations and emergency stop
 
 Inventory each run's owner, tenant, generation, agent/runtime versions, artifact digests, OS identity, mounts, executable/tool permissions, destinations, credential references, limits, approval mode, telemetry choice and expiry. Record which component actually enforces every restriction. Never put secret values in this inventory.
