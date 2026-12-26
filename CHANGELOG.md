@@ -4,6 +4,8 @@ This file records user-visible additions, changes and validation notes by versio
 
 ## v1.10.1
 
+- Bound SQLite startup contention handling and close the connection on initialization failure; serialize schema creation and additive migration, with repeated concurrent-start and locked-store regressions.
+
 - Add a full beginner/AI-agent learning path with capability routes, synthetic exercises, evidence checkpoints and application-integration projects.
 - Update author/reviewer profiles and add the creator's ORCID link.
 
