@@ -57,8 +57,33 @@ export class SecurityCore {
       this.#tools.set(name, Object.freeze({ ...definition }));
     }
     this.#db = new DatabaseSync(database);
-    this.#db.exec(`PRAGMA busy_timeout=5000; PRAGMA journal_mode=WAL; PRAGMA synchronous=FULL;
-      CREATE TABLE IF NOT EXISTS clock_guard (id INTEGER PRIMARY KEY CHECK(id=1), observed INTEGER NOT NULL);
+    // Only fixed startup SQL is retried; request handlers and adapters never are.
+    const deadline = performance.now() + 5000;
+    const pause = new Int32Array(new SharedArrayBuffer(4));
+    let lastContention;
+    const retryStartup = sql => {
+      for (;;) {
+        if (lastContention && performance.now() >= deadline) throw lastContention;
+        try { return this.#db.prepare(sql).all(); } catch (error) {
+          const base = Number.isInteger(error.errcode) ? error.errcode & 255 : -1;
+          if (error.code !== 'ERR_SQLITE_ERROR' || ![5, 6].includes(base)) throw error;
+          lastContention = error;
+          const remaining = deadline - performance.now();
+          if (remaining <= 0) throw error;
+          Atomics.wait(pause, 0, 0, Math.min(10, remaining));
+        }
+      }
+    };
+    let inTransaction = false;
+    try {
+      this.#db.exec('PRAGMA busy_timeout=0');
+      const mode = retryStartup('PRAGMA journal_mode=WAL')[0]?.journal_mode;
+      if (mode !== 'wal' && !(database === ':memory:' && mode === 'memory'))
+        throw new TypeError('WAL journal mode required');
+      this.#db.exec('PRAGMA synchronous=FULL');
+      retryStartup('BEGIN IMMEDIATE');
+      inTransaction = true;
+      this.#db.exec(`      CREATE TABLE IF NOT EXISTS clock_guard (id INTEGER PRIMARY KEY CHECK(id=1), observed INTEGER NOT NULL);
       CREATE TABLE IF NOT EXISTS users (id TEXT PRIMARY KEY, identity TEXT UNIQUE NOT NULL, salt TEXT NOT NULL,
         digest TEXT NOT NULL, factor_ref TEXT NOT NULL, scopes TEXT NOT NULL, epoch INTEGER NOT NULL DEFAULT 1,
         disabled INTEGER NOT NULL DEFAULT 0, totp_counter INTEGER NOT NULL DEFAULT -1);
@@ -76,22 +101,21 @@ export class SecurityCore {
       CREATE TABLE IF NOT EXISTS operations (user_id TEXT NOT NULL, operation TEXT NOT NULL,
         action TEXT NOT NULL, args_hash TEXT NOT NULL, result TEXT NOT NULL, PRIMARY KEY(user_id, operation));
       CREATE TABLE IF NOT EXISTS synthetic_records (id TEXT PRIMARY KEY, owner_id TEXT NOT NULL, value TEXT NOT NULL);`);
-    // Additive migration: old records retain their legacy verification parameters.
-    const migrate = (table, column, declaration) => {
-      if (!this.#db.prepare('PRAGMA table_info(' + table + ')').all().some(row => row.name === column))
-        this.#db.exec('ALTER TABLE ' + table + ' ADD COLUMN ' + column + ' ' + declaration);
-    };
-    this.#db.exec('BEGIN IMMEDIATE');
-    try {
+      const migrate = (table, column, declaration) => {
+        if (!this.#db.prepare('PRAGMA table_info(' + table + ')').all().some(row => row.name === column))
+          this.#db.exec('ALTER TABLE ' + table + ' ADD COLUMN ' + column + ' ' + declaration);
+      };
       migrate('users', 'password_version', 'INTEGER NOT NULL DEFAULT 1');
       migrate('users', 'password_params', 'TEXT');
       migrate('tickets', 'password_verified', 'INTEGER NOT NULL DEFAULT 0');
       migrate('tickets', 'password_upgrade', 'TEXT');
       migrate('sessions', 'context_hash', 'TEXT');
       this.#db.exec('COMMIT');
+      inTransaction = false;
+      this.#db.exec('PRAGMA busy_timeout=5000');
     } catch (error) {
-      this.#db.exec('ROLLBACK');
-      this.#db.close();
+      if (inTransaction) { try { this.#db.exec('ROLLBACK'); } catch {} }
+      try { this.#db.close(); } catch {}
       throw error;
     }
   }

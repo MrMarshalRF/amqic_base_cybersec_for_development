@@ -6,12 +6,15 @@
 [![GitHub issues](https://img.shields.io/github/issues/MrMarshalRF/amqic_base_cybersec_for_development?style=flat)](https://github.com/MrMarshalRF/amqic_base_cybersec_for_development/issues)
 
 [![AMQIC Website](https://img.shields.io/badge/AMQIC-Website-2155a3)](https://amqic.ai)
+[![ORCID: Aleksei Musienko](https://img.shields.io/badge/ORCID-0009--0000--3652--5093-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-3652-5093)
 [![AMQIC X](https://img.shields.io/badge/AMQIC-X-000000?logo=x&logoColor=white)](https://x.com/alexmus_amqic)
 [![AMQIC Telegram](https://img.shields.io/badge/AMQIC-Telegram-229ED9?logo=telegram&logoColor=white)](https://t.me/amqic)
 [![AMQIC YouTube](https://img.shields.io/badge/AMQIC-YouTube-CC0000?logo=youtube&logoColor=white)](https://www.youtube.com/@amqic)
 [![AMQIC Instagram](https://img.shields.io/badge/AMQIC-Instagram-C13584?logo=instagram&logoColor=white)](https://www.instagram.com/alex_mus96/)
 
 ## TL;DR
+
+**Learn the toolkit with your AI agent:** the [beginner learning path](docs/LEARNING-PATH.md) takes you from basic concepts to synthetic exercises, evidence review and a scoped integration in your own application. It covers every capability area, includes reusable learning prompts and checkpoints, and distinguishes code you can test locally from controls you must configure and verify in your environment. No paid AI API or real credentials are required for the kit's synthetic laboratory.
 
 **Operational data from AMQIC's public site:** [21,296 Block decisions and 617 observed probe paths/aliases](THREAT-DATA.md). The report separates 8,106 maintenance-rule denials from 13,190 other Blocks and documents the observation period, origin sample and collection limits.
 
@@ -272,6 +275,10 @@ The [scoped-memory reference](enterprise/ai-memory/README.md) demonstrates tenan
 
 The [AISVS 1.01 mapping](docs/AISVS-MAPPING.md) records every active chapter and AI-assisted-coding appendix requirement with its version, applicability, evidence and remaining work. It is a gap/acceptance aid, not an AISVS level or certification.
 
+### Bundled controllers and unexpected relays
+
+The [C2 review guide](docs/COMMAND-AND-CONTROL-MONITORING.md#bundled-agent-controllers-and-child-services) covers agent platforms that start nested management services, renamed/packed tooling, authoritative process/listener correlation and false-positive review. [High-risk MCP admission](docs/AI-AGENT-RUNTIME.md#remote-control-mcp-capabilities) separates inventory permission from remote execution, file transfer and relay/listener authority. These are operating procedures and acceptance examples; they add no detector, application-control deployment or product-specific protection claim.
+
 ### Enterprise adapters and operations
 
 #### Enterprise security profile
@@ -347,15 +354,19 @@ The Qubit Report was founded by **Robert Clifford**. His [published biography](h
 
 Repository copyright holder — **amqic.ai**. License — [MIT](LICENSE).
 
-Developer — **Aleksei Musienko**
+Author and creator — **Aleksei Musienko**
 
-Quantum Information, Artificial Intelligence, Mathematical Physics Scientist | Chief Scientist and Head of AMQIC | Q-Developer | SEC Architect (Blue Team; defensive-focused Purple Team) | PQC Architect
+Quantum Information, Artificial Intelligence and Mathematical Physics Scientist | Quantum Developer & Security Architect (Blue Team, PQC)
 
 AI-assisted development, testing, and review — **[OpenAI Codex](https://openai.com/codex/)**, under the direction of the project maintainer.
 
 Thanks to **Orvar Odd**, a cybersecurity researcher, for feedback on this toolkit. [Telegram group](https://t.me/b0ster).
 
-Thanks to **[DarkOnTheWeb](https://github.com/DarkOnTheWeb)** ([LinkedIn](https://www.linkedin.com/in/javid-h-8ab4821ab/)) for an external review of v1.9.5 and concrete regression feedback. See [contributors](CONTRIBUTORS.md) and the [review scope and follow-up](docs/INDEPENDENT-REVIEW.md).
+#### Javid Huseynzade
+
+Network Security Engineer | AI Security & Automation | SOC/IR | CCNP Security • PCNSE-NG • CCNA • CCAI
+
+Contributor and external repository reviewer — **[DarkOnTheWeb](https://github.com/DarkOnTheWeb)** ([LinkedIn](https://www.linkedin.com/in/javid-h-8ab4821ab/)). His review of v1.9.5 supplied concrete findings and regression feedback incorporated in v1.10.0. See [contributors](CONTRIBUTORS.md) and the [review scope and follow-up](docs/INDEPENDENT-REVIEW.md) for the detailed scope.
 
 <a id="recommended-security-resources"></a>
 

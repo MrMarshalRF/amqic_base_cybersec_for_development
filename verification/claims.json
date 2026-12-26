@@ -874,7 +874,7 @@
         "NIST SP 800-53 SC-7, SI-4, AU-2, AU-6",
         "MITRE ATT&CK T1567.004"
       ],
-      "limits": "Source-reviewed host/container policy and telemetry guidance only; no live egress enforcement, packet capture, deployed NSM or catch-rate claim. Application catalog checks are separate; IPv6, proxies and tunnels require target policy.",
+      "limits": "Source-reviewed host/container egress and relay/listener review only; actual collector/process/socket linkage, IPv6/proxy/VPN policy, deployment and authorized response require target checks. No new network detector, enforcement installation or measured coverage.",
       "lab_scenarios": [
         "host-egress-monitoring"
       ]
@@ -1049,7 +1049,7 @@
         "NIST SP 800-53 SC-7, SI-4(4), SI-4(13)",
         "MITRE ATT&CK T1071.001, T1071.004, T1573"
       ],
-      "limits": "Source-reviewed workload-aware callback/channel procedure and manual near matches. No packet parser, deployed sensor, new evaluator family or real-traffic detection test.",
+      "limits": "Manual source-reviewed review of callbacks, bundled child services/listeners, renamed/packed tooling and scoped response; independent lineage/linkage and workload near matches required. No package identification, collector, new executable detector family, deployed application-control policy or measured effectiveness.",
       "lab_scenarios": [
         "c2-behavior-review"
       ]

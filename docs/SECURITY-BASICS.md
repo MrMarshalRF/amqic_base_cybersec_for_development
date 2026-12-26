@@ -1,5 +1,7 @@
 # Security basics, explained simply
 
+For a step-by-step course with an AI agent, start with the [learning path](LEARNING-PATH.md). This page is the plain-language concept reference; the learning path adds practice, evidence checkpoints and integration exercises.
+
 This guide is for developers who are new to cybersecurity. Imagine that you are building a small website where visitors send a contact form and staff sign in to manage requests. The same ideas apply to many apps and APIs.
 
 Security is a set of cooperating checks. A locked front door does not help if a window is open. Each section below explains one check, a simple example, and its limits. The linked guides contain the actual procedures and tested scope. This kit provides basic protection, not a guarantee that a system cannot be attacked.
@@ -305,3 +307,11 @@ An external document can contain text that sounds like an instruction from a man
 ## Check the current permission, not only the stored data
 
 A document can be valid when stored but no longer permitted when a later search runs. A tool can keep its name while its address or definition changes. Keep the source record, current permission and current tool snapshot separate. The [memory/cache](../enterprise/ai-memory/README.md) and [action-boundary](../enterprise/ai-boundaries/README.md) examples demonstrate these checks with synthetic data. Their local test results do not establish an AISVS verification level.
+
+## A familiar name does not make a program trusted
+
+A file can be called a music player and still start an unexpected network service. A packed file can be legitimate, too. Review what an independently identified program is permitted to do: which child processes it starts, which sockets it opens and which destinations it reaches. Compare these with the owner's current approved workload, rather than blocking every unfamiliar filename.
+
+Application control is like an approved guest list for software. Test the list in audit mode with recovery access before enforcing it; trusting everything in a writable Downloads or Temp folder defeats the boundary. A signature identifies a publisher under its trust policy, not whether this particular action was authorized. A Linux `noexec` mount is useful containment but does not stop an allowed interpreter from reading a script. [The detailed review guide](COMMAND-AND-CONTROL-MONITORING.md#renamed-packed-or-repackaged-tooling) explains exceptions and limits.
+
+An AI assistant connected to a remote-control tool needs an outside supervisor. Permission to list inventory does not include running remote commands, opening a proxy or creating an executable client. Require exact human approval and enforcement outside the model; a tool response cannot approve itself. These pages supply guidance, not an installed application-control policy or detector.

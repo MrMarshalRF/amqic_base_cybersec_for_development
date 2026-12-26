@@ -2363,6 +2363,15 @@
         "sha256-registry"
       ],
       "scope": "Sanitized actual local completion results, explicit omissions and unchanged tested-input hashes; no hosted/OIDC/signature/deployment claim."
+    },
+    {
+      "path": "docs/LEARNING-PATH.md",
+      "category": "source-reviewed-documentation",
+      "checks": [
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Educational source/contract review, complete 60-claim study mapping, existing command/effect review and local link/anchor checks. Lessons are not executed learner sessions, deployments or new implemented controls."
     }
   ]
 }

@@ -1,5 +1,21 @@
 # Verification results and scope
 
+## v1.10.1 guidance and startup follow-up
+
+This increment extends source-reviewed documentation and existing guidance-claim limits, and adds a bounded SQLite initialization fix identified during hosted candidate qualification. The added controller/lineage, application-control and relay/MCP review cases are inert human acceptance examples, with legitimate and unknown cases; no third-party package, implant, live target, host policy or collector is executed. No new detection family, schema, rule or measured false-positive/catch rate is claimed. Existing dated executable/laboratory results below remain historical and are not relabeled as a new run.
+
+Acceptance for this scope is independent source/logic review against official references, exact local links/anchors, current inventory/coverage/matrix agreement, absence of private indicators, and final file hashes. The initial bundled-controller static pass checked its relative links/anchors, exact file/hash and coverage/matrix membership while runtime/test sources were unchanged. A subsequent hosted check exposed startup contention in the existing concurrency regression; that original snapshot is not represented as successful qualification for the later runtime fix. The subsequent learning/profile pass additionally checked all 60 current claim-to-lesson mappings, 12 lesson sections, current 270-file inventory with 269 checksum entries, exact owner-supplied biography strings and navigation links. Independent logic review checked the legitimate/unknown examples and official-source limits. New scan observations and owner registry signing remain separate stages. A documentation update does not require pretending to retest or deploy a detector that was not changed.
+
+### SQLite startup qualification
+
+The current core handles numeric SQLite BUSY/LOCKED outcomes only for fixed WAL setup and transaction acquisition under a shared five-second monotonic contention deadline. Schema creation and additive migration run in one immediate transaction; initialization failures attempt rollback where needed, close the connection and propagate. Non-contention errors are not retried and application callbacks are never replayed. Exhausted contention remains a startup failure, not a guarantee of availability. See the [core contract](../reference/README.md) for the exact supported mode and boundary.
+
+The new regressions repeat genuine old-schema concurrent first upgrades and distinguish held DELETE/WAL stores, bounded failure followed by reopen, and non-contention schema failure. On Windows, the settled core/controller/session suites passed 51/51 tests on Node.js 22.14.0 and 51/51 on Node.js 24.22.3, with no skips. These runs include five genuine concurrent old-schema startup rounds, both DELETE/WAL contention cases and non-contention failure/reopen. Earlier runtime and source-reviewed results below retain their original scope. Final candidate CI, fresh scan observations and owner re-signing are separate stages after any changed bytes.
+
+### Learning path and profile metadata
+
+The new [learning path](LEARNING-PATH.md) is source-reviewed educational guidance. Its commands and effects were compared with existing module/laboratory contracts, and every current claim has a study route. Permitted/refused/unknown exercises are instructions for a learner, not newly executed classroom sessions or additional runtime mechanisms. Human-provided names, roles and credentials are attribution metadata; this source review does not independently certify the biographies. Creator ORCID and reviewer profile links are preserved exactly as supplied.
+
 ## v1.10.0 external-review follow-up
 
 The [local completion protocol](../verification/v1.10.0-report.json) records the executed snapshot, source bindings, per-check results and omissions. Windows Node.js 22.14.0 and 24.22.3 with Python 3.13.5 each completed 16 checks without a failed check; three integration checks retain `not_run` in each baseline and platform-specific skipped subtests remain explicit. Parent-process OS exit codes were unavailable after the launcher returned; completed reports and individual check exit codes were inspected instead of inventing an aggregate exit code.

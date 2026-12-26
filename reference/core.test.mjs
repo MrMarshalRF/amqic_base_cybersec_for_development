@@ -320,7 +320,7 @@ test('tool body must be canonical and exactly shaped, unknown tools never execut
 
 test('canonical tool bodies compare original UTF-8 bytes and preserve Unicode arguments', t => {
   let calls = 0;
-  const text = 'Привет 🌍 \ufffd';
+  const text = 'РџСЂРёРІРµС‚ рџЊЌ \ufffd';
   const f = setup(t, { tools: { echo: { scope: 'records.remove', stepUp: false,
     validate: args => typeof args?.text === 'string', handler: (_context, args) => { calls++; return args; } } } });
   const body = { session: f.login(), action: 'echo', args: { text }, operation: 'unicode', grant: null };
@@ -438,7 +438,7 @@ test('legacy store upgrades only after valid CAPTCHA and stores strict versioned
 });
 
 
-test('genuine previous schema upgrades concurrently and preserves legacy login', async t => {
+for (let startupRound = 0; startupRound < 5; startupRound++) test('genuine previous schema upgrades concurrently and preserves legacy login round ' + startupRound, async t => {
   const directory = mkdtempSync(join(tmpdir(), 'auth-schema-upgrade-'));
   const database = join(directory, 'old.sqlite');
   const db = new DatabaseSync(database);
@@ -463,4 +463,39 @@ test('genuine previous schema upgrades concurrently and preserves legacy login',
     assert.ok(verify.prepare('PRAGMA table_info(tickets)').all().some(row => row.name === 'password_verified'));
     assert.ok(verify.prepare('PRAGMA table_info(sessions)').all().some(row => row.name === 'context_hash'));
   } finally { verify.close(); }
+});
+
+
+for (const journal of ['DELETE', 'WAL']) test('startup contention has one deadline and permits reopen: ' + journal, () => {
+  const directory = mkdtempSync(join(tmpdir(), 'startup-locked-'));
+  const database = join(directory, 'locked.sqlite');
+  const lock = new DatabaseSync(database);
+  lock.exec('PRAGMA journal_mode=' + journal + '; CREATE TABLE held(id); ' +
+    (journal === 'DELETE' ? 'BEGIN EXCLUSIVE' : 'BEGIN IMMEDIATE'));
+  const started = performance.now();
+  try {
+    assert.throws(() => fixture({ database }), error =>
+      error.code === 'ERR_SQLITE_ERROR' && [5, 6].includes(error.errcode & 255));
+    const elapsed = performance.now() - started;
+    assert.ok(elapsed >= 4900 && elapsed < 15000, 'constructor includes KDF CPU work plus one bounded contention deadline');
+  } finally { lock.exec('ROLLBACK'); lock.close(); }
+  // An exclusive reopen and subsequent normal startup detect leaked locks/transactions.
+  const verify = new DatabaseSync(database);
+  try { verify.exec('BEGIN EXCLUSIVE; COMMIT'); } finally { verify.close(); }
+  const reopened = fixture({ database });
+  reopened.core.close();
+});
+
+test('non-contention initialization errors propagate without retry and permit reopen', () => {
+  const directory = mkdtempSync(join(tmpdir(), 'startup-invalid-'));
+  const database = join(directory, 'invalid.sqlite');
+  const db = new DatabaseSync(database);
+  db.exec('CREATE VIEW users AS SELECT 1 AS id'); db.close();
+  const started = performance.now();
+  assert.throws(() => fixture({ database }), error =>
+    error.code === 'ERR_SQLITE_ERROR' && (error.errcode & 255) === 1);
+  assert.ok(performance.now() - started < 6000, 'non-contention must not consume the retry deadline');
+  const repair = new DatabaseSync(database);
+  try { repair.exec('BEGIN EXCLUSIVE; DROP VIEW users; COMMIT'); } finally { repair.close(); }
+  const reopened = fixture({ database }); reopened.core.close();
 });

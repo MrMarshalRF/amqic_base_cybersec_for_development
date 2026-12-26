@@ -68,3 +68,11 @@ enforcement is activated by these procedures.
 ## Inventory workers, controllers and local models
 
 The [external reconnaissance guide](EXTERNAL-RECON-DEGRADATION.md#govern-your-own-inventory-tooling) covers approved scanner/controller enrollment, inventory-report destinations and unexpected internal breadth or tunnels. Local analysis still needs worker identities, restricted logging and effective egress controls. Use [LLM resilience](LLM-JAILBREAK-RESILIENCE.md) for model-input/output and capability boundaries; a locally hosted model is not evidence that no data can leave.
+
+## New relay listeners and bundled services
+
+Egress policy and inbound-listener policy are separate. A compromised workload can expose a local relay or proxy as well as initiate outbound traffic. Inventory permitted listener roles and correlate new listeners, outbound flow decisions, authoritative process start identities and service/persistence changes in one bounded asset/account window. An open port alone proves neither external reachability nor traffic forwarding; a denied outbound attempt proves only the observed denial. Include IPv6, container port publication, VPN/overlay routing and explicitly permitted proxies when validating the actual boundary.
+
+Separate legitimate developer proxies, CI workers and remote support using current exact owner, target, purpose and expiry records. Do not suppress unmatched observations because a package claims an authorized test. Preserve private evidence before separately authorized containment; rotate potentially exposed workload/database/LLM credentials through their issuers after assessing actual access, and confirm revocation. A host block does not revoke a token. See [bundled controllers and renamed tooling](COMMAND-AND-CONTROL-MONITORING.md#bundled-agent-controllers-and-child-services).
+
+The guide activates no firewall, collector, tunnel detector or response action. Use harmless permitted/denied workflows in an authorized environment to validate collection, routing and recovery; never deploy the suspicious package as a test fixture.

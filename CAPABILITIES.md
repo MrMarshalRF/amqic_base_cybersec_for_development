@@ -23,6 +23,10 @@ Navigate by the boundary you need:
 - [Verification and AI skills](#verification-and-ai-skills)
 - [Claim-by-claim traceability](#claim-by-claim-traceability)
 
+## Learn and apply the kit
+
+The [beginner and AI-agent learning path](docs/LEARNING-PATH.md) organizes the entire catalog into progressive lessons, hands-on synthetic checks and scoped application projects. Use its checkpoints to explain each mechanism, locate the implementation or operating guide, test permitted and refused behavior, and record remaining integration work. It is an educational route, not a new implemented security control.
+
 ## Read capability status correctly
 
 | Registry kind | What the kit supplies | What adoption still requires |
@@ -173,6 +177,10 @@ The [multi-stage procedure](docs/AGENTIC-ATTACK-DETECTION.md#multi-stage-bursts-
 ### Version-pinned AI verification and local references
 
 The [AISVS applicability index](docs/AISVS-MAPPING.md) distinguishes the full upstream inventory from implemented kit behavior. Its selected references are [scoped memory/private caching](enterprise/ai-memory/README.md) and [MCP consent, action chains and audit](enterprise/ai-boundaries/README.md), with ordinary, refused and unknown cases in their own suites and the fixed verifier. Immutable source IDs do not establish that a deployment satisfies the complete requirement. Training/data/model-serving requirements require their own applicability decision rather than a blanket not-applicable label. See [licensing boundaries](LICENSING.md) before copying source-derived mapping material.
+
+### Bundled management services and remote-control admission
+
+The [controller review](docs/COMMAND-AND-CONTROL-MONITORING.md#bundled-agent-controllers-and-child-services) extends existing C2/egress guidance with independently linked child services/listeners, renamed/packed triage, staged application control and legitimate-workload near matches. [MCP capability review](docs/AI-AGENT-RUNTIME.md#remote-control-mcp-capabilities) requires outside authorization for remote commands, executable-client generation, transfers and relays. Existing evaluator schemas and eight detector families are unchanged; no real package identification, host policy deployment or measured catch rate is claimed.
 
 ## Development, packaging and release
 
