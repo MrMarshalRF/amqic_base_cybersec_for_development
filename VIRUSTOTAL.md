@@ -1,6 +1,6 @@
 # VirusTotal current file register
 
-261 ordinary files have matching completed observations. 6 ordinary files are pending scans. Three generated metadata files have external integrity references.
+267 ordinary files have matching completed observations. No ordinary files are pending scans. Three generated metadata files have external integrity references.
 
 Completed analysis on file does not mean every engine passed. Unsupported types are not successful checks. Undetected is not proof of safety or a source-code security audit. Per-file dates identify cached observations.
 
@@ -8,7 +8,7 @@ Generated reports are hashed by SHA256SUMS; the registry excludes itself and req
 
 Engine unavailable denotes the original provider failure category. Timeouts and unsupported types remain partial engine coverage; none is a successful check. Raw JSON retains original categories and every engine observation.
 
-Category totals: malicious=0, suspicious=0, harmless=0, undetected=15838, type-unsupported=3357, failure=28, timeout=57, confirmed-timeout=0
+Category totals: malicious=0, suspicious=0, harmless=0, undetected=16204, type-unsupported=3428, failure=28, timeout=64, confirmed-timeout=0
 
 | File | Status | SHA-256 / report | Malicious | Suspicious | Harmless | Undetected | Unsupported | Engine unavailable (failure) | Timeout | Confirmed timeout | Analysis time (UTC) |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
@@ -23,7 +23,7 @@ Category totals: malicious=0, suspicious=0, harmless=0, undetected=15838, type-u
 | assets/demo.gif | completed | [88330f1d6e0b305d3e6cd51398e57790d34f384355f5b7621ea27ad5ea3182d3](https://www.virustotal.com/gui/file/88330f1d6e0b305d3e6cd51398e57790d34f384355f5b7621ea27ad5ea3182d3) | 0 | 0 | 0 | 61 | 14 | 0 | 0 | 0 | 2026-11-13T09:36:26+00:00 |
 | assets/threat-data-daily.png | completed | [0c47eb03a32ff9aaa58b9695e782f7379fc25af92251683bfe12f48d3d68d7e9](https://www.virustotal.com/gui/file/0c47eb03a32ff9aaa58b9695e782f7379fc25af92251683bfe12f48d3d68d7e9) | 0 | 0 | 0 | 61 | 13 | 0 | 0 | 0 | 2026-11-18T06:18:41+00:00 |
 | CAPABILITIES.md | completed | [46c4c81fd5ecf6e00dc874860c1d9d9b875f25b8eb55a77e78fc0dbc448697b7](https://www.virustotal.com/gui/file/46c4c81fd5ecf6e00dc874860c1d9d9b875f25b8eb55a77e78fc0dbc448697b7) | 0 | 0 | 0 | 61 | 12 | 0 | 1 | 0 | 2026-12-26T00:31:59+00:00 |
-| CHANGELOG.md | pending_scan | `fdcdb4c87f55c481878077bc05015990c07600d23fed52c848c50b8994320389` | — | — | — | — | — | — | — | — | Not scanned for these bytes |
+| CHANGELOG.md | completed | [fdcdb4c87f55c481878077bc05015990c07600d23fed52c848c50b8994320389](https://www.virustotal.com/gui/file/fdcdb4c87f55c481878077bc05015990c07600d23fed52c848c50b8994320389) | 0 | 0 | 0 | 62 | 12 | 0 | 0 | 0 | 2026-12-26T01:03:24+00:00 |
 | CONTRIBUTORS.md | completed | [06633f0144201dbc501f131b46f621c0daf414c2cd5c8cbbb5b8918e0761cb44](https://www.virustotal.com/gui/file/06633f0144201dbc501f131b46f621c0daf414c2cd5c8cbbb5b8918e0761cb44) | 0 | 0 | 0 | 62 | 12 | 0 | 0 | 0 | 2026-12-26T00:32:39+00:00 |
 | docs/AGENT-CONFIG-REVIEW.md | completed | [258077021cdafdf9328f1991bb6f87327379d2996a13cd3865595e8641b1fa73](https://www.virustotal.com/gui/file/258077021cdafdf9328f1991bb6f87327379d2996a13cd3865595e8641b1fa73) | 0 | 0 | 0 | 60 | 13 | 1 | 0 | 0 | 2026-12-26T00:32:58+00:00 |
 | docs/AGENT-RUNTIME-INTEGRITY.md | completed | [98a714126eb666c7587d3a57bc37be44eecfdd1865bcba8add48ad599dc19007](https://www.virustotal.com/gui/file/98a714126eb666c7587d3a57bc37be44eecfdd1865bcba8add48ad599dc19007) | 0 | 0 | 0 | 60 | 13 | 0 | 0 | 0 | 2026-11-23T15:06:50+00:00 |
@@ -69,7 +69,7 @@ Category totals: malicious=0, suspicious=0, harmless=0, undetected=15838, type-u
 | docs/SSH-KEY-INTEGRITY.md | completed | [2150ee3265131ab6ab509894457ac447363ad3886adceba380631a0dbddfb6a3](https://www.virustotal.com/gui/file/2150ee3265131ab6ab509894457ac447363ad3886adceba380631a0dbddfb6a3) | 0 | 0 | 0 | 59 | 13 | 0 | 2 | 0 | 2026-11-20T17:35:12+00:00 |
 | docs/UPLOAD-ISOLATION.md | completed | [4c9a3208f64f142ffa19d8befa68d34f56a780f77d6a827bdb61e127efc267cc](https://www.virustotal.com/gui/file/4c9a3208f64f142ffa19d8befa68d34f56a780f77d6a827bdb61e127efc267cc) | 0 | 0 | 0 | 60 | 15 | 0 | 0 | 0 | 2026-11-14T16:16:15+00:00 |
 | docs/VALIDATION-MATRIX.md | completed | [185857e0f55f26d67526ba98657b809cd4557f52a41fa15440834017d77b7ab6](https://www.virustotal.com/gui/file/185857e0f55f26d67526ba98657b809cd4557f52a41fa15440834017d77b7ab6) | 0 | 0 | 0 | 62 | 12 | 0 | 0 | 0 | 2026-12-26T00:35:15+00:00 |
-| docs/VALIDATION.md | pending_scan | `1812d4f940bef7ff31a2dd42290830d0fe1a52899612c086f2cdacafcfb75b91` | — | — | — | — | — | — | — | — | Not scanned for these bytes |
+| docs/VALIDATION.md | completed | [1812d4f940bef7ff31a2dd42290830d0fe1a52899612c086f2cdacafcfb75b91](https://www.virustotal.com/gui/file/1812d4f940bef7ff31a2dd42290830d0fe1a52899612c086f2cdacafcfb75b91) | 0 | 0 | 0 | 55 | 12 | 0 | 7 | 0 | 2026-12-26T01:03:44+00:00 |
 | docs/VERIFICATION.md | completed | [093652d49cae25a12d8b8f646c16792c80c4d50edc6b4c409acc1445a5936e0f](https://www.virustotal.com/gui/file/093652d49cae25a12d8b8f646c16792c80c4d50edc6b4c409acc1445a5936e0f) | 0 | 0 | 0 | 60 | 15 | 0 | 0 | 0 | 2026-11-14T12:45:27+00:00 |
 | docs/VERSIONS.md | completed | [6bb7e323e45bbace4f898a94dc56e102dcc60ee1c7c4cd6efa25d0f82cbaeae4](https://www.virustotal.com/gui/file/6bb7e323e45bbace4f898a94dc56e102dcc60ee1c7c4cd6efa25d0f82cbaeae4) | 0 | 0 | 0 | 60 | 14 | 0 | 0 | 0 | 2026-11-26T06:33:37+00:00 |
 | docs/VPN-TUNNELS.md | completed | [afddda80388ef852ea6175db6395533ca58511dc00f7db424c08630315417314](https://www.virustotal.com/gui/file/afddda80388ef852ea6175db6395533ca58511dc00f7db424c08630315417314) | 0 | 0 | 0 | 60 | 15 | 0 | 0 | 0 | 2026-11-14T16:16:48+00:00 |
@@ -230,8 +230,8 @@ Category totals: malicious=0, suspicious=0, harmless=0, undetected=15838, type-u
 | reference/billing-offer.test.mjs | completed | [0f7e70f30e6f4448de6e56c9a7b91d1c87e1f31ab7bfa9d5b6e20635d5fdde05](https://www.virustotal.com/gui/file/0f7e70f30e6f4448de6e56c9a7b91d1c87e1f31ab7bfa9d5b6e20635d5fdde05) | 0 | 0 | 0 | 60 | 13 | 0 | 1 | 0 | 2026-11-18T06:20:28+00:00 |
 | reference/clamd-client.mjs | completed | [e1c2355532f07aae8613f00122619c80d29400427f8c3d51431d5510ae07b500](https://www.virustotal.com/gui/file/e1c2355532f07aae8613f00122619c80d29400427f8c3d51431d5510ae07b500) | 0 | 0 | 0 | 62 | 13 | 0 | 0 | 0 | 2026-11-13T09:57:14+00:00 |
 | reference/clamd-client.test.mjs | completed | [0d68a1ae1de1c0697d6401285f0d73299f9a7346b555afbacce6948db529d3d5](https://www.virustotal.com/gui/file/0d68a1ae1de1c0697d6401285f0d73299f9a7346b555afbacce6948db529d3d5) | 0 | 0 | 0 | 62 | 13 | 0 | 0 | 0 | 2026-11-13T09:57:32+00:00 |
-| reference/core.mjs | pending_scan | `480b5ab0d4f3619fc89cf74045d1f91ce75e4948240991fe159508c212eb59e9` | — | — | — | — | — | — | — | — | Not scanned for these bytes |
-| reference/core.test.mjs | pending_scan | `d9b0973d5185d024aacfe0ca7ac69e86942b118ad5530af548098d769c8b1f63` | — | — | — | — | — | — | — | — | Not scanned for these bytes |
+| reference/core.mjs | completed | [480b5ab0d4f3619fc89cf74045d1f91ce75e4948240991fe159508c212eb59e9](https://www.virustotal.com/gui/file/480b5ab0d4f3619fc89cf74045d1f91ce75e4948240991fe159508c212eb59e9) | 0 | 0 | 0 | 63 | 11 | 0 | 0 | 0 | 2026-12-26T01:04:04+00:00 |
+| reference/core.test.mjs | completed | [d9b0973d5185d024aacfe0ca7ac69e86942b118ad5530af548098d769c8b1f63](https://www.virustotal.com/gui/file/d9b0973d5185d024aacfe0ca7ac69e86942b118ad5530af548098d769c8b1f63) | 0 | 0 | 0 | 63 | 11 | 0 | 0 | 0 | 2026-12-26T01:04:23+00:00 |
 | reference/crypto.mjs | completed | [7e5ea010c497e551c15b1de1df447ebe9786dccdede7dbede817e436ec07a300](https://www.virustotal.com/gui/file/7e5ea010c497e551c15b1de1df447ebe9786dccdede7dbede817e436ec07a300) | 0 | 0 | 0 | 61 | 12 | 0 | 0 | 0 | 2026-12-20T08:44:07+00:00 |
 | reference/demo.mjs | completed | [2e1062ff238840f24733154b370a0b87437af98b8c318d372fd922b0e3a7e061](https://www.virustotal.com/gui/file/2e1062ff238840f24733154b370a0b87437af98b8c318d372fd922b0e3a7e061) | 0 | 0 | 0 | 60 | 15 | 0 | 0 | 0 | 2026-11-13T09:58:34+00:00 |
 | reference/field-encryption.mjs | completed | [0c096479a0ab7e6495cb78fc925c5f6fab675064db51b2e250e470f991884eb6](https://www.virustotal.com/gui/file/0c096479a0ab7e6495cb78fc925c5f6fab675064db51b2e250e470f991884eb6) | 0 | 0 | 0 | 61 | 14 | 0 | 0 | 0 | 2026-11-15T12:33:38+00:00 |
@@ -243,7 +243,7 @@ Category totals: malicious=0, suspicious=0, harmless=0, undetected=15838, type-u
 | reference/pii-input.mjs | completed | [04f3113d0d75f2f58a9340d505794ecda10c512251410441190ac41f1f84b9ef](https://www.virustotal.com/gui/file/04f3113d0d75f2f58a9340d505794ecda10c512251410441190ac41f1f84b9ef) | 0 | 0 | 0 | 61 | 14 | 0 | 0 | 0 | 2026-11-13T09:59:38+00:00 |
 | reference/pii-input.test.mjs | completed | [402b2a40b37dd4a8fcb036bc59a7c3a3e4acf6c914246b7ebb28ed731b8df24c](https://www.virustotal.com/gui/file/402b2a40b37dd4a8fcb036bc59a7c3a3e4acf6c914246b7ebb28ed731b8df24c) | 0 | 0 | 0 | 62 | 13 | 0 | 0 | 0 | 2026-11-14T16:20:47+00:00 |
 | reference/race-worker.mjs | completed | [b4e8e0ba93a24ce1105a130af6be86c8db5fa8e74bba1faaa7aa3b7ca0d6dec6](https://www.virustotal.com/gui/file/b4e8e0ba93a24ce1105a130af6be86c8db5fa8e74bba1faaa7aa3b7ca0d6dec6) | 0 | 0 | 0 | 60 | 12 | 0 | 1 | 0 | 2026-12-20T08:45:06+00:00 |
-| reference/README.md | pending_scan | `dc61e79292bcdbdac324a6c17089c2112772aa421e7c21d5b66b64bf8aebd1f9` | — | — | — | — | — | — | — | — | Not scanned for these bytes |
+| reference/README.md | completed | [dc61e79292bcdbdac324a6c17089c2112772aa421e7c21d5b66b64bf8aebd1f9](https://www.virustotal.com/gui/file/dc61e79292bcdbdac324a6c17089c2112772aa421e7c21d5b66b64bf8aebd1f9) | 0 | 0 | 0 | 61 | 13 | 0 | 0 | 0 | 2026-12-26T01:04:43+00:00 |
 | reference/session-authorization.test.mjs | completed | [075a2cde51bfb3236ed935db8e0f49d14e16d8ba2f2557fc0189c26a4f2f33de](https://www.virustotal.com/gui/file/075a2cde51bfb3236ed935db8e0f49d14e16d8ba2f2557fc0189c26a4f2f33de) | 0 | 0 | 0 | 61 | 14 | 0 | 0 | 0 | 2026-11-14T16:21:03+00:00 |
 | reference/upload-pipeline.mjs | completed | [9ac745e20b7723aa0d10b45da9d462179cb8579c1855129a00ad1788029b50c0](https://www.virustotal.com/gui/file/9ac745e20b7723aa0d10b45da9d462179cb8579c1855129a00ad1788029b50c0) | 0 | 0 | 0 | 62 | 11 | 0 | 0 | 0 | 2026-12-20T08:45:45+00:00 |
 | reference/upload-pipeline.test.mjs | completed | [d00644c90bc6a8a7f669c090139dba3d23bd9aa4d04bade9d07c494429dc9776](https://www.virustotal.com/gui/file/d00644c90bc6a8a7f669c090139dba3d23bd9aa4d04bade9d07c494429dc9776) | 0 | 0 | 0 | 62 | 11 | 0 | 0 | 0 | 2026-12-20T08:46:05+00:00 |
@@ -262,7 +262,7 @@ Category totals: malicious=0, suspicious=0, harmless=0, undetected=15838, type-u
 | scripts/test_prepare_production.py | completed | [549b0cf8f70ea3740bbfe2bc66921ca61f9abf2907347b4a2532bb2b24bffe40](https://www.virustotal.com/gui/file/549b0cf8f70ea3740bbfe2bc66921ca61f9abf2907347b4a2532bb2b24bffe40) | 0 | 0 | 0 | 61 | 12 | 0 | 0 | 0 | 2026-12-20T08:48:01+00:00 |
 | scripts/test_terminal_input.py | completed | [847e93155a80b77f353ed00847d26885e7f82a708311d0d473a7d0117954a4b5](https://www.virustotal.com/gui/file/847e93155a80b77f353ed00847d26885e7f82a708311d0d473a7d0117954a4b5) | 0 | 0 | 0 | 61 | 14 | 0 | 0 | 0 | 2026-11-13T10:03:54+00:00 |
 | scripts/verify.mjs | completed | [ebed5ef61dd008c3644b49438b6ed7bfc02aece5a6f7e3e373ba66bcd533d94f](https://www.virustotal.com/gui/file/ebed5ef61dd008c3644b49438b6ed7bfc02aece5a6f7e3e373ba66bcd533d94f) | 0 | 0 | 0 | 62 | 11 | 0 | 0 | 0 | 2026-12-20T09:20:16+00:00 |
-| SECURITY.md | pending_scan | `36db0fac363ec964bb69c82f3f0b08ee13a64b40cfe59532ca3bb1245ce392f7` | — | — | — | — | — | — | — | — | Not scanned for these bytes |
+| SECURITY.md | completed | [36db0fac363ec964bb69c82f3f0b08ee13a64b40cfe59532ca3bb1245ce392f7](https://www.virustotal.com/gui/file/36db0fac363ec964bb69c82f3f0b08ee13a64b40cfe59532ca3bb1245ce392f7) | 0 | 0 | 0 | 62 | 12 | 0 | 0 | 0 | 2026-12-26T01:05:03+00:00 |
 | SHA256SUMS | generated_metadata | External registry requiring maintainer authentication | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
 | skills/check-versions/SKILL.md | completed | [ecdc53b4d6112fd036003acbf6a7eb220e2e618ef931ee62c87debc66a8369ca](https://www.virustotal.com/gui/file/ecdc53b4d6112fd036003acbf6a7eb220e2e618ef931ee62c87debc66a8369ca) | 0 | 0 | 0 | 60 | 15 | 0 | 0 | 0 | 2026-11-13T10:04:26+00:00 |
 | skills/obfuscate-binaries/SKILL.md | completed | [17b83843c87bb6baab040b7d4bf36e10f18fcb7648c42281f83fd123d16b3555](https://www.virustotal.com/gui/file/17b83843c87bb6baab040b7d4bf36e10f18fcb7648c42281f83fd123d16b3555) | 0 | 0 | 0 | 61 | 14 | 0 | 0 | 0 | 2026-11-13T10:04:42+00:00 |
