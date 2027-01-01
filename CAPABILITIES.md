@@ -25,6 +25,8 @@ Navigate by the boundary you need:
 
 ## Learn and apply the kit
 
+The [visual guide](docs/VISUAL-GUIDE.md) explains 12 representative integration flows with animated examples, refusal cases, missing prerequisites and source links. It complements this full catalog; it does not replace any implementation contract or runtime verification.
+
 The [beginner and AI-agent learning path](docs/LEARNING-PATH.md) organizes the entire catalog into progressive lessons, hands-on synthetic checks and scoped application projects. Use its checkpoints to explain each mechanism, locate the implementation or operating guide, test permitted and refused behavior, and record remaining integration work. It is an educational route, not a new implemented security control.
 
 ## Read capability status correctly

@@ -1,3 +1,5 @@
+![AMQIC — Build security. Verify every layer. Base Cybersecurity for Development.](assets/banner.png)
+
 # AMQIC Base Cybersecurity for Development
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -5,12 +7,12 @@
 [![GitHub forks](https://img.shields.io/github/forks/MrMarshalRF/amqic_base_cybersec_for_development?style=flat)](https://github.com/MrMarshalRF/amqic_base_cybersec_for_development/forks)
 [![GitHub issues](https://img.shields.io/github/issues/MrMarshalRF/amqic_base_cybersec_for_development?style=flat)](https://github.com/MrMarshalRF/amqic_base_cybersec_for_development/issues)
 
-[![AMQIC Website](https://img.shields.io/badge/AMQIC-Website-2155a3)](https://amqic.ai)
-[![ORCID: Aleksei Musienko](https://img.shields.io/badge/ORCID-0009--0000--3652--5093-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-3652-5093)
-[![AMQIC X](https://img.shields.io/badge/AMQIC-X-000000?logo=x&logoColor=white)](https://x.com/alexmus_amqic)
-[![AMQIC Telegram](https://img.shields.io/badge/AMQIC-Telegram-229ED9?logo=telegram&logoColor=white)](https://t.me/amqic)
-[![AMQIC YouTube](https://img.shields.io/badge/AMQIC-YouTube-CC0000?logo=youtube&logoColor=white)](https://www.youtube.com/@amqic)
-[![AMQIC Instagram](https://img.shields.io/badge/AMQIC-Instagram-C13584?logo=instagram&logoColor=white)](https://www.instagram.com/alex_mus96/)
+[![AMQIC Website](https://img.shields.io/badge/AMQIC-Website-202124?style=for-the-badge&labelColor=765A2E)](https://amqic.ai)
+[![ORCID: Aleksei Musienko](https://img.shields.io/badge/ORCID-Aleksei_Musienko-202124?style=for-the-badge&labelColor=765A2E&logo=orcid&logoColor=A6CE39)](https://orcid.org/0009-0000-3652-5093)
+[![AMQIC X](https://img.shields.io/badge/X-AMQIC-202124?style=for-the-badge&labelColor=765A2E&logo=x&logoColor=white)](https://x.com/alexmus_amqic)
+[![AMQIC Telegram](https://img.shields.io/badge/Telegram-AMQIC-202124?style=for-the-badge&labelColor=765A2E&logo=telegram&logoColor=white)](https://t.me/amqic)
+[![AMQIC YouTube](https://img.shields.io/badge/YouTube-AMQIC-202124?style=for-the-badge&labelColor=765A2E&logo=youtube&logoColor=white)](https://www.youtube.com/@amqic)
+[![AMQIC Instagram](https://img.shields.io/badge/Instagram-AMQIC-202124?style=for-the-badge&labelColor=765A2E&logo=instagram&logoColor=white)](https://www.instagram.com/alex_mus96/)
 
 ## TL;DR
 
@@ -29,6 +31,8 @@
 **This is a reusable toolkit, not a standalone application.** It contains independent cybersecurity measures, runnable examples, infrastructure templates, release tools, and AI skills. They are not tied to one product or architecture: select the relevant parts and integrate them into different applications, services, or individual components. You may copy, adapt, and modify them for your own requirements under the MIT license. Match each example to your target runtime and integration contracts; adopting one component does not require adopting the entire kit.
 
 See the [complete capability catalog](CAPABILITIES.md) for the full feature list, implementation status, integration boundaries and validation links. Optional third-party projects and services are listed in [RECOMMENDATIONS.md](RECOMMENDATIONS.md).
+
+**Prefer a visual explanation?** Explore [12 animated security walkthroughs](docs/VISUAL-GUIDE.md): identity, uploads, release integrity, Origin, database/KMS, replay, AI tools, containers, dependencies, recovery, deployment and audit. Each scene links to its implementation or operating contract and explains what must still be verified in your environment.
 
 <a id="who-this-is-for"></a>
 
@@ -52,6 +56,24 @@ Developers building web applications, APIs, MCP integrations, and containerized 
 ![Local authorization demo](assets/demo.gif)
 
 Captured output from `node --experimental-sqlite reference/demo.mjs`, played back with illustrative pacing.
+
+### Walk through the controls
+
+Open the [complete visual guide](docs/VISUAL-GUIDE.md) for all 12 scenarios. Three starting examples are shown below.
+
+The following animations explain integration boundaries using synthetic examples. They are illustrative sequences, not recordings of a deployed service or additional test evidence. Read the linked contracts and verify your own integration.
+
+**Login and sensitive operations.** Server-owned login stages establish a session; a sensitive action needs a separate, expiring grant bound to that exact operation. Changed arguments are refused. See the [authorization contracts](reference/README.md).
+
+![Illustrative staged login and exact-operation step-up, including a refused modified request](assets/login-and-step-up.gif)
+
+**Isolated uploads.** Quarantine, scanning, trusted promotion and authorized reads have separate responsibilities. Missing evidence or changed bytes withhold publication. See [upload isolation](docs/UPLOAD-ISOLATION.md).
+
+![Illustrative isolated upload pipeline, including a blocked publication](assets/upload-isolation.gif)
+
+**Release verification.** Authenticate the registry first, then verify inventory membership and file digests. Matching bytes do not establish vulnerability freedom. See [release verification](docs/RELEASE-VERIFICATION.md).
+
+![Illustrative registry authentication and release integrity checks, including a changed-file rejection](assets/release-verification.gif)
 
 New to cybersecurity? Start with [Security basics, explained simply](docs/SECURITY-BASICS.md): how each protection works, a practical example, and what it does not guarantee.
 
