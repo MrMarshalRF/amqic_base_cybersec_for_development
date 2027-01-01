@@ -1,5 +1,11 @@
 # Verification results and scope
 
+## Visual learning update
+
+The [visual guide](VISUAL-GUIDE.md) contains 12 owner-approved illustrative animations at 1200 × 720. Independent source and visual review checked their 82 story states; all 357 optimized GIF frames decoded, with complete state holds and separate accepted, refused and unverified outcomes. Loop durations are 12.01 seconds for ten scenes and 10.38 seconds for the upload and release-verification scenes. Sampled semantic success/refusal colors remained distinct and exact after palette conversion. Existing captured `assets/demo.gif` remains separate from these teaching sequences.
+
+The update also checked exact asset hashes, local links/anchors, inventory and per-file classification. Existing published releases are not modified by this local documentation candidate. Its accepted source-to-diagram review distinguishes the ordinary tenant role from the separate field service, the shared API/MCP rate zone from website budgets, nonce admission from saved business results, and offline audit export from collector delivery. The scenes explain contracts; they do not establish deployed protections, a fresh runtime laboratory/CI run or new VirusTotal observations. Current scan status and generated metadata are recorded separately in [VIRUSTOTAL.md](../VIRUSTOTAL.md). Owner registry signing and hosted publication remain subsequent release stages.
+
 ## v1.10.1 guidance and startup follow-up
 
 This increment extends source-reviewed documentation and existing guidance-claim limits, and adds a bounded SQLite initialization fix identified during hosted candidate qualification. The added controller/lineage, application-control and relay/MCP review cases are inert human acceptance examples, with legitimate and unknown cases; no third-party package, implant, live target, host policy or collector is executed. No new detection family, schema, rule or measured false-positive/catch rate is claimed. Existing dated executable/laboratory results below remain historical and are not relabeled as a new run.

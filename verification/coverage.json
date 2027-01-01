@@ -157,6 +157,15 @@
       "scope": "VirusTotal observations for the identified pre-report snapshot; see the report for scope and engine coverage."
     },
     {
+      "path": "assets/banner.png",
+      "category": "static-asset",
+      "checks": [
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Owner-approved illustrative cover; file integrity does not establish security certification or runtime behavior."
+    },
+    {
       "path": "assets/demo.gif",
       "category": "static-asset",
       "checks": [
@@ -173,6 +182,114 @@
         "sha256-registry"
       ],
       "scope": "Static image bytes are covered by integrity; no visual or browser validation is implied."
+    },
+    {
+      "path": "assets/agent-authority.gif",
+      "category": "static-asset",
+      "checks": [
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Owner-approved illustrative sequence; all frames decoded and source/visual semantics reviewed. No runtime activation or new security-test result is implied."
+    },
+    {
+      "path": "assets/audit-evidence.gif",
+      "category": "static-asset",
+      "checks": [
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Owner-approved illustrative sequence; all frames decoded and source/visual semantics reviewed. No runtime activation or new security-test result is implied."
+    },
+    {
+      "path": "assets/container-boundary.gif",
+      "category": "static-asset",
+      "checks": [
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Owner-approved illustrative sequence; all frames decoded and source/visual semantics reviewed. No runtime activation or new security-test result is implied."
+    },
+    {
+      "path": "assets/database-field-security.gif",
+      "category": "static-asset",
+      "checks": [
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Owner-approved illustrative sequence; all frames decoded and source/visual semantics reviewed. No runtime activation or new security-test result is implied."
+    },
+    {
+      "path": "assets/dependency-quarantine.gif",
+      "category": "static-asset",
+      "checks": [
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Owner-approved illustrative sequence; all frames decoded and source/visual semantics reviewed. No runtime activation or new security-test result is implied."
+    },
+    {
+      "path": "assets/login-and-step-up.gif",
+      "category": "static-asset",
+      "checks": [
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Owner-approved illustrative sequence; all frames decoded and source/visual semantics reviewed. No runtime activation or new security-test result is implied."
+    },
+    {
+      "path": "assets/origin-boundary.gif",
+      "category": "static-asset",
+      "checks": [
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Owner-approved illustrative sequence; all frames decoded and source/visual semantics reviewed. No runtime activation or new security-test result is implied."
+    },
+    {
+      "path": "assets/release-verification.gif",
+      "category": "static-asset",
+      "checks": [
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Owner-approved illustrative sequence; all frames decoded and source/visual semantics reviewed. No runtime activation or new security-test result is implied."
+    },
+    {
+      "path": "assets/secure-deployment.gif",
+      "category": "static-asset",
+      "checks": [
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Owner-approved illustrative sequence; all frames decoded and source/visual semantics reviewed. No runtime activation or new security-test result is implied."
+    },
+    {
+      "path": "assets/shared-replay.gif",
+      "category": "static-asset",
+      "checks": [
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Owner-approved illustrative sequence; all frames decoded and source/visual semantics reviewed. No runtime activation or new security-test result is implied."
+    },
+    {
+      "path": "assets/upload-isolation.gif",
+      "category": "static-asset",
+      "checks": [
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Owner-approved illustrative sequence; all frames decoded and source/visual semantics reviewed. No runtime activation or new security-test result is implied."
+    },
+    {
+      "path": "assets/verified-backup.gif",
+      "category": "static-asset",
+      "checks": [
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Owner-approved illustrative sequence; all frames decoded and source/visual semantics reviewed. No runtime activation or new security-test result is implied."
     },
     {
       "path": "docs/AGENT-CONFIG-REVIEW.md",
@@ -2372,6 +2489,15 @@
         "sha256-registry"
       ],
       "scope": "Educational source/contract review, complete 60-claim study mapping, existing command/effect review and local link/anchor checks. Lessons are not executed learner sessions, deployments or new implemented controls."
+    },
+    {
+      "path": "docs/VISUAL-GUIDE.md",
+      "category": "source-reviewed-documentation",
+      "checks": [
+        "coverage-membership",
+        "sha256-registry"
+      ],
+      "scope": "Source-linked visual learning guide with local link/anchor and media validation; examples do not establish deployment or certification."
     }
   ]
 }

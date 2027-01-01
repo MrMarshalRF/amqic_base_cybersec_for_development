@@ -5,6 +5,8 @@ This policy groups controls by the boundary they protect. Use the
 to distinguish implemented references, configuration candidates and operating
 guidance. Selected standard relationships do not establish certification.
 
+The [visual guide](docs/VISUAL-GUIDE.md) illustrates the same boundaries in 12 source-linked scenarios. Animations are educational explanations, not additional control implementations, test runs, deployment evidence or compliance claims. The standard mappings and validation limits below continue to apply.
+
 - [Report a vulnerability](#vulnerability-disclosure)
 - [Identity and application data](#identity-and-application-data)
 - [Network, origin and private access](#network-origin-and-private-access)

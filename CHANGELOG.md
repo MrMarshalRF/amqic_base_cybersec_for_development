@@ -4,6 +4,8 @@ This file records user-visible additions, changes and validation notes by versio
 
 ## Unreleased
 
+- Refresh the README cover, profile badges and visual navigation using the AMQIC gold/charcoal palette.
+- Add a source-linked visual guide with 12 animated walkthroughs across identity, data, network, AI, runtime, supply-chain, recovery, deployment and evidence boundaries. Keep illustrative explanations separate from runtime or deployment proof.
 - Refresh README published-verification links to the v1.10.1 tag CI and immutable release evidence; distinguish the signed release registry from subsequent development metadata.
 
 ## v1.10.1
